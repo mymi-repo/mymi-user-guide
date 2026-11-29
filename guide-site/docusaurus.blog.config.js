@@ -1,20 +1,24 @@
 // @ts-check
 // MYMI 블로그(www.mymi.live/blog) 설정. 설계: MYMI_frontend docs/FE/SEO/2026-10-27-블로그-설계안.md
 // 가이드와 같은 Docusaurus·CSS를 쓰고 따로 빌드한다(`npm run build:blog` → build-blog/, FE scripts/build-guide.mjs 가 public/blog/ 로 복사).
-// 한국어 원문 + 번체·간체 설명 글 3편(2026-11-07·11-08) + 일본어·영어 「AI 인터랙티브 소설이란?」 1편(2026-11-13 김상래). 글쓴이는 MYMI 팀이다.
+// 한국어 원문 + 번체·간체 설명 글 3편(2026-11-07·11-08) + 일본어·영어 「AI 인터랙티브 소설이란?」 1편(2026-11-13 김상래) + 번체 대만용 새 글(2026-11-28~, 하루 한 편).
+// 글쓴이는 MYMI 팀이다. 번역 언어의 글은 i18n-blog/<언어>/docusaurus-plugin-content-blog/ 에 있는 파일 전부다.
 // 정적 폴더는 쓰지 않는다: static/ 의 화면 그림(약 20MB)이 블로그에 한 벌 더 복사되지 않게, 로고·파비콘·공유 그림은 가이드 주소에서 가져온다.
 import {themes as prismThemes} from 'prism-react-renderer';
 
 const SITE = 'https://www.mymi.live';
 // 블로그에서 서비스로 넘어간 방문을 관리자 '콘텐츠 유입 분석'에서 보게 UTM 을 붙인다(2026-10-31 사용자 요청). 글 본문 링크는 utm_content=ko_blog_<slug>.
 const requestedLocale = process.env.DOCUSAURUS_CURRENT_LOCALE;
-// 언어마다 실제로 옮긴 글만 낸다. 번역 안 된 한국어 글을 외국어 경로에 복사하지 않는다.
+// 언어마다 한국어 글을 옮긴 것(번역 언어 목록과 hreflang 짝 찾기에 쓴다). 번역 안 된 한국어 글을 외국어 경로에 복사하지 않는다.
+// 번체는 2026-11-28 부터 대만용 글을 하루 한 편 새로 쓴다(김상래 「한국어 블로그처럼 하루에 한 편」). 새로 쓴 글은 여기 넣지 않아도 그 언어 폴더에 두면 나간다
 const translatedPosts = {
   'zh-TW': ['ai-interactive-novel', 'ai-character-memory', 'ai-chat-start'],
   'zh-Hans': ['ai-interactive-novel', 'ai-character-memory', 'ai-chat-start'],
   ja: ['ai-interactive-novel'],
   en: ['ai-interactive-novel'],
 };
+// 한국어 원문을 옮긴 글. 이 글만 한국어판과 hreflang 으로 잇는다(src/theme/SiteMetadata). 2026-11-28 부터 번체는 대만용으로 새로 써 한국어판이 없다
+const pairedWithKorean = ['ai-interactive-novel', 'ai-character-memory', 'ai-chat-start'];
 const locale = translatedPosts[requestedLocale] ? requestedLocale : 'ko';
 const isTranslated = locale !== 'ko';
 const T = {
@@ -40,7 +44,7 @@ const config = {
   future: {v4: true, experimental_vcs: 'disabled'},
   url: SITE,
   baseUrl: '/blog/',
-  customFields: {blogTranslatedPosts: translatedPosts},
+  customFields: {blogTranslatedPosts: translatedPosts, blogPairedWithKorean: pairedWithKorean},
   organizationName: 'Jungwon423',
   projectName: 'mymi-user-guide',
   onBrokenLinks: 'warn',
@@ -71,8 +75,10 @@ const config = {
         docs: false,
         blog: {
           routeBasePath: '/',
-          path: 'blog',
-          ...(isTranslated ? {include: translatedPosts[locale].map((slug) => `${slug}.md`)} : {}),
+          // 번역 언어는 그 언어 폴더를 글 폴더로 쓴다. Docusaurus 는 path 폴더에 있는 파일만 글로 잡아(blogUtils generateBlogPosts),
+          // 한국어판이 없는 대만용 새 글(2026-11-28~)은 blog/ 에 같은 이름이 없으면 빠졌다. 옮긴 글 · 글쓴이 파일은 그 폴더에 이미 있다
+          // 그 폴더의 글을 모두 낸다(include 목록을 두면 새 글 슬러그를 빠뜨렸을 때 오류 없이 빠진다, 2026-11-28 검토).
+          path: isTranslated ? `i18n-blog/${locale}/docusaurus-plugin-content-blog` : 'blog',
           authorsMapPath: 'authors.yml',
           blogTitle: title,
           blogDescription: description,

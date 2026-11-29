@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="770" viewBox="0 0 760 770" role="img" aria-labelledby="title desc">
+<title id="title">寫作風格的五種選項</title><desc id="desc">選好的風格會套用到目前瀏覽器或App的 其他聊天室</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.label{font-size:32px;font-weight:700;fill:#f4edff}.body{font-size:29px;fill:#d7d4e0}.sub{font-size:26px;fill:#b9b4c6}.num{font-size:28px;font-weight:700;fill:#f4edff}</style>
+<rect width="760" height="770" rx="24" fill="#19151f"/>
+<text x="36" y="57" class="label">寫作風格的五種選項</text>
+<text x="36" y="100" class="sub">選好的風格會套用到目前瀏覽器或App的</text>
+<text x="36" y="134" class="sub">其他聊天室</text>
+<rect x="26" y="168" width="708" height="102" rx="15" fill="#2b213a" stroke="#59406f"/>
+<text x="47" y="212" class="label">依照作品</text>
+<text x="47" y="254" class="body">不另外加入文體指示，沿用作品本身的文體。</text>
+<rect x="26" y="286" width="708" height="102" rx="15" fill="#2b213a" stroke="#59406f"/>
+<text x="47" y="330" class="label">小說</text>
+<text x="47" y="372" class="body">經典小說寫作風格，包含豐富描寫與敘事文。</text>
+<rect x="26" y="404" width="708" height="102" rx="15" fill="#2b213a" stroke="#59406f"/>
+<text x="47" y="448" class="label">輕小說</text>
+<text x="47" y="490" class="body">輕小說風格，語氣輕鬆且對話較多。</text>
+<rect x="26" y="522" width="708" height="102" rx="15" fill="#2b213a" stroke="#59406f"/>
+<text x="47" y="566" class="label">網路小說</text>
+<text x="47" y="608" class="body">網路小說風格，段落簡短、節奏明快。</text>
+<rect x="26" y="640" width="708" height="102" rx="15" fill="#2b213a" stroke="#59406f"/>
+<text x="47" y="684" class="label">言情</text>
+<text x="47" y="726" class="body">言情風格，跟隨角色的內心與情感變化。</text>
+</svg>

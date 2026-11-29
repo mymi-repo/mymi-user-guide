@@ -11,13 +11,20 @@ export default function SiteMetadata() {
   const {pathname} = useLocation();
   const translated = context.siteConfig.customFields?.blogTranslatedPosts;
   if (!translated) return <OriginalSiteMetadata />;
-  // translated: {언어: [옮긴 글 슬러그]}. 첫 화면은 모든 언어에 있고, 글은 그 글을 옮긴 언어에만 있다(2026-11-13 일본어·영어는 1편).
+  // translated: {언어: [그 언어로 낸 글 슬러그]}. 첫 화면은 모든 언어에 있고, 글은 그 글을 낸 언어에만 있다(2026-11-13 일본어·영어는 1편).
   const slug = pathname.replace(new RegExp(`^/blog(?:/(?:${Object.keys(translated).join('|')})(?=/|$))?/?`), '').replace(/\/$/, '');
+  // 그 언어로 새로 쓴 글(2026-11-28 번체 대만용 글)은 한국어판이 없다. 한국어 · 다른 언어 주소를 빼고, x-default 도 자기 주소로 둔다
+  // (Docusaurus 3.10 은 언어마다 localeConfig.baseUrl 로 주소를 만들고 x-default 만 defaultLocale 을 쓴다)
+  // 한국어 글도 짝으로 정한 글만 다른 언어와 잇는다 — 슬러그가 우연히 같은 다른 언어 글을 번역으로 내세우지 않게
+  const current = context.i18n.currentLocale;
+  const paired = slug === '' || context.siteConfig.customFields?.blogPairedWithKorean?.includes(slug);
+  const hasKorean = current === 'ko' || paired;
   const localeConfigs = Object.fromEntries(
-    Object.entries(context.i18n.localeConfigs).filter(([locale]) => locale === 'ko' || locale === context.i18n.currentLocale || slug === '' || translated[locale]?.includes(slug)),
+    Object.entries(context.i18n.localeConfigs).filter(([locale]) => locale === current || (hasKorean && (locale === 'ko' || (paired && (slug === '' || translated[locale]?.includes(slug)))))),
   );
+  const defaultLocale = hasKorean ? context.i18n.defaultLocale : current;
   return (
-    <Context.Provider value={{...context, i18n: {...context.i18n, localeConfigs}}}>
+    <Context.Provider value={{...context, i18n: {...context.i18n, defaultLocale, localeConfigs}}}>
       <OriginalSiteMetadata />
     </Context.Provider>
   );

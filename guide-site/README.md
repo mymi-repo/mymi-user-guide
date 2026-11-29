@@ -79,7 +79,7 @@ npm run serve -- --port 3001   # 이미 빌드한 모든 언어의 결과 확인
 
 같은 사이트에서 설정 파일만 바꿔(`docusaurus.blog.config.js`) 따로 빌드한다. 설계는 FE `docs/FE/SEO/2026-10-27-블로그-설계안.md`다. 한국어 원문은 `/blog/`, 번체중국어 시험판은 `/blog/zh-TW/`에 있다(2026-11-07 사용자 승인). 간체중국어는 `/blog/zh-Hans/`다(2026-11-08 전체 지원 실행 승인, 앱 발행은 보류).
 
-번체 원고·그림·저자는 `i18n-blog/zh-TW/docusaurus-plugin-content-blog/`에 둔다. 시험판은 `ai-interactive-novel`, `ai-character-memory`, `ai-chat-start` 3편만 빌드한다. 설정의 `translatedPosts`와 `include`는 미번역 한국어 글이 번체 주소에 복제되는 것을 막으며, `src/theme/SiteMetadata`는 실제 번역이 있는 글끼리만 hreflang을 잇는다. 번역 글 추가는 운영안의 확대 결정 후 이 목록도 함께 바꾼다. 언어마다 사이트맵·RSS가 별도이며, 네이버 Yeti는 FE robots.txt에서 번체 경로를 제외하고 BE IndexNow는 기존 한국어 사이트맵만 사용한다.
+번체 원고·그림·저자는 `i18n-blog/zh-TW/docusaurus-plugin-content-blog/`에 둔다. **번역 언어 빌드는 그 언어 폴더를 글 폴더로 써서, 폴더에 있는 `.md`가 모두 나간다**(2026-11-29~). 그래서 발행하지 않을 초안은 이 폴더에 두지 않는다. 처음 3편(`ai-interactive-novel`, `ai-character-memory`, `ai-chat-start`)은 한국어 글을 옮긴 것이고, 2026-11-28 운영안 결정부터 번체는 대만용 새 글을 하루 한 편 더한다(첫 글 `female-audience-ai-chat`). 설정의 `translatedPosts`는 번역 언어 목록과 언어마다 옮긴 글, `pairedWithKorean`은 한국어판과 hreflang으로 잇는 짝 글이다. `src/theme/SiteMetadata`는 짝 글끼리만 hreflang을 잇고, 그 언어로 새로 쓴 글에는 자기 주소(와 x-default)만 둔다. 미번역 한국어 글은 번역 언어 주소에 복제되지 않는다. 언어마다 사이트맵·RSS가 별도이며, 네이버 Yeti는 FE robots.txt에서 번체 경로를 제외하고 BE IndexNow는 기존 한국어 사이트맵만 사용한다.
 
 ```bash
 npm run build:blog                                                              # build-blog/
@@ -106,9 +106,9 @@ FE `scripts/build-guide.mjs`가 가이드 다음에 블로그를 빌드해 `publ
 
 번체 서비스 링크는 `/zh-TW`로 연결하고 `utm_content=zh-TW_blog_<슬러그의 -를 _로>`를 쓴다. 메뉴는 `zh-TW_blog_menu`다. source·medium·campaign은 한국어와 같고, 관리자 `POSTS`에도 대소문자를 그대로 등록한다.
 
-간체 원고·그림·저자는 `i18n-blog/zh-Hans/docusaurus-plugin-content-blog/`에 둔다. 현재 번체와 같은 설명 글 3편만 `translatedPosts`/`include`로 빌드하며, 미번역 한국어 글은 간체 주소에 복제하지 않는다. `SiteMetadata`는 이 세 글의 한국어·번체·간체 사이에만 hreflang을 잇는다. 간체 서비스 링크는 `/zh-Hans`, UTM은 `zh-Hans_blog_<슬러그의 -를 _로>`, 메뉴는 `zh-Hans_blog_menu`다. 언어별 sitemap·RSS를 유지하고 Yeti는 간체 경로도 제외한다. 기존 한국어 IndexNow 제출 범위는 확대하지 않는다. 원래 한국어용 `check_post.py`의 고정 UTM 기대값만 간체에 맞춰 실행한 검사와 원본 검사에서의 차이를 작업 기록에 남긴다.
+간체 원고·그림·저자는 `i18n-blog/zh-Hans/docusaurus-plugin-content-blog/`에 둔다. 폴더에는 번체와 같은 설명 글 3편만 있고(폴더의 `.md`가 모두 나간다), 미번역 한국어 글은 간체 주소에 복제하지 않는다. `SiteMetadata`는 이 세 글의 한국어·번체·간체 사이에만 hreflang을 잇는다. 간체 서비스 링크는 `/zh-Hans`, UTM은 `zh-Hans_blog_<슬러그의 -를 _로>`, 메뉴는 `zh-Hans_blog_menu`다. 언어별 sitemap·RSS를 유지하고 Yeti는 간체 경로도 제외한다. 기존 한국어 IndexNow 제출 범위는 확대하지 않는다. 원래 한국어용 `check_post.py`의 고정 UTM 기대값만 간체에 맞춰 실행한 검사와 원본 검사에서의 차이를 작업 기록에 남긴다.
 
-일본어·영어 원고·그림·저자는 `i18n-blog/ja/`·`i18n-blog/en/` 아래 `docusaurus-plugin-content-blog/`에 둔다(2026-11-13 김상래 지시로 「AI 인터랙티브 소설이란?」 1편씩). 언어마다 낼 글은 설정의 `translatedPosts`(언어 → 슬러그 목록)로 정하고, 글을 더하면 그 목록과 관리자 `POSTS`에 함께 더한다. hreflang은 그 글을 옮긴 언어끼리만 잇는다(`src/theme/SiteMetadata`). 서비스 링크는 `/ja`·`/en`, `utm_content=ja_blog_<슬러그>`·`en_blog_<슬러그>`, 메뉴는 `ja_blog_menu`·`en_blog_menu`다. 허브 대표 그림은 `static/img/og/og-blog-ja.png`·`og-blog-en.png`다.
+일본어·영어 원고·그림·저자는 `i18n-blog/ja/`·`i18n-blog/en/` 아래 `docusaurus-plugin-content-blog/`에 둔다(2026-11-13 김상래 지시로 「AI 인터랙티브 소설이란?」 1편씩). 언어마다 그 폴더의 `.md`가 모두 나간다. 한국어 글을 옮겨 더하면 설정의 `translatedPosts`(언어 → 슬러그 목록)·`pairedWithKorean`과 관리자 `POSTS`에 함께 더한다. hreflang은 그 글을 옮긴 언어끼리만 잇는다(`src/theme/SiteMetadata`). 서비스 링크는 `/ja`·`/en`, `utm_content=ja_blog_<슬러그>`·`en_blog_<슬러그>`, 메뉴는 `ja_blog_menu`·`en_blog_menu`다. 허브 대표 그림은 `static/img/og/og-blog-ja.png`·`og-blog-en.png`다.
 
 ## 콘텐츠 수정
 
