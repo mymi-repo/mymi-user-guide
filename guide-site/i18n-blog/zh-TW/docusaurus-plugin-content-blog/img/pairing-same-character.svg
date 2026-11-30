@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="476" viewBox="0 0 760 476" role="img" aria-labelledby="title desc">
+<title id="title">同一個角色，配對看你的人設</title><desc id="desc">虛構示例：作品沒寫定你的身分時，男性角色程遠星遇上人設林禾選男性是BL，選女性是HL</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.big{font-size:44px;font-weight:700;fill:#f4edff}.b{font-size:27px;fill:#d7d4e0}.s{font-size:24px;fill:#b9b4c6}.n{font-size:27px;font-weight:700;fill:#f4edff}.chip{font-size:30px;font-weight:700;fill:#19151f}</style>
+<rect width="760" height="476" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">同一個角色，配對看你的人設</text>
+<text x="36" y="96" class="s" text-anchor="start">作品沒寫定你的身分時。示例裡的人物是虛構的</text>
+<rect x="230" y="124" width="300" height="104" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="380" y="168" class="n" text-anchor="middle">角色：程遠星</text>
+<text x="380" y="206" class="s" text-anchor="middle">男性，花店老闆</text>
+<path d="M330 228 L190 300 M430 228 L570 300" stroke="#a678e8" stroke-width="4" fill="none"/>
+<rect x="40" y="300" width="320" height="150" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="64" y="344" class="n" text-anchor="start">你的人設：林禾</text>
+<text x="64" y="386" class="b" text-anchor="start">性別　男性</text>
+<rect x="64" y="404" width="96" height="34" rx="17" fill="#a678e8"/>
+<text x="112" y="430" class="chip" text-anchor="middle">BL</text>
+<text x="174" y="430" class="s" text-anchor="start">談戀愛時的配對</text>
+<rect x="400" y="300" width="320" height="150" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="424" y="344" class="n" text-anchor="start">你的人設：林禾</text>
+<text x="424" y="386" class="b" text-anchor="start">性別　女性</text>
+<rect x="424" y="404" width="96" height="34" rx="17" fill="#e8a6c8"/>
+<text x="472" y="430" class="chip" text-anchor="middle">HL</text>
+<text x="534" y="430" class="s" text-anchor="start">談戀愛時的配對</text>
+</svg>
