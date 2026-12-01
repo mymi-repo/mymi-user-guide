@@ -3,7 +3,7 @@ sidebar_position: 1
 # 폴더와 이름이 같은 문서는 주소 끝에 / 가 붙는데, 웹(Next)은 끝 / 를 308 로 떼어 내 표준 주소·언어 연결이 리다이렉트를 가리켰다(2026-10-24).
 slug: /faq
 last_update:
-  date: 2026-11-19
+  date: 2026-12-01
 description: What to check and how to fix problems with logging in, age confirmation, Sparks, payments, chatting, creating works, or being a creator, and how to contact us.
 ---
 
@@ -270,7 +270,7 @@ In Expert mode, when you select **Publish**, you're taken to the tab with missin
 
 All the requirements are in [Limits and rules at a glance](/create/making/limits.md).
 
-In Simple mode, if the next button or **Done** doesn't let you move on, fill in the field the message points to. The ones often missed are the story setting, the characters, an asset's situation description and the profile image, the intro, and the genres, hashtags, and audience in Settings. All the requirements are in [Fields and limits](/create/simple/reference.md#whats-checked-at-next-and-done).
+In Simple mode, if the next button or **Done** doesn't let you move on, fill in the field the message points to. The ones often missed are the story setting, the characters, an asset's situation description and the profile image, the intro and its first-scene image, and the genres, hashtags, and audience in Settings. All the requirements are in [Fields and limits](/create/simple/reference.md#whats-checked-at-next-and-done).
 
 </details>
 

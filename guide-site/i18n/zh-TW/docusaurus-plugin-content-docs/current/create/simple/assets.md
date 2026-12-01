@@ -5,7 +5,7 @@ description: 說明在簡易模式的素材步驟上傳圖片或用 AI 製作圖
 slug: /create/simple/assets
 sidebar_position: 4
 last_update:
-  date: 2026-11-19
+  date: 2026-12-01
 ---
 
 # 素材與 AI 圖片
@@ -18,7 +18,7 @@ last_update:
 
 ## 素材步驟的畫面
 
-<ScreenStep src="/img/screens/zh-TW/simple-assets-overview.webp" alt="素材步驟。上方有說明文字與 AI 圖片按鈕，下方是新增素材欄位與分兩欄排列的圖片卡片。每張卡片都有星號、刪除按鈕、圖片名稱、角色名稱與情境說明" caption="素材步驟">
+<ScreenStep src="/img/screens/zh-TW/simple-assets-overview.webp" alt="素材步驟。最上方是收合的素材是這樣運作的卡片，接著是說明文字與 AI 圖片按鈕，下方是新增素材欄位與分兩欄排列的圖片卡片。每張卡片都有星號、刪除按鈕、圖片名稱、角色名稱與情境說明" caption="素材步驟">
 
 1. **AI 圖片**：開啟在 MYMI 製作圖片的視窗。
 2. **新增素材**：上傳圖片，或帶入用 AI 做好的圖片。
@@ -26,6 +26,7 @@ last_update:
 
 </ScreenStep>
 
+- 最上方的**素材是這樣運作的**卡片，用範例說明 AI 如何讀取情境說明並挑選圖片。點選卡片的標題列，可以收合或展開。
 - 最多可以放入 200 張圖片。
 - 圖片名稱（`img:AB3K9X`）由 MYMI 以 6 個英文大寫字母與數字決定，無法更改。
 - 沒有情境說明的卡片，說明欄位會顯示紅框。
@@ -161,7 +162,9 @@ last_update:
 
 ## 在開場放入圖片
 
-開場是你事先寫好的第一則訊息，所以圖片要放在哪裡也由你決定。
+開場是你事先寫好的第一則訊息，所以圖片要放在哪裡也由你決定。每個開場至少要有一張圖片，才能前往下一步。
+
+沒有圖片的開場會顯示**請加入第一幕的圖片**卡片。點選卡片的**加入圖片**並選擇圖片，圖片就會放在第一則訊息的最前面。想放在其他位置的話，請照下面的步驟操作。
 
 <ScreenStep src="/img/screens/zh-TW/simple-intro-insert.webp" alt="介紹步驟的插入素材圖片視窗。素材圖片以格狀顯示" caption="插入素材圖片">
 

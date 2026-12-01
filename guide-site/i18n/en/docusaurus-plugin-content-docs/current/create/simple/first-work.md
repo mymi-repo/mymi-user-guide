@@ -4,12 +4,12 @@ description: Follow the example work "Underground Seoul" and fill in only Basic 
 slug: /create/simple/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-11-26
+  date: 2026-12-01
 ---
 
 # Create your first work in Simple mode
 
-You can complete a work without a lorebook, shortcuts, components, or optional items. This page follows the example work **Underground Seoul** and fills in only the fields you must, all the way to **Done**.
+You can complete a work without a lorebook, shortcuts, components, or optional items. This page follows the example work **Underground Seoul** and fills in only the fields you must, all the way to **Publish**.
 
 :::tip[What you need]
 - 1 image to show in chats (JPG, PNG, WEBP, GIF, HEIC · up to 5MB)
@@ -20,10 +20,10 @@ You can complete a work without a lorebook, shortcuts, components, or optional i
 | --- | --- | --- |
 | 1 | **Basic Info** | Title, one-line description, story setting, characters |
 | 2 | **Assets** | One image and its situation description |
-| 3 | **Intro** | The opening title and the first message |
+| 3 | **Intro** | The opening title, the first message, and a first-scene image |
 | 4 | **Settings** | Genres, hashtags, and five required items |
 | 5 | **Lorebook · Shortcuts · Components · Optional** | Leave empty and move on |
-| 6 | **Done** | Make the work |
+| 6 | **Done** → **Publish** | Check one last time and make the work |
 
 ## 1. Fill in Basic Info
 
@@ -106,11 +106,12 @@ The AI reads this situation description to choose which image to show during a c
 
 The intro is the first message the AI sends when a chat starts.
 
-<ScreenStep src="/img/screens/en/simple-intro.webp" alt="The Intro step. You can see the Intro 1 chip and the add button, the title field, the Image button, the first message field, and the preview" caption="The Intro step">
+<ScreenStep src="/img/screens/en/simple-intro.webp" alt="The Intro step. You can see the Intro 1 chip and the add button, the title field, the Image button, the Add a first-scene image card, the first message field, and the preview" caption="The Intro step">
 
 1. Write the **Opening title**. It's the name users see when they pick a starting scene.
 2. Write the first message in the field below. It can be up to 2,000 characters. Put actions and narration between `*asterisks*` and dialogue inside `"double quotes"`, and they look the same as in a chat.
-3. Check how it will look in the chat in **Preview** below the field.
+3. On the **Add a first-scene image** card, select **Add image** and pick the image you uploaded in the Assets step. A line like `img:[AB3K9X]` goes in at the very start of the first message. An opening needs at least one image before you can go on to the next step.
+4. Check how it will look in the chat in **Preview** below the field.
 
 </ScreenStep>
 
@@ -126,7 +127,7 @@ The intro is the first message the AI sends when a chat starts.
 "Welcome to Seoul. Well, under Seoul~ So, {{user}}. Besides your name, do you remember anything?"
 ```
 
-`{{user}}` in the intro turns into the user's name when they chat. In the preview it shows as it is. How to put images in the intro is in [Assets and AI images](/create/simple/assets#put-images-in-the-intro).
+`{{user}}` in the intro turns into the user's name when they chat. In the preview it shows as it is. How to put an image somewhere else in the text is in [Assets and AI images](/create/simple/assets#put-images-in-the-intro).
 
 ## 4. Choose the settings
 
@@ -171,13 +172,23 @@ In the **Settings** step, choose every item marked with a red `*`. Start with **
 
 <ScreenStep src="/img/screens/en/simple-finish.webp" device="part" alt="The Done button below the Optional step" caption="The Done button on the last step">
 
-On the last step, **Optional**, the button turns into **Done**. Select it and it checks every step again and makes the work. If something is missing, a message appears. Go back to that step as the message says, fill it in, and select **Done** again.
+On the last step, **Optional**, the button turns into **Done**. Select it and it checks every step again. If something is missing, a message appears. Go back to that step as the message says, fill it in, and select **Done** again.
+
+</ScreenStep>
+
+<ScreenStep src="/img/screens/en/simple-launch-check.webp" alt="The Check before you publish screen. It has two tabs, What users see and What goes to the AI. Each dashed group has a tag with a tab name and a field name, and the Keep editing and Publish buttons are at the bottom" caption="Check before you publish">
+
+When everything is filled in, the **Check before you publish** screen opens. The work hasn't been made yet.
+
+- **What users see**: What will show on the work page. The tag on each dashed group tells you which step and field that content came from.
+- **What goes to the AI**: Shows what the AI reads on every reply, what it reads only when a condition is met, and what it never reads, in separate groups.
+- If you see something to fix, select **Keep editing**. If it looks good, select **Publish**.
 
 </ScreenStep>
 
 <ScreenStep src="/img/screens/en/first-complete.webp" alt="The Work complete screen. Below the work card are the Under Review label and the View work and Manage works buttons" caption="The Work complete screen">
 
-When everything is filled in, the **Work complete** screen opens.
+Select **Publish** and the work is made, and the **Work complete** screen opens.
 
 - A work set to public shows **Under Review**. You can chat with it right now, and other users can see it once review is done.
 - Select **View work** to chat with it right away. If you spot something to fix, select **Edit** in **Manage works**.
@@ -199,6 +210,13 @@ Some image has no situation description. Select the image whose card shows **Ent
 <summary>It says "Please select a profile image."</summary>
 
 Select the <strong>★</strong> at the top left of an image card to set the profile image. The first image you upload becomes it automatically, but a work made earlier, or one with no profile image set, needs you to set it yourself.
+
+</details>
+
+<details>
+<summary>It says "Please add a first-scene image to the opening."</summary>
+
+The opening has no image. In the **Intro** step, select **Add image** on the **Add a first-scene image** card and pick an image. If you made several openings, each one needs an image.
 
 </details>
 

@@ -5,18 +5,18 @@ description: Learn how review and going public work after you finish a work, how
 slug: /create/publish
 sidebar_position: 3
 last_update:
-  date: 2026-10-04
+  date: 2026-12-01
 ---
 
 # Publish and edit
 
-Once your work is complete, a work set to public goes through review before other users see it. In Simple mode you select **Done** on the last step, and in Expert mode you select **Publish** in the top bar, to make the work. You can edit your works any time from **Profile → Content Management**.
+Once your work is complete, a work set to public goes through review before other users see it. To make the work, in Simple mode you select **Done** on the last step and then **Publish** on the **Check before you publish** screen. In Expert mode you select **Publish** in the top bar. You can edit your works any time from **Profile → Content Management**.
 
 ## From Publish to public
 
 | Stage | What happens |
 | --- | --- |
-| Publish | Checks the required items and saves the work. If something is missing, it shows a message. In Expert mode, it also takes you to that tab. |
+| Publish | Checks the required items and saves the work. If something is missing, it shows a message. In Expert mode, it also takes you to that tab. In Simple mode, once the check passes it shows the **Check before you publish** screen first, and it saves when you select **Publish**. |
 | Review | Checks safety rules and quality. We notify you when it's done. |
 | Public | Other users can find the work and chat with it. |
 
@@ -110,7 +110,7 @@ If a review rejects your work, its card shows **Rejected**.
 
 1. Select **Edit** in **Content Management**.
 2. In **Settings → Visibility**, choose **Public**.
-3. For an Expert mode work, select **Apply changes**. For a Simple mode work, select the next button to save. Review starts then. In Simple mode you can also save with **Done** on the last step.
+3. For an Expert mode work, select **Apply changes**. For a Simple mode work, select the next button to save. Review starts then. In Simple mode you can also select **Done** on the last step and save with **Publish**.
 
 ## Delete a work
 

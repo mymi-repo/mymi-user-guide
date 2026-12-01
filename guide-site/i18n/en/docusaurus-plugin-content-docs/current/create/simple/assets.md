@@ -5,7 +5,7 @@ description: Upload images or make them with AI in Simple mode's Assets step, wr
 slug: /create/simple/assets
 sidebar_position: 4
 last_update:
-  date: 2026-11-19
+  date: 2026-12-01
 ---
 
 # Assets and AI images
@@ -18,7 +18,7 @@ In the Android app, you get a set number of free AI images each week, and the sc
 
 ## What the Assets step looks like
 
-<ScreenStep src="/img/screens/en/simple-assets-overview.webp" alt="The Assets step. At the top are the guidance text and the AI Image button, and below are the Add Asset slot and image cards in two columns. Each card has a star, a delete button, the image name, the character name, and the situation description" caption="The Assets step">
+<ScreenStep src="/img/screens/en/simple-assets-overview.webp" alt="The Assets step. At the top is the collapsed How assets work card, then the guidance text and the AI Image button, and below are the Add Asset slot and image cards in two columns. Each card has a star, a delete button, the image name, the character name, and the situation description" caption="The Assets step">
 
 1. **AI Image**: Opens the window for making images in MYMI.
 2. **Add Asset**: Upload an image, or bring in an image you made with AI.
@@ -26,6 +26,7 @@ In the Android app, you get a set number of free AI images each week, and the sc
 
 </ScreenStep>
 
+- The **How assets work** card at the top shows with an example how the AI reads situation descriptions and picks an image. Select the card's title row to collapse or expand it.
 - You can add up to 200 images.
 - MYMI gives each image name (`img:AB3K9X`) as 6 uppercase letters and digits. You can't change it.
 - On a card with no situation description, the description area has a red border.
@@ -163,7 +164,9 @@ A locked image is hidden from users, and it's released only to the user whose ch
 
 ## Put images in the intro
 
-The intro is a first message you write in advance, so you also choose where the images go.
+The intro is a first message you write in advance, so you also choose where the images go. Each opening needs at least one image before you can go on to the next step.
+
+An opening with no image shows the **Add a first-scene image** card. Select **Add image** on the card and pick an image, and it goes in at the very start of the first message. To put an image somewhere else, follow the steps below.
 
 <ScreenStep src="/img/screens/en/simple-intro-insert.webp" alt="The Insert Asset Image window in the Intro step. Asset images are shown in a grid" caption="Insert Asset Image">
 

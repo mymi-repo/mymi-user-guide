@@ -5,12 +5,14 @@ description: "Use Simple mode's optional steps: lore sent on a keyword, shortcut
 slug: /create/simple/extras
 sidebar_position: 5
 last_update:
-  date: 2026-11-26
+  date: 2026-12-01
 ---
 
 # Lorebook, shortcuts, components, and optional items
 
 **Lorebook**, **Shortcuts**, **Components**, and **Optional** are optional steps. You can complete a work with them empty, and you fill them in when you want to add them. If you do add something, you have to fill in all its required fields before the next button lets you move on.
+
+At the top of the Lorebook, Shortcuts, and Components steps there's a card, such as **How the lorebook works**, that shows with an example how the feature works in a chat. Select the card's title row to collapse or expand it.
 
 ## Lorebook
 
@@ -18,7 +20,7 @@ The lorebook is **a set of settings whose content reaches the AI only when a key
 
 The AI reads what you write in the story setting every time, but it reads a lore entry only when its keyword comes up. If you keep the settings needed every time in the story setting and characters of the Basic Info step, and the ones that come up now and then in the lorebook, the story setting stays short.
 
-<ScreenStep src="/img/screens/en/simple-lorebook.webp" alt="The Lorebook step. Below the 2/100 count and the guidance text, two lore entries, The Bureau and Exit 7, are shown folded, with the Add entry button" caption="The Lorebook step">
+<ScreenStep src="/img/screens/en/simple-lorebook.webp" alt="The Lorebook step. Below the collapsed How the lorebook works card, the 2/100 count, and the guidance text, two lore entries, The Bureau and Exit 7, are shown folded, with the Add entry button" caption="The Lorebook step">
 
 1. Select **Add entry**. You can make up to 100.
 2. Unfold the card and fill in the **Name**, **Keywords**, and **Content**.
@@ -55,7 +57,7 @@ A shortcut **sends an instruction you wrote in advance to the AI along with a us
 
 Lore entries are sent automatically when their keyword comes up in a chat, but a shortcut is sent only when a user picks it.
 
-<ScreenStep src="/img/screens/en/simple-shortcuts.webp" alt="The Shortcuts step. Below the 2/10 count and the guidance text, the /diary shortcut card is unfolded with its name, description, and instruction, and Add shortcut and Import from my shortcuts are below it" caption="The Shortcuts step">
+<ScreenStep src="/img/screens/en/simple-shortcuts.webp" alt="The Shortcuts step. Below the collapsed How shortcuts work card, the 2/10 count, and the guidance text, the /diary shortcut card is unfolded with its name, description, and instruction, and Add shortcut and Import from my shortcuts are below it" caption="The Shortcuts step">
 
 1. Select **Add shortcut**. You can make up to 10 per work.
 2. Unfold the card and fill in the **Name**, **Description**, and **Instruction**.
@@ -92,7 +94,7 @@ These are the example work's shortcuts.
 
 A component is **UI the AI shows during a chat**. Build things you want to show, like a status window, an inventory, or choices, and the AI calls them when needed. You can make one without knowing code by using **Create with Google AI Studio**.
 
-<ScreenStep src="/img/screens/en/simple-components.webp" alt="The Components step. At the top is Create with Google AI Studio (How to use, Copy work info, Open Google AI Studio), with a StatusWindow component card and its preview, and the Add component button" caption="The Components step">
+<ScreenStep src="/img/screens/en/simple-components.webp" alt="The Components step. At the top is the collapsed How components work card, and below it is Create with Google AI Studio (How to use, Copy work info, Open Google AI Studio), with a StatusWindow component card and its preview, and the Add component button" caption="The Components step">
 
 1. Select **Add component** to make a card.
 2. Unfold the card and paste your code into the **JSX code** field. The function name and variables are read from the code automatically.
@@ -184,7 +186,7 @@ You can make an intro page by chatting with Gemini, even without knowing HTML. S
 2. Select **Open Google AI Studio**. If it's your first time, make your own workspace with **Remix**.
 3. Paste the work info into the input, add a line or two about what you want below it, and send.
 4. When it's done, check at the top that **Profile HTML** is selected, then select **Copy code for MYMI**.
-5. Under Description in MYMI, choose **Use** and paste it into the HTML field. Check it in the preview, then select **Done**.
+5. Under Description in MYMI, choose **Use** and paste it into the HTML field. Check it in the preview, select **Done**, and then select **Publish** on the **Check before you publish** screen.
 
 Select **How to use** to open step-by-step instructions. To see the actual AI Studio screens, go to [Follow along in Google AI Studio](/create/ai-studio).
 

@@ -5,7 +5,7 @@ description: Simple mode's character and count limits, required items for each s
 slug: /create/simple/reference
 sidebar_position: 7
 last_update:
-  date: 2026-11-26
+  date: 2026-12-01
 ---
 
 # Fields and limits
@@ -26,6 +26,7 @@ This page collects the limits and rules of the Simple mode screen. The details o
 | | AI images made at once | Up to 2 base images and 1 variant image |
 | Intro | Openings | Required · at least 1, each with both a title and content |
 | | Content | 2,000 characters |
+| | First-scene image | Required for every opening · at least 1 |
 | Settings | Genres | Required · 1–2 |
 | | Hashtags | Required · at least 1 (not counting the audience) |
 | | Publishing scope · Monetization limits · Image source · Audience · Marketing consent | Required |
@@ -48,13 +49,13 @@ This page collects the limits and rules of the Simple mode screen. The details o
 
 ## What's checked at Next and Done
 
-When you select the next button or **Done**, it checks in the order below and shows the message for the first item it catches. **Done** checks all eight steps again.
+When you select the next button or **Done**, it checks in the order below and shows the message for the first item it catches. **Done** checks all eight steps again. When everything passes, the **Check before you publish** screen opens, and the work is made only when you select **Publish** there.
 
 | Order | Step | What's checked |
 | --- | --- | --- |
 | 1 | Basic Info | Title, one-line description, story setting, at least 1 character, each character's name and description, duplicate names |
 | 2 | Assets | At least 1 image, a profile image, and a situation description for every image |
-| 3 | Intro | At least 1 opening, and that each has a title and content |
+| 3 | Intro | At least 1 opening, and that each has a title, content, and an image |
 | 4 | Settings | In the order Genres → Hashtags → Publishing scope → Monetization limits → Image source → Audience → Content rating → Marketing consent |
 | 5 | Lorebook | A name, keywords, and content for each lore entry you added |
 | 6 | Shortcuts | A name, description, and instruction for each shortcut you added |
@@ -70,7 +71,7 @@ Simple mode sends images in the way you chose in **Settings → Image Output Ins
 | Internal Images | `img:[name]` | Images uploaded to Assets. The card shows the name, like `img:AB3K9X` |
 | External Images | `![](image address)` | External image addresses written in the settings |
 
-In the intro, write it like `img:[AB3K9X]`. The name is 6 uppercase letters and digits chosen by MYMI. With internal images, the AI goes by the **situation description** you wrote for each asset and the character you linked to decide which image to put in. With external images, the situation descriptions aren't passed to the AI, and it puts in images by the image addresses or address rules written in the settings. If it can't tell an address, it doesn't put an image in.
+In the intro, write it like `img:[AB3K9X]`. The name is 6 uppercase letters and digits chosen by MYMI. The first-scene image every opening needs is either an `img:[name]` line for an image in your assets or a `![](image address)` line. With internal images, the AI goes by the **situation description** you wrote for each asset and the character you linked to decide which image to put in. With external images, the situation descriptions aren't passed to the AI, and it puts in images by the image addresses or address rules written in the settings. If it can't tell an address, it doesn't put an image in.
 
 :::warning[Not used in Expert mode]
 `img:[name]` is Simple mode syntax. In a work made in Expert mode, use the codes in the Assets tab and `![]({{URL}}/A/1.webp)`.
@@ -88,7 +89,7 @@ In the intro's preview they aren't replaced and show as they are. `{{char}}` put
 
 | Situation | When it's saved |
 | --- | --- |
-| Every work | When you select the next button, when you go forward by selecting a tab, and when you select **Done**. Everything you changed before then is saved together |
+| Every work | When you select the next button, when you go forward by selecting a tab, and when you select **Publish** on the **Check before you publish** screen. Everything you changed before then is saved together. Selecting **Done** alone doesn't save |
 | Assets | Uploading and deleting images, **saving** a situation description, and changing the ★ profile image reach the work right away |
 | A published work | The moment it's saved, other users see the change too |
 

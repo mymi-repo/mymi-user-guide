@@ -4,7 +4,7 @@ description: "See on the actual AI Studio screens how to make components and des
 slug: /create/ai-studio
 sidebar_position: 4
 last_update:
-  date: 2026-11-20
+  date: 2026-12-01
 ---
 
 # Follow along in Google AI Studio
@@ -84,7 +84,7 @@ Paste the code and the sentence you copied into the fields below, check the look
 |---|---|---|---|
 | Simple mode component | **Add component** → **JSX code** field | **Usage Description** field | The arrow button at the bottom right |
 | Expert mode component | **Add component** → **JSX code** field in the Components tab | Prompt tab. With Basic, that component's field under **Component output rules** | **Save draft** |
-| Simple mode description | **Use** under Description in the Optional step → HTML field | None | **Done** |
+| Simple mode description | **Use** under Description in the Optional step → HTML field | None | **Done** → **Publish** |
 | Expert mode description | **Description** field in the Basic info tab | None | **Save draft** |
 
 ## Next time, open it from 'My apps'

@@ -5,12 +5,14 @@ description: 說明簡易模式四個選填步驟（設定集、捷徑、元件�
 slug: /create/simple/extras
 sidebar_position: 5
 last_update:
-  date: 2026-11-26
+  date: 2026-12-01
 ---
 
 # 設定集、捷徑、元件與選填
 
 **設定集**、**捷徑**、**元件**、**選填**是選填步驟。空著也可以完成作品，想加入時再填寫即可。如果加入了，裡面的必填欄位都要填好，才能用下一步按鈕往下走。
+
+設定集、捷徑、元件步驟的最上方，各有一張用範例說明該功能在聊天中如何運作的卡片（例如**設定集是這樣運作的**）。點選卡片的標題列，可以收合或展開。
 
 ## 設定集 {/* #lorebook */}
 
@@ -18,7 +20,7 @@ last_update:
 
 寫在世界觀的文字，AI 每次都會讀，但條目只有在關鍵字出現時才會讀。把每次都需要的設定放在基本資訊步驟的世界觀和角色，偶爾才出現的設定放在設定集，就能讓世界觀保持簡短。
 
-<ScreenStep src="/img/screens/zh-TW/simple-lorebook.webp" alt="設定集步驟。2/100 的顯示與說明文字下方，管理局和 7 號出口兩個條目呈收合狀態，並有新增設定按鈕" caption="設定集步驟">
+<ScreenStep src="/img/screens/zh-TW/simple-lorebook.webp" alt="設定集步驟。收合的設定集是這樣運作的卡片、2/100 的顯示與說明文字下方，管理局和 7 號出口兩個條目呈收合狀態，並有新增設定按鈕" caption="設定集步驟">
 
 1. 點選**新增設定**。最多可以建立 100 個。
 2. 展開卡片，填寫**名稱**、**關鍵字**、**內容**。
@@ -55,7 +57,7 @@ last_update:
 
 設定集會在對話中出現關鍵字時自動傳出，捷徑則只有在使用者選擇呼叫時才會傳出。
 
-<ScreenStep src="/img/screens/zh-TW/simple-shortcuts.webp" alt="捷徑步驟。2/10 的顯示與說明文字下方，/日記 捷徑卡片展開，顯示名稱、說明、指令內容，下方有新增捷徑與從我的捷徑匯入" caption="捷徑步驟">
+<ScreenStep src="/img/screens/zh-TW/simple-shortcuts.webp" alt="捷徑步驟。收合的捷徑是這樣運作的卡片、2/10 的顯示與說明文字下方，/日記 捷徑卡片展開，顯示名稱、說明、指令內容，下方有新增捷徑與從我的捷徑匯入" caption="捷徑步驟">
 
 1. 點選**新增捷徑**。一部作品最多可以建立 10 個。
 2. 展開卡片，填寫**名稱**、**說明**、**指令內容**。
@@ -92,7 +94,7 @@ last_update:
 
 元件是 **AI 在聊天中顯示的 UI**。把想顯示的東西做好，例如狀態視窗、道具欄、選項，AI 就會在需要時呼叫。不懂程式碼，也可以透過**用 Google AI Studio 製作**來做。
 
-<ScreenStep src="/img/screens/zh-TW/simple-components.webp" alt="元件步驟。上方有用 Google AI Studio 製作（使用指南、複製作品資訊、開啟 Google AI Studio），StatusWindow 元件卡片與預覽，以及新增元件按鈕" caption="元件步驟">
+<ScreenStep src="/img/screens/zh-TW/simple-components.webp" alt="元件步驟。最上方是收合的元件是這樣運作的卡片，接著有用 Google AI Studio 製作（使用指南、複製作品資訊、開啟 Google AI Studio），StatusWindow 元件卡片與預覽，以及新增元件按鈕" caption="元件步驟">
 
 1. 點選**新增元件**，建立卡片。
 2. 展開卡片，把程式碼貼到 **JSX 程式碼**欄位。函式名稱和變數會自動從程式碼讀取。
@@ -184,7 +186,7 @@ AI 會讀取元件的名稱、使用描述、變數與預設值，並在適當�
 2. 點選**開啟 Google AI Studio**。第一次使用時，用 **Remix** 建立自己的工作室。
 3. 在輸入框貼上作品資訊，再在下方寫一兩行想要的樣子後送出。
 4. 完成後，在上方確認已選擇**作品介紹 HTML**，再點選**複製 MYMI 程式碼**。
-5. 在 MYMI 的詳細說明選擇**使用**，貼到 HTML 輸入欄。用預覽確認後點選**完成**。
+5. 在 MYMI 的詳細說明選擇**使用**，貼到 HTML 輸入欄。用預覽確認後點選**完成**，再在**發布前請確認**畫面點選**發布**。
 
 點選**使用指南**，會開啟分步驟的說明。實際的 AI Studio 畫面請見[跟著 Google AI Studio 畫面操作](/create/ai-studio)。
 

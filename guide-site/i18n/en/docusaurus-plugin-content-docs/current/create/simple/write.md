@@ -4,7 +4,7 @@ description: Tips for writing the story setting, characters, and secrets in Simp
 slug: /create/simple/write
 sidebar_position: 3
 last_update:
-  date: 2026-10-07
+  date: 2026-12-01
 ---
 
 # Write the settings and the intro
@@ -70,14 +70,15 @@ You can write up to **10,000 characters** in the story setting, character descri
 
 ## The intro
 
-The intro is the first message the AI sends when a chat starts. It's the first scene users meet, so it sets the first impression of your work. You need at least 1 opening.
+The intro is the first message the AI sends when a chat starts. It's the first scene users meet, so it sets the first impression of your work. You need at least 1 opening, and each opening needs at least one first-scene image.
 
-<ScreenStep src="/img/screens/en/simple-intro.webp" alt="The Intro step. You can see the Opening 1 chip and the add button, the title field, the Image button, the first message field, and the preview" caption="The Intro step">
+<ScreenStep src="/img/screens/en/simple-intro.webp" alt="The Intro step. You can see the Opening 1 chip and the add button, the title field, the Image button, the Add a first-scene image card, the first message field, and the preview" caption="The Intro step">
 
 1. Write the **Opening title**. It's the name users see when they pick a starting scene.
 2. Write the first message in the field below. It can be up to 2,000 characters. The number below the field is how many you've written.
-3. Select **Clear** to erase this opening's text. Other openings and the title stay as they are.
-4. Check how it will look in the chat in **Preview**.
+3. Add a first-scene image. An opening with no image shows the **Add a first-scene image** card. Select **Add image** on the card and pick an image, and it goes in at the very start of the first message.
+4. Select **Clear** to erase this opening's text. Other openings and the title stay as they are.
+5. Check how it will look in the chat in **Preview**.
 
 Select **Add** next to the opening chips to make more. If you make several, users pick one when they start a chat. You can delete one with the trash icon on its chip, but you can't delete the only opening.
 
@@ -106,7 +107,7 @@ Write the first message the way it looks in a chat.
 In a work with several characters, `{{char}}` puts in the work's title instead of a character's name. In the intro, write the name out, like "Kang Min-woo".
 :::
 
-How to put asset images in the intro is in [Assets and AI images](/create/simple/assets#put-images-in-the-intro).
+When a chat starts, the first-scene image is the first thing shown, and it stays on screen until the AI picks the next image. How to put an image somewhere else in the text is in [Assets and AI images](/create/simple/assets#put-images-in-the-intro).
 
 ### Tips for a good first scene
 
@@ -134,6 +135,13 @@ Two or more characters have the same name. English names are treated as the same
 <summary>It says an opening's title or content is empty</summary>
 
 Some opening you made has no title or no content. Select the opening chips one at a time to check. Delete any opening you won't use with the trash icon on its chip.
+
+</details>
+
+<details>
+<summary>It says "Please add a first-scene image to the opening."</summary>
+
+Some opening has no image. After the message appears, the opening with no image is already selected in the **Intro** step. Select **Add image** on the **Add a first-scene image** card and pick an image. If you made several openings, each one needs an image.
 
 </details>
 
