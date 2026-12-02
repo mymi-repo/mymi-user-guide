@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="706" viewBox="0 0 760 706" role="img" aria-labelledby="title desc">
+<title id="title">第一句，跟著開場時的關係走</title><desc id="desc">虛構示例：初次見面時問他為什麼坐在門口，訂婚後初見時同樣客氣地回禮，已經交往時體貼疲憊的她，結婚一年後告訴他不會再推開</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.big{font-size:40px;font-weight:700;fill:#f4edff}.b{font-size:26px;fill:#d7d4e0}.s{font-size:23px;fill:#b9b4c6}.n{font-size:27px;font-weight:700;fill:#f4edff}.q{font-size:26px;fill:#f6d6e6}.chip{font-size:24px;font-weight:700;fill:#19151f}.r{font-size:24px;fill:#d7d4e0}.rq{font-size:24px;fill:#f6d6e6}</style>
+<rect width="760" height="706" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">第一句，跟著開場時的關係走</text>
+<text x="36" y="96" class="s" text-anchor="start">角色的話取自開場白；你的回覆是為了說明而虛構的</text>
+<rect x="26" y="128" width="708" height="124" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="50" y="168" class="n" text-anchor="start">初次見面</text>
+<text x="210" y="168" class="s" text-anchor="start">角色</text>
+<text x="266" y="168" class="rq" text-anchor="start">「我是你的守護天使。」</text>
+<text x="210" y="220" class="s" text-anchor="start">你</text>
+<text x="266" y="220" class="r" text-anchor="start">「……那你為什麼會坐在我家門口？」</text>
+<rect x="26" y="270" width="708" height="124" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="50" y="310" class="n" text-anchor="start">訂婚後初見</text>
+<text x="210" y="310" class="s" text-anchor="start">角色</text>
+<text x="266" y="310" class="rq" text-anchor="start">「往後請多指教。」</text>
+<text x="210" y="362" class="s" text-anchor="start">你</text>
+<text x="266" y="362" class="r" text-anchor="start">「也請您多多指教，謝謝您出來迎接。」</text>
+<rect x="26" y="412" width="708" height="124" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="50" y="452" class="n" text-anchor="start">已經交往</text>
+<text x="210" y="452" class="s" text-anchor="start">角色</text>
+<text x="266" y="452" class="rq" text-anchor="start">「我現在很累。」</text>
+<text x="210" y="504" class="s" text-anchor="start">你</text>
+<text x="266" y="504" class="r" text-anchor="start">「那我不吵你，先幫你倒杯水。」</text>
+<rect x="26" y="554" width="708" height="124" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="50" y="594" class="n" text-anchor="start">結婚一年後</text>
+<text x="210" y="594" class="s" text-anchor="start">角色</text>
+<text x="266" y="594" class="rq" text-anchor="start">「又要...推開我了嗎？」</text>
+<text x="210" y="646" class="s" text-anchor="start">你</text>
+<text x="266" y="646" class="r" text-anchor="start">「不會了。這一次，我想好好聽你說。」</text>
+</svg>

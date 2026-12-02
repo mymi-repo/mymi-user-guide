@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="730" viewBox="0 0 760 730" role="img" aria-labelledby="title desc">
+<title id="title">開場時，兩人走到了哪一步</title><desc id="desc">依4部作品的作品頁與開場白：里埃爾是初次見面，阿爾特納是訂婚後第一次見面，白智賢是已經交往，伊恩·盧卡斯是結婚一年後</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.big{font-size:40px;font-weight:700;fill:#f4edff}.b{font-size:26px;fill:#d7d4e0}.s{font-size:23px;fill:#b9b4c6}.n{font-size:27px;font-weight:700;fill:#f4edff}.q{font-size:26px;fill:#f6d6e6}.chip{font-size:24px;font-weight:700;fill:#19151f}.r{font-size:24px;fill:#d7d4e0}.rq{font-size:24px;fill:#f6d6e6}</style>
+<rect width="760" height="730" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">開場時，兩人走到了哪一步</text>
+<text x="36" y="96" class="s" text-anchor="start">依作品頁與開場白；台詞是角色在開場白最後說的話（12月2日）</text>
+<path d="M96 150 L96 600" stroke="#59406f" stroke-width="4"/>
+<rect x="26" y="130" width="140" height="44" rx="22" fill="#a678e8"/>
+<text x="96" y="161" class="chip" text-anchor="middle">初次見面</text>
+<rect x="186" y="124" width="548" height="128" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="210" y="160" class="n" text-anchor="start">里埃爾｜女性向</text>
+<text x="210" y="198" class="b" text-anchor="start">深夜回家，陌生的守護天使坐在玄關前</text>
+<text x="210" y="234" class="q" text-anchor="start">「我是你的守護天使。」</text>
+<rect x="26" y="280" width="140" height="44" rx="22" fill="#e8a6c8"/>
+<text x="96" y="311" class="chip" text-anchor="middle">訂婚後初見</text>
+<rect x="186" y="274" width="548" height="128" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="210" y="310" class="n" text-anchor="start">阿爾特納｜女性向</text>
+<text x="210" y="348" class="b" text-anchor="start">被送到公爵宅邸，未婚夫在玄關迎接</text>
+<text x="210" y="384" class="q" text-anchor="start">「往後請多指教。」</text>
+<rect x="26" y="430" width="140" height="44" rx="22" fill="#a678e8"/>
+<text x="96" y="461" class="chip" text-anchor="middle">已經交往</text>
+<rect x="186" y="424" width="548" height="128" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="210" y="460" class="n" text-anchor="start">白智賢｜男性向</text>
+<text x="210" y="498" class="b" text-anchor="start">下了舞台的偶像女友，只對你冷淡</text>
+<text x="210" y="534" class="q" text-anchor="start">「我現在很累。」</text>
+<rect x="26" y="580" width="140" height="44" rx="22" fill="#e8a6c8"/>
+<text x="96" y="611" class="chip" text-anchor="middle">結婚一年後</text>
+<rect x="186" y="574" width="548" height="128" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="210" y="610" class="n" text-anchor="start">伊恩·盧卡斯｜女性向</text>
+<text x="210" y="648" class="b" text-anchor="start">回到婚後一年，皇帝還不知道你回來了</text>
+<text x="210" y="684" class="q" text-anchor="start">「又要...推開我了嗎？」</text>
+</svg>
