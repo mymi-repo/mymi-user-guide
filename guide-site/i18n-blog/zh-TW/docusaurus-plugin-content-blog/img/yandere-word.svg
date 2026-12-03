@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="630" viewBox="0 0 760 630" role="img" aria-labelledby="title desc">
+<title id="title">「病嬌」兩個字從哪裡來</title><desc id="desc">依維基百科中文版：病嬌由病態（日語病んでる）和嬌羞（日語デレ）合成，日語是ヤンデレ，也叫黑嬌；這裡的病不是體弱多病，條目也說嚴格來說病嬌沒有精神醫學理論的研究背景</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.big{font-size:64px;font-weight:700;fill:#f4edff}.mid{font-size:40px;font-weight:700;fill:#f4edff}.b{font-size:26px;fill:#d7d4e0}.s{font-size:23px;fill:#b9b4c6}.n{font-size:27px;font-weight:700;fill:#f4edff}.c{font-size:23px;fill:#d7d4e0}.q{font-size:25px;fill:#f6d6e6}.chip{font-size:24px;font-weight:700;fill:#19151f}.x{font-size:26px;font-weight:700;fill:#e8a6c8}</style>
+<rect width="760" height="630" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">「病嬌」兩個字從哪裡來</text>
+<text x="36" y="96" class="s" text-anchor="start">依維基百科中文版「病嬌」條目</text>
+<rect x="26" y="128" width="300" height="170" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="176" y="200" class="mid" text-anchor="middle">病態</text>
+<text x="176" y="250" class="s" text-anchor="middle">日語「病んでる」</text>
+<text x="380" y="228" class="mid" text-anchor="middle">＋</text>
+<rect x="434" y="128" width="300" height="170" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="584" y="200" class="mid" text-anchor="middle">嬌羞</text>
+<text x="584" y="250" class="s" text-anchor="middle">日語「デレ」</text>
+<rect x="26" y="320" width="708" height="150" rx="16" fill="#2b213a" stroke="#a678e8" stroke-width="2"/>
+<text x="380" y="392" class="big" text-anchor="middle">病嬌</text>
+<text x="380" y="440" class="s" text-anchor="middle">日語「ヤンデレ」，也叫「黑嬌」</text>
+<rect x="26" y="494" width="250" height="56" rx="28" fill="#4a3d5c"/>
+<text x="151" y="531" class="x" text-anchor="middle">✕ 體弱多病</text>
+<text x="296" y="531" class="b" text-anchor="start">這裡的「病」不是這個意思</text>
+<text x="36" y="600" class="s" text-anchor="start">條目也說：嚴格來說病嬌沒有精神醫學理論的研究背景</text>
+</svg>
