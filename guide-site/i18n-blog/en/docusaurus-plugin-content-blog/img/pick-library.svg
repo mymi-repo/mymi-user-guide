@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="678" viewBox="0 0 760 678" role="img" aria-labelledby="title desc">
+<title id="title">Where works for women and for men differ</title><desc id="desc">Among public all-ages works on MYMI&#x27;s English version that search engines can index, as of December 4, 2026: of 741 works tagged For Women only, 67% are Romance, 30% Fantasy, 25% BL, 8% Slice of life and 8% Simulation; of 666 works tagged For Men only, 48% are Romance, 36% Fantasy, 1 work BL, 17% Slice of life and 29% Simulation.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.b{font-size:22px;fill:#d7d4e0}.lab{font-size:22px;font-weight:600;fill:#f4edff}.v{font-size:19px;font-weight:600;fill:#d7d4e0}.f{font-size:18px;fill:#9f99ad}</style>
+<rect width="760" height="678" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">Where works for women and for men differ</text>
+<text x="36" y="90" class="s" text-anchor="start">Share of works carrying each genre chip, by audience tag</text>
+<rect x="36" y="114" width="18" height="18" rx="3" fill="#e5739f"/>
+<text x="62" y="130" class="b" text-anchor="start">#For Women only (741 works)</text>
+<rect x="372" y="114" width="18" height="18" rx="3" fill="#8f6ae0"/>
+<text x="398" y="130" class="b" text-anchor="start">#For Men only (666 works)</text>
+<text x="36" y="202" class="lab" text-anchor="start">Romance</text>
+<path d="M210,174 H501 Q505,174 505,178 V194 Q505,198 501,198 H210 Z" fill="#e5739f"/>
+<text x="515" y="193" class="v" text-anchor="start">67%</text>
+<path d="M210,200 H417 Q421,200 421,204 V220 Q421,224 417,224 H210 Z" fill="#8f6ae0"/>
+<text x="431" y="219" class="v" text-anchor="start">48%</text>
+<text x="36" y="276" class="lab" text-anchor="start">Fantasy</text>
+<path d="M210,248 H338 Q342,248 342,252 V268 Q342,272 338,272 H210 Z" fill="#e5739f"/>
+<text x="352" y="267" class="v" text-anchor="start">30%</text>
+<path d="M210,274 H364 Q368,274 368,278 V294 Q368,298 364,298 H210 Z" fill="#8f6ae0"/>
+<text x="378" y="293" class="v" text-anchor="start">36%</text>
+<text x="36" y="350" class="lab" text-anchor="start">BL</text>
+<path d="M210,322 H316 Q320,322 320,326 V342 Q320,346 316,346 H210 Z" fill="#e5739f"/>
+<text x="330" y="341" class="v" text-anchor="start">25%</text>
+<path d="M210,348 H211.5 Q213,348 213,349.5 V370.5 Q213,372 211.5,372 H210 Z" fill="#8f6ae0"/>
+<text x="221" y="367" class="v" text-anchor="start">1 work</text>
+<text x="36" y="424" class="lab" text-anchor="start">Slice of life</text>
+<path d="M210,396 H241 Q245,396 245,400 V416 Q245,420 241,420 H210 Z" fill="#e5739f"/>
+<text x="255" y="415" class="v" text-anchor="start">8%</text>
+<path d="M210,422 H281 Q285,422 285,426 V442 Q285,446 281,446 H210 Z" fill="#8f6ae0"/>
+<text x="295" y="441" class="v" text-anchor="start">17%</text>
+<text x="36" y="498" class="lab" text-anchor="start">Simulation</text>
+<path d="M210,470 H241 Q245,470 245,474 V490 Q245,494 241,494 H210 Z" fill="#e5739f"/>
+<text x="255" y="489" class="v" text-anchor="start">8%</text>
+<path d="M210,496 H334 Q338,496 338,500 V516 Q338,520 334,520 H210 Z" fill="#8f6ae0"/>
+<text x="348" y="515" class="v" text-anchor="start">29%</text>
+<line x1="210" y1="168" x2="210" y2="538" stroke="#59406f" stroke-width="2"/>
+<text x="36" y="572" class="f" text-anchor="start">A work has one or two story genres, and Simulation-format works add a</text>
+<text x="36" y="596" class="f" text-anchor="start">Simulation chip, so the bars don&#x27;t add up to 100%.</text>
+<text x="36" y="630" class="f" text-anchor="start">1,428 public all-ages works on MYMI&#x27;s English version that search engines</text>
+<text x="36" y="654" class="f" text-anchor="start">can index, December 4, 2026. 14 works with both tags and 7 with neither are left out.</text>
+</svg>
