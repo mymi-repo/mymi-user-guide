@@ -5,7 +5,7 @@ description: Learn to write the prompt the AI reads on every reply in two ways, 
 slug: /create/prompt
 sidebar_position: 4
 last_update:
-  date: 2026-10-03
+  date: 2026-12-04
 ---
 
 # Write the prompt
@@ -131,7 +131,7 @@ This is the same text as the example on the creation screen. The code table and 
 
 ### Image output rules
 Show the characters and backgrounds that actually appear in the scene as images, chosen from the code table below. At least one image per response — put the image of the scene's central character on its own line right before that character's first line or action, and when the focus moves to another character, add that character's image on a new line. When the expression or situation changes, change the situation code.
-Format: `![]({{URL}}/character code/situation code.webp)`; for other codes, `![]({{URL}}/other code.webp)`. Use only the codes in the table below exactly as written, never invent codes or paths that are not in the table, and never use the combinations listed under exceptions. Do not insert images of characters who are not in the scene.
+Format: `![]({{URL}}/character code/situation code.webp)`; for other codes, `![]({{URL}}/other code.webp)`. Use only the codes in the table below exactly as written, never invent codes or paths that are not in the table, and never use the combinations the exceptions mark as missing. Do not insert images of characters who are not in the scene.
 Character codes:
 A=Kang Min-woo
 B=Lee Seo-yeon
