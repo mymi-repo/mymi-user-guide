@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="596" viewBox="0 0 760 596" role="img" aria-labelledby="title desc">
+<title id="title">You come home late. Four types answer.</title><desc id="desc">Invented example, early in a chat. Tsundere: You&#x27;re late. Not that I was keeping track. Well? Don&#x27;t just stand in the doorway. Kuudere: You&#x27;re back. You missed dinner. I kept a plate. Yandere: Where were you? Next time, tell me first. I don&#x27;t like not knowing. Dandere: Oh. Welcome back.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.b{font-size:22px;fill:#d7d4e0}.lab{font-size:24px;font-weight:700;fill:#f4edff}.v{font-size:19px;font-weight:600;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.q{font-size:21px;font-style:italic;fill:#e9e4f2}.k{font-size:22px;font-weight:600;fill:#cdb8ff}.r{font-size:20px;fill:#b9b4c6}.rb{font-size:20px;font-weight:700;fill:#f4edff}</style>
+<rect width="760" height="596" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">You come home late. Four types answer.</text>
+<text x="36" y="92" class="s" text-anchor="start">Invented lines for this post, early in a chat, not from any MYMI work</text>
+<rect x="36" y="120" width="688" height="100" rx="14" fill="#241e2d"/>
+<text x="60" y="160" class="lab" text-anchor="start">Tsundere</text>
+<text x="220" y="160" class="q" text-anchor="start">“You’re late. Not that I was keeping track.”</text>
+<text x="220" y="194" class="q" text-anchor="start">“Well? Don’t just stand in the doorway.”</text>
+<rect x="36" y="234" width="688" height="100" rx="14" fill="#241e2d"/>
+<text x="60" y="274" class="lab" text-anchor="start">Kuudere</text>
+<text x="220" y="274" class="q" text-anchor="start">“You’re back. You missed dinner.”</text>
+<text x="220" y="308" class="q" text-anchor="start">“I kept a plate.”</text>
+<rect x="36" y="348" width="688" height="100" rx="14" fill="#241e2d"/>
+<text x="60" y="388" class="lab" text-anchor="start">Yandere</text>
+<text x="220" y="388" class="q" text-anchor="start">“Where were you? Next time, tell me first.”</text>
+<text x="220" y="422" class="q" text-anchor="start">“I don’t like not knowing.”</text>
+<rect x="36" y="462" width="688" height="100" rx="14" fill="#241e2d"/>
+<text x="60" y="502" class="lab" text-anchor="start">Dandere</text>
+<text x="220" y="502" class="q" text-anchor="start">“…Oh.”</text>
+<text x="220" y="536" class="q" text-anchor="start">“Welcome back.”</text>
+</svg>
