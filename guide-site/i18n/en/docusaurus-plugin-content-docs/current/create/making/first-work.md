@@ -1,28 +1,29 @@
 ---
 title: Create your first work in Expert mode
-description: Follow the example work "Underground Seoul" in Expert mode and go from a single cover image, a Basic preset prompt, and one opening to a published work.
+description: Follow the example work "Underground Seoul" in Expert mode and go from a cover, a first-scene image, a Basic preset prompt, and one opening to a published work.
 slug: /create/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-11-26
+  date: 2026-12-05
 ---
 
 # Create your first work in Expert mode
 
-You can complete a work without images or components. This page follows the example work **Underground Seoul** in **Expert mode**, filling in only the fields you need until you select **Publish**. If you'd rather just fill in fields, see [Create your first work in Simple mode](/create/simple/first-work).
+You can complete a work without components, a lorebook, or shortcuts. For images, you need just two: one for the cover and one for the first scene of the opening. This page follows the example work **Underground Seoul** in **Expert mode**, filling in only the fields you need until you select **Publish**. If you'd rather just fill in fields, see [Create your first work in Simple mode](/create/simple/first-work).
 
 :::tip[What you need]
-- 1 image for the cover (JPG, PNG, WEBP, GIF, HEIC · up to 5MB)
+- 2 images: 1 for the cover and 1 for the first scene of the chat (JPG, PNG, WEBP, GIF, HEIC · up to 5MB)
 - Notes on the world and the characters. If you don't have any, you can copy the examples below.
 :::
 
 | Step | Tab | What to fill in |
 | --- | --- | --- |
 | 1 | **Basic info** | Title, one-line description, cover, description, genres, hashtags |
-| 2 | **Prompt** | Choose Basic and write the work info |
-| 3 | **Openings** | The opening title and the first message |
-| 4 | **Settings** | Choose the five required items |
-| 5 | Top bar | **Publish** |
+| 2 | **Assets** | Upload one image for the first scene and set its code |
+| 3 | **Prompt** | Choose Basic and write the work info and what the image means |
+| 4 | **Openings** | The opening title, the first message, and the first-scene image |
+| 5 | **Settings** | Choose the five required items |
+| 6 | Top bar | **Publish**, then **Publish** on the **Check before you publish** screen |
 
 ## 1. Fill in Basic info
 
@@ -73,7 +74,22 @@ Add at least 1 **Hashtag**. Type it in the field and select **Add**, or press En
 
 You can leave **Creator guide** and **Recommended models** empty. How to fill them in is in [Decorate your work page](/create/profile).
 
-## 2. Write the prompt
+## 2. Upload the first-scene image
+
+Every opening needs a first-scene image, so start by uploading one image in the **Assets** tab. The example image is a quarantine station corridor with no characters in it, so leave it outside any folder.
+
+<ScreenStep src="/img/screens/en/first-assets.webp" alt="The Assets tab with one image outside any folder and BG1 written in its Code field. The collapsed How assets work card is at the top of the tab" caption="Assets tab">
+
+1. Select **Upload image** at the bottom of the tab and choose an image.
+2. In the **Code** field of the new row, write `BG1`. Codes use only letters and numbers.
+
+The **How assets work** card at the top of the tab shows how folders, numbers, and paths connect. Once you've read it, select **Collapse**.
+
+</ScreenStep>
+
+How to make images of each character's expressions is in [Prepare images](/create/images). For a first work, this one image is enough.
+
+## 3. Write the prompt
 
 What you write in the **Prompt** tab is the setting the AI reads every time it replies. At first, the **Basic** preset, where you only fill in fields, is the easiest.
 
@@ -82,7 +98,7 @@ What you write in the **Prompt** tab is the setting the AI reads every time it r
 1. Select **Prompt preset** and choose **Basic**. **Write it myself** is selected at first.
 2. In the **Work info** field, write the world, characters, hidden settings, and progression rules. Follow the same shape as the gray example that shows while the field is empty.
 
-The **Total N / 10,000** on the right is the sum of everything you've written in this tab.
+The **Total N / 10,000** on the right is the sum of everything you've written in this tab. The **How the prompt works** card at the top of the tab explains that the AI reads only this tab and shows the two ways to write it.
 
 </ScreenStep>
 
@@ -115,11 +131,21 @@ Here is the example work info. Split topics with `####`, and write each item as 
 - When {{user}} tries to recover their memories, Seo-yeon gives one clue at a time.
 ```
 
+<ScreenStep src="/img/screens/en/first-prompt-codes.webp" device="part" alt="Quarantine station corridor written in the BG1 field under Other codes in Image output rules" caption="Image output rules">
+
+Because you uploaded an image in the Assets tab, **Image output rules** now has a field for its code.
+
+3. In the `BG1` field under **Other codes**, write `quarantine station corridor`. The AI can't see images, so it picks them by the meaning you write here.
+
+If any code has no meaning, you can't publish.
+
+</ScreenStep>
+
 <ScreenStep src="/img/screens/en/first-prompt-composed.webp" device="part" alt="The assembled prompt field, where the Work info has been merged into the text" caption="The assembled prompt at the bottom of the tab">
 
 The **Assembled prompt** at the very bottom of the tab shows how the fields are combined and sent to the AI. It changes as you edit the fields.
 
-Once you add assets and components, **Image output rules** and **Component output rules** get fields for writing what each one means, and what you write is combined here too.
+The meaning you wrote in **Image output rules** is combined here too. If you add components, **Component output rules** appears as well.
 
 </ScreenStep>
 
@@ -127,18 +153,20 @@ Once you add assets and components, **Image output rules** and **Component outpu
 Write each character's role, personality, speech, and relationship on separate lines, and the AI is less likely to mix characters up. Put anything the AI must not reveal to the user first in **Hidden settings**, and how the story should move in **Progression rules**. [Write the prompt](/create/prompt) goes into more detail.
 :::
 
-## 3. Write the opening
+## 4. Write the opening
 
-The opening is the first message the AI sends when a chat starts.
+The opening is the first message the AI sends when a chat starts. Every opening needs a first-scene image.
 
-<ScreenStep src="/img/screens/en/first-greeting.webp" alt="The Openings tab with a title and a first message written" caption="Openings tab">
+<ScreenStep src="/img/screens/en/first-greeting.webp" alt="The Openings tab with a title and a first message written. Above them is the Add a first-scene image card with the Add image button" caption="Openings tab">
 
 1. Write the **Opening title**. It's the name users see when they choose a starting scene.
 2. Write the first message in the field below. Up to 2,000 characters. Put actions and narration between `*asterisks*` and dialogue inside `"double quotes"`, and they look just like in a chat.
+3. Select **Add image** on the blue **Add a first-scene image** card at the top, then select `BG1` in the window that opens. A `![]({{URL}}/BG1.webp)` line is added at the very start of the first message, and the card disappears.
 
 </ScreenStep>
 
 ```md
+![]({{URL}}/BG1.webp)
 *The fluorescent lights flicker in the quarantine station. Through the smell of disinfectant, someone pulls back the curtain.*
 
 "Oh, you're finally awake~ You slept for three whole days, you know?"
@@ -148,15 +176,15 @@ The opening is the first message the AI sends when a chat starts.
 "Welcome to Seoul. Well, under Seoul~ So, {{user}}. Besides your name, do you remember anything?"
 ```
 
-<ScreenStep src="/img/screens/en/first-greeting-preview.webp" device="part" alt="The opening preview. Narration shows in italics and dialogue in the accent color" caption="Opening preview">
+<ScreenStep src="/img/screens/en/first-greeting-preview.webp" device="part" alt="The opening preview. The quarantine station corridor image is at the top, narration shows in italics, and dialogue in the accent color" caption="Opening preview">
 
-Check how it will look in a chat in the **Preview** below the field.
+Check how it will look in a chat in the **Preview** below the field. When a chat starts, the first-scene image is the first thing shown.
 
 `{{user}}` in the opening turns into the user's name when they chat. The preview shows it as is.
 
 </ScreenStep>
 
-## 4. Choose the settings
+## 5. Choose the settings
 
 In the **Settings** tab, choose every item marked with a red `*`. **Visibility** (Public) and **Content rating** (All ages) are already chosen.
 
@@ -179,9 +207,9 @@ In the **Settings** tab, choose every item marked with a red `*`. **Visibility**
 
 [Choose your work settings](/create/settings) explains what each choice means.
 
-**Recommended personas** at the very bottom is optional. It's explained in [Publish and edit](/create/publish#recommended-personas).
+**Recommended reading style** and **Recommended personas** at the very bottom are optional. They're explained in [Choose your work settings](/create/settings#recommended-reading-style) and [Publish and edit](/create/publish#recommended-personas).
 
-## 5. Publish
+## 6. Publish
 
 Select **Publish** in the top bar. If anything is missing, you're taken to that tab and a notice appears at the top.
 
@@ -193,9 +221,19 @@ The order it checks is Basic info → Assets → Components → Prompt → Openi
 
 </ScreenStep>
 
+<ScreenStep src="/img/screens/en/first-launch-check.webp" alt="The Check before you publish screen. It has two tabs, What users see and What goes to the AI. Each field has a label with its tab and field name, and the Keep editing and Publish buttons are at the bottom" caption="Check before you publish">
+
+If everything is filled in, the **Check before you publish** screen opens. Your work hasn't been created yet.
+
+- **What users see**: What will appear on the work page and in chats. Each field has a label showing the tab and field it came from.
+- **What goes to the AI**: Shows the text the AI reads on every reply, the text added as the first message in the chat, the text it reads only when a condition is met, and what it never reads, each in its own group.
+- If you spot something to fix, select **Keep editing**. If it all looks good, select **Publish**.
+
+</ScreenStep>
+
 <ScreenStep src="/img/screens/en/first-complete.webp" alt="The Work complete screen. Under the work card are the Under Review label and the View work and Manage works buttons" caption="Work complete screen">
 
-If everything is filled in, the **Work complete** screen opens.
+When you select **Publish** on the **Check before you publish** screen, your work is created and the **Work complete** screen opens.
 
 - A work set to public is **Under Review**. You can chat with it right away, and other users will see it once the review is done.
 - Select **View work** to chat with it right now, and if you spot something to fix, select **Edit** in **Content Management**.
@@ -215,6 +253,20 @@ It took you to a tab with something missing. Read the notice at the top and fill
 <summary>I typed a hashtag, but it says "Add at least one hashtag."</summary>
 
 Typing it in the field isn't enough. Select **Add** or press Enter so the tag appears below the field.
+
+</details>
+
+<details>
+<summary>It says "Some openings have no first-scene image."</summary>
+
+An opening has no image yet. In the Openings tab, select the opening marked with a red exclamation mark and add an image with **Add image**. If you have no image to add, upload one in the Assets tab first.
+
+</details>
+
+<details>
+<summary>It says "Some other codes have no meaning."</summary>
+
+A field under **Other codes** in **Image output rules** on the Prompt tab is empty. In the example, write `quarantine station corridor` in the `BG1` field.
 
 </details>
 

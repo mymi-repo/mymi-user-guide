@@ -5,7 +5,7 @@ description: Write a code table and image output rules so the AI puts fitting im
 slug: /create/images-in-chat
 sidebar_position: 7
 last_update:
-  date: 2026-10-03
+  date: 2026-12-05
 ---
 
 # Show images in chat
@@ -61,7 +61,7 @@ Example: character code A + situation code 1 → `![]({{URL}}/A/1.webp)`
 :::tip[When you write meanings]
 - **For a character code, write only the name, briefly.** In Basic, this meaning is also used as the character's name on the chat screen. Put descriptions like personality and relationships in the work info.
 - **Give situation codes the same meaning for every character.** If `1` is laughing for Min-woo but angry for Seo-yeon, the AI gets confused. Put an image of the same situation under the same code for every character.
-- **Write missing combinations in Exceptions.** If Seo-yeon has no angry image, write `No B/3` so the AI doesn't call a path that doesn't exist.
+- **Write missing combinations in Exceptions.** If Seo-yeon has no angry image, write `No B/3` so the AI doesn't call a path that doesn't exist. If an empty path isn't in Exceptions, a warning and the path appear above the **Exceptions** field.
 :::
 
 ## Write it myself: write the rules yourself
@@ -84,7 +84,7 @@ You can also copy the whole set of rules that Basic builds. See **See the whole 
 
 ## Put images in the opening
 
-The opening is a first message you write ahead of time, so you choose where the images go yourself. Insert them with **Insert asset image** and check with the preview. The steps are in [Write the opening](/create/greetings#insert-images).
+Every opening must have a first-scene image. The opening is a first message you write ahead of time, so you choose where the images go yourself. Insert them with **Insert asset image** and check with the preview. The steps are in [Write the opening](/create/greetings#insert-images).
 
 ## Lock it, then unlock it in chat: Unlock required
 

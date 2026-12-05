@@ -5,18 +5,18 @@ description: Learn how review and going public work after you finish a work, how
 slug: /create/publish
 sidebar_position: 3
 last_update:
-  date: 2026-12-01
+  date: 2026-12-05
 ---
 
 # Publish and edit
 
-Once your work is complete, a work set to public goes through review before other users see it. To make the work, in Simple mode you select **Done** on the last step and then **Publish** on the **Check before you publish** screen. In Expert mode you select **Publish** in the top bar. You can edit your works any time from **Profile → Content Management**.
+Once your work is complete, a work set to public goes through review before other users see it. To make the work, select **Done** on the last step in Simple mode or **Publish** in the top bar in Expert mode, and then select **Publish** on the **Check before you publish** screen. You can edit your works any time from **Profile → Content Management**.
 
 ## From Publish to public
 
 | Stage | What happens |
 | --- | --- |
-| Publish | Checks the required items and saves the work. If something is missing, it shows a message. In Expert mode, it also takes you to that tab. In Simple mode, once the check passes it shows the **Check before you publish** screen first, and it saves when you select **Publish**. |
+| Publish | Checks the required items. If something is missing, it shows a message, and in Expert mode it also takes you to that tab. Once the check passes, it shows the **Check before you publish** screen first, and it saves the work when you select **Publish** on that screen. |
 | Review | Checks safety rules and quality. We notify you when it's done. |
 | Public | Other users can find the work and chat with it. |
 
@@ -26,7 +26,7 @@ The complete screen shows different guidance depending on the state of the work.
 
 <ScreenStep src="/img/screens/en/complete-private.webp" alt="The complete screen of a private work, with the Private label and guidance on how to make it public" caption="A work made private">
 
-- A new work set to **Public**: It's shown as **Under Review**, and becomes public to other users when the review is done. (The complete screen in Create your first work: [Simple mode](/create/simple/first-work#5-skip-the-rest-and-finish) · [Expert mode](/create/first-work#5-publish))
+- A new work set to **Public**: It's shown as **Under Review**, and becomes public to other users when the review is done. (The complete screen in Create your first work: [Simple mode](/create/simple/first-work#5-skip-the-rest-and-finish) · [Expert mode](/create/first-work#6-publish))
 - A work set to **Private**: Only you can see it. To make it public, change the visibility in Content Management. Review starts from then.
 
 </ScreenStep>
@@ -64,7 +64,7 @@ When you select **Edit** in **Content Management**, the work opens in the mode i
 
 1. Select **Edit** in **Content Management**.
 2. Make your changes.
-3. Select **Apply changes** in the top bar.
+3. Select **Apply changes** in the top bar. When the **Check before you publish** screen opens, check your edits and select **Apply changes** again at the bottom of the screen.
 
 A published work has no **Save draft**. So that a half-edited state is never made public, text and settings take effect only when you select **Apply changes**.
 

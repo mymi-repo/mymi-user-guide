@@ -5,7 +5,7 @@ description: Learn to write the prompt the AI reads on every reply in two ways, 
 slug: /create/prompt
 sidebar_position: 4
 last_update:
-  date: 2026-12-04
+  date: 2026-12-05
 ---
 
 # Write the prompt
@@ -16,11 +16,13 @@ What you write in the **Prompt** tab is the setting the AI reads as written ever
 This is the Expert mode guide. In Simple mode there's no Prompt tab, and you fill in the fields of the Basic Info step. See [Write the settings and the intro](/create/simple/write).
 :::
 
+The **How the prompt works** card at the top of the tab uses examples to show that the AI reads only this tab, what the three parts of a prompt are (work info, image output rules, component output rules), and how Basic differs from writing it yourself. Once you've read it, select **Collapse**.
+
 ## Two ways: Basic and Write it myself
 
 <ScreenStep src="/img/screens/en/prompt-presets-open.webp" alt="The Prompt preset list, with the two choices Write it myself and Basic" caption="Prompt preset">
 
-Select **Prompt preset** at the top of the tab to choose a way. **Write it myself** is selected at first.
+Select **Prompt preset** below the guide card to choose a way. **Write it myself** is selected at first.
 
 - **Basic**: Fill in the work info, image codes, and components, and MYMI assembles them.
 - **Write it myself**: You write everything the AI reads, in any format.
@@ -50,7 +52,7 @@ To refer to the user, write `{{user}}`. While the field is empty, a gray example
 
 </ScreenStep>
 
-The example work's work info is in [Create your first work](/create/first-work#2-write-the-prompt).
+The example work's work info is in [Create your first work](/create/first-work#3-write-the-prompt).
 
 ### Image output rules and exceptions
 
@@ -62,6 +64,8 @@ Once you add images in the Assets tab and set their codes, a code table appears.
 - **Situation codes**: The codes of the images inside a folder. Say when it appears. Example: `1` = laughing
 - **Other codes**: Images outside a folder. Say what it is. Example: `BG1` = quarantine station corridor
 - **Exceptions**: If a character lacks some situation, write it like `No B/3`.
+
+If a path in the Assets tab has no image and isn't in Exceptions, the warning "Empty paths in the Assets tab missing from Exceptions: M of N" appears above the **Exceptions** field. Select **+ Add B/3 to Exceptions** next to a path, and `No B/3.` is added to Exceptions. Then write the path to use instead in that scene. The warning doesn't stop you from publishing.
 
 The AI can't use a code that has no meaning. The details are in [Show images in chat](/create/images-in-chat).
 

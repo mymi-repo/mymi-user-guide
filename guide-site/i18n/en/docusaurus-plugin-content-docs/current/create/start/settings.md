@@ -1,21 +1,21 @@
 ---
 title: Choose your work settings
 seo_title: Choose your work settings - Content rating
-description: What Visibility, Publishing scope, Monetization limits, Image source, Audience, Content rating, and Marketing consent mean, and what changes with each choice.
+description: How Visibility, Publishing scope, Monetization limits, Image source, Audience, Content rating, Marketing consent, and Recommended reading style work.
 slug: /create/settings
 sidebar_position: 2
 last_update:
-  date: 2026-10-04
+  date: 2026-12-05
 ---
 
 # Choose your work settings
 
-These settings decide how your work goes public and what conditions you earn Leaves under. You choose them in **Settings**, and Simple mode and Expert mode use the same cards.
+These settings decide how your work goes public, what conditions you earn Leaves under, and which reading style you recommend to readers. You choose them in **Settings**, and Simple mode and Expert mode use the same cards.
 
 - Simple mode: the **Settings** step. **Genres** and **Hashtags** are at the top, and the cards on this page follow below them.
 - Expert mode: the **Settings** tab. **Genres** and **Hashtags** are in the **Basic info** tab.
 
-A card marked with a red `*` is required. **Visibility** and **Content rating** are already chosen when you start. You have to choose the rest yourself before the work can be completed.
+A card marked with a red `*` is required. **Visibility** and **Content rating** are already chosen when you start, and **Recommended reading style** is optional. You have to choose the rest yourself before the work can be completed.
 
 ## At a glance
 
@@ -28,6 +28,7 @@ A card marked with a red `*` is required. **Visibility** and **Content rating** 
 | **Audience** | For men · For women | Not chosen |
 | **Content rating** | All ages · Adults only | All ages |
 | **Marketing consent** | Agree · Don't agree | Not chosen |
+| **Recommended reading style** | Chat · 1:1 · Novel · Story | Not chosen |
 
 ## Visibility
 
@@ -82,6 +83,25 @@ If you change an already published work's rating from Adults only to All ages, i
 
 - **Agree**: MYMI may feature this work in marketing such as ads and social media. More exposure naturally means more conversations, and that can mean more Leaves.
 - **Don't agree**: The work isn't used for marketing.
+
+## Recommended reading style
+
+Choose which screen you recommend readers use for this work. Pick one of the chat room's display modes: **Chat**, **1:1**, **Novel**, or **Story**. You can complete the work without choosing one.
+
+<ScreenStep src="/img/screens/en/settings-reading-style.webp" device="part" alt="The Recommended reading style card in Settings. Below the Chat, 1:1, Novel, and Story options are small previews of the chat room in each mode" caption="Recommended reading style">
+
+- It's in **Settings**, right after **Marketing consent**.
+- Select the chosen option again to clear the recommendation.
+- If you've added a profile image (Simple mode) or a cover (Expert mode), small previews of the chat room in each mode appear below the options.
+
+</ScreenStep>
+
+Once you choose a mode, readers whose current mode is different see a notice like **Creator's pick: Novel mode** when they enter the chat room.
+
+- **View in Novel mode**: Switches only this work's chat room to the recommended mode. Other works' chat rooms stay the same.
+- **Keep current**: Keeps the mode they were using. They won't be asked about this work again on that device.
+
+Readers' answers are remembered on each device. Readers who accepted are asked again if the creator changes the recommended mode. Readers already using the recommended mode aren't asked. Readers can change the mode any time in [chat room settings](/chatting/chat-room-settings#change-text-and-display-settings).
 
 ## A card only in Simple mode: Image Output Instructions
 

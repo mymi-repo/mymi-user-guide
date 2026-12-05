@@ -5,7 +5,7 @@ description: The character and count limits of the Expert mode creation screen, 
 slug: /create/limits
 sidebar_position: 11
 last_update:
-  date: 2026-11-26
+  date: 2026-12-05
 ---
 
 # Limits and rules at a glance
@@ -58,12 +58,14 @@ When you select **Publish** (**Apply changes** for a published work), it checks 
 | 2 | Assets | Every image has a code, codes use only letters and numbers, no two images in a folder share a code, no blanks or rows waiting to be generated, base looks are finished |
 | 3 | Components | Code, function name, at least 1 prop |
 | 4 | Prompt | Write it myself: the prompt. Basic: the work info, the meanings of the character, situation, and other codes, when components appear, and no more than 10,000 characters in total |
-| 5 | Openings | At least 1, and every one has a title and content |
+| 5 | Openings | At least 1, and every one has a title, content, and a first-scene image |
 | 6 | Lorebook | The keywords, content, and name of each entry you added |
 | 7 | Shortcuts | The name, description, and instruction of each shortcut you added |
 | 8 | Settings | Publishing scope, monetization limits, image source, audience, marketing consent, and the four fields of each recommended persona you added |
 
 Visibility (Public) and Content rating (All ages) are already chosen.
+
+When everything passes, the **Check before you publish** screen opens. Your work is saved only when you select **Publish** on that screen (**Apply changes** for a published work).
 
 ## Code rules
 
@@ -72,6 +74,7 @@ Visibility (Public) and Content rating (All ages) are already chosen.
 - Folders are one level deep.
 - A path is `folder/code` inside a folder and `code` outside one. In chats and openings, write it like `![]({{URL}}/A/1.webp)` or `![]({{URL}}/BG1.webp)`.
 - You can't move an image to another character folder. You can move it out of the folder.
+- In Basic, if a path in the Assets tab has no image (for example, `B/3`) and isn't written in **Exceptions**, a warning appears in the Prompt tab. The warning doesn't stop you from publishing.
 - On a published work, you can't change folder names.
 
 ## `{{user}}` and `{{char}}`

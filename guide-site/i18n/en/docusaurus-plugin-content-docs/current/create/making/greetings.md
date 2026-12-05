@@ -1,16 +1,16 @@
 ---
 title: Write the opening
 seo_title: Write the opening - Tips for a first scene
-description: Learn to write the first message the AI sends when a chat starts, insert asset images, make several starting scenes, and get tips for a good first scene.
+description: Learn to write the first message the AI sends when a chat starts, add a first-scene image, make several starting scenes, and get tips for a good first scene.
 slug: /create/greetings
 sidebar_position: 5
 last_update:
-  date: 2026-10-03
+  date: 2026-12-05
 ---
 
 # Write the opening
 
-The opening is the first message the AI sends when a chat starts. It's the first scene users meet, so it sets the first impression of your work. You need at least 1 opening.
+The opening is the first message the AI sends when a chat starts. It's the first scene users meet, so it sets the first impression of your work. You need at least 1 opening, and every opening needs a first-scene image.
 
 :::info
 This is the Expert mode guide. For Simple mode, see [Write the settings and the intro](/create/simple/write#the-intro).
@@ -18,7 +18,7 @@ This is the Expert mode guide. For Simple mode, see [Write the settings and the 
 
 ## Make an opening
 
-<ScreenStep src="/img/screens/en/first-greeting.webp" alt="The Openings tab, with the opening list, the title field, and the first message field" caption="Openings tab">
+<ScreenStep src="/img/screens/en/greetings-tab.webp" alt="The Openings tab, with the opening list, the Insert asset image button, the title field, and the first message field" caption="Openings tab">
 
 1. Write the **Opening title**. It's the name users see when they choose a starting scene. You can use up to 100 characters.
 2. Write the first message in the field below. Up to 2,000 characters.
@@ -42,9 +42,22 @@ In a work with several characters, `{{char}}` puts in the work's title, not a ch
 
 ## Insert images
 
-If the Assets tab has images, you can put them in the opening. In a chat, the image appears where you put it.
+Every opening must have a first-scene image. When a chat starts, this image is the first thing shown, and it stays on screen until the AI picks the next image. You can insert images that you've uploaded in the **Assets** tab and set a code for.
 
-<ScreenStep src="/img/screens/en/greeting-insert-image.webp" alt="The Insert asset image window, showing the asset images in a grid with their codes" caption="Insert an asset image">
+<ScreenStep src="/img/screens/en/greeting-first-image.webp" alt="An opening without an image. The Add a first-scene image card shows Example: first screen of the chat and the Add image button" caption="An opening without a first-scene image">
+
+When you choose an opening without an image, a blue **Add a first-scene image** card appears. It shows a preview labeled **Example: first screen of the chat**, made from the first image in the Assets tab and the text you've written.
+
+1. Select **Add image** on the card.
+2. In the **Insert image** window, select the image to add. A line like `![]({{URL}}/BG1.webp)` is added at the very start of the first message, and the card disappears.
+
+In the opening list, an opening without an image is marked with a red exclamation mark.
+
+</ScreenStep>
+
+You can also put images in other spots, not just the first scene. In a chat, the image appears where you put it.
+
+<ScreenStep src="/img/screens/en/greeting-insert-image.webp" alt="The Insert image window, showing the asset images in a grid with their codes" caption="Insert an asset image">
 
 1. In the first message field, select the spot where you want the image to go to place the cursor.
 2. Select **Insert asset image**.
@@ -86,6 +99,13 @@ Images with **Unlock required** turned on in Assets are also shown from the star
 <summary>It says "Some openings have no title." or "Some openings have no content."</summary>
 
 One of your openings has an empty title or content. Select each one in the opening list to check. To get rid of an opening you won't use, select it and then select the <strong>×</strong> next to its name.
+
+</details>
+
+<details>
+<summary>It says "Some openings have no first-scene image."</summary>
+
+An opening has no image yet. In the opening list, select the opening marked with a red exclamation mark, and add an image with **Add image** on the blue card.
 
 </details>
 

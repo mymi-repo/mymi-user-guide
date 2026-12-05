@@ -5,7 +5,7 @@ description: Add character folders in the Assets tab, generate base looks, and m
 slug: /create/images
 sidebar_position: 6
 last_update:
-  date: 2026-11-19
+  date: 2026-12-05
 ---
 
 # Prepare images
@@ -33,9 +33,11 @@ This is the Expert mode guide. For Simple mode, see [Assets and AI images](/crea
 
 Codes can only use letters and numbers, and they can't repeat within the same folder. You can only make folders one level deep.
 
+The **How assets work** card at the top of the tab uses examples to show that a folder is a character and a number is a scene, that the AI can't see images so you need to write their meaning in the Prompt tab, and that when the AI writes a path on its own line, that image appears in the chat.
+
 <ScreenStep src="/img/screens/en/assets-help.webp" device="part" alt="The How do assets work? help, expanded" caption="How do assets work?">
 
-Select <strong>How do assets work?</strong> at the top of the tab to open help on codes and paths, character folders and base looks, generating and waiting, shared situation codes, and locking and unlocking.
+Select <strong>How do assets work?</strong> below the card to open help on codes and paths, character folders and base looks, generating and waiting, shared situation codes, and locking and unlocking.
 
 </ScreenStep>
 
@@ -194,6 +196,7 @@ Select an image thumbnail to open its settings window.
 - Every image needs a code. Codes use only letters and numbers, and can't repeat within a folder.
 - Fill in or delete blanks without images and rows waiting to be generated.
 - For a folder where you decided to make a base look, the base look image must be finished too.
+- Every opening needs a first-scene image, so you need at least 1 image with a code.
 - With a Basic preset prompt, write what each code means. [Show images in chat](/create/images-in-chat) continues from here.
 
 :::warning[When you edit assets after publishing]
