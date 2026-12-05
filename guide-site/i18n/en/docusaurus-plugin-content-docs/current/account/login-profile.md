@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 last_update:
-  date: 2026-11-19
+  date: 2026-12-06
 seo_title: Login and profile settings - Name and ID
 description: How to log in again with the account you signed up with, change your name, nickname, ID, profile picture, and display language, log out, and fix login problems.
 ---
@@ -26,10 +26,10 @@ Select the row with your profile picture and nickname at the top of **Profile** 
 
 | What to change | Where |
 | --- | --- |
-| The name characters call you, gender, birthdate, details | **Edit Profile → My Info** |
+| The name you entered at sign-up, gender, birthdate | **Edit Profile → My Info** |
 | Nickname, `@ID` | **Edit Profile → My Info** |
 | Profile picture, website, public introduction | **Edit Profile → Creator → Edit Profile** |
-| A different name or role for each work | **Profile → Persona Settings** |
+| The name and role characters use for you | **Profile → Persona Settings** |
 | Display language | **Language Settings** at the bottom of **Profile** |
 
 ## Change your name, nickname, or ID
@@ -40,11 +40,12 @@ Select the row with your profile picture and nickname at the top of **Profile** 
 
 | Field | What it's for |
 | --- | --- |
-| **Name** | What characters call you |
-| **Gender**, **Birthdate** | Info about you that characters take into account |
+| **Name** | The name you entered at sign-up. It became your first persona's name, and changing it here doesn't change your personas |
+| **Gender**, **Birthdate** | Info about you saved to your account |
 | **Nickname** | The name other users see, and the creator name on your works |
 | **ID** | Your `@ID`, used in your public profile address |
-| **Details** | Info about you that characters use in chats. Up to 1,000 characters |
+
+The name characters call you and the info about you they take into account are changed in [Persona settings](/account/persona.md).
 
 The ID rules are the same as in [Sign up](/account/sign-up.md#id-rules). The ID is checked for duplicates as you type, so save after you see **Available**. Changing your ID also changes your public profile address. If you've shared a profile link before, share the new one.
 
@@ -56,7 +57,7 @@ The ID rules are the same as in [Sign up](/account/sign-up.md#id-rules). The ID 
 4. Change your **Website** and **Introduction** (up to 10,000 characters) if you like.
 5. Select **Save**.
 
-You can edit your public profile even if you haven't made any works. Your public profile shows your nickname, ID, profile picture, website, and introduction. The **Details** in **My Info** are used only in chats.
+You can edit your public profile even if you haven't made any works. Your public profile shows your nickname, ID, profile picture, website, and introduction.
 
 :::tip[This isn't the Creator button on Profile]
 The **Creator** button under **My Spark** on the main **Profile** screen opens the creator application and dashboard. You change your profile picture in the **Creator** tab inside **Edit Profile**.
@@ -83,7 +84,6 @@ Select **Profile → Settings & Support → Logout**. To use MYMI again, log in 
 | Chat with a different name and role in each work | **Persona Settings** |
 | See creators you follow and comments you wrote | **My Activity** |
 | Read news or contact us | **Discord** |
-| Also see works classified as sensitive content | **Settings & Support → Show Sensitive Content**. See [Age confirmation](/account/adult-verification.md) |
 | Send your app details when contacting us | **Settings & Support → Version Info → Copy support info** |
 
 ## If you get stuck
@@ -119,7 +119,7 @@ Nothing has been changed yet, or something you entered has an error. Check the m
 <details>
 <summary>I changed my name, but a character still uses my old name</summary>
 
-The new name is used in chats you start from now on. In a chat room you're already using, open **Chat Settings → My Info** from the ⋮ menu at the top right, choose your default persona with **Load**, and select **Save**.
+Characters call you by your persona's name. Changing the name in **My Info** doesn't change your personas, so change the persona's name in [Persona settings](/account/persona.md). In a chat room you're already using, open **Chat Settings → My Info** from the ⋮ menu at the top right, choose that persona with **Load**, and select **Save**.
 
 </details>
 

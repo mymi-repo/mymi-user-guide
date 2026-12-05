@@ -3,7 +3,7 @@ sidebar_position: 1
 # 폴더와 이름이 같은 문서는 주소 끝에 / 가 붙는데, 웹(Next)은 끝 / 를 308 로 떼어 내 표준 주소·언어 연결이 리다이렉트를 가리켰다(2026-10-24).
 slug: /faq
 last_update:
-  date: 2026-12-01
+  date: 2026-12-06
 description: What to check and how to fix problems with logging in, age confirmation, Sparks, payments, chatting, creating works, or being a creator, and how to contact us.
 ---
 
@@ -54,7 +54,7 @@ The language MYMI is shown in when you sign up sets your account's country, and 
 
 <summary>Where do I confirm my age?</summary>
 
-When you turn off the Safety Filter on Home, or turn on **Show Sensitive Content** in **Profile → Settings & Support**, the **Age Confirmation** window opens.
+When you turn off the Safety Filter on Home, the **Age Confirmation** window opens.
 
 The steps are in [Age confirmation](/account/adult-verification.md).
 
@@ -65,8 +65,7 @@ The steps are in [Age confirmation](/account/adult-verification.md).
 <summary>I want to turn off the Safety Filter / adult works don't show up</summary>
 
 1. The shield-shaped switch at the right end of the **Picks**, **Ranking**, **Genres**, and **Search** tab row on Home is the Safety Filter. While it's on (green), adult works are hidden.
-2. Tap the switch to turn it off. If you haven't confirmed your age, the **Age Confirmation** window appears first. Check **I confirm that I am 18 years of age or older.** only if that's true, and select **Confirm**. Then check that the switch turned gray.
-3. Works classified as sensitive content appear only when **Profile → Settings & Support → Show Sensitive Content** is on. It's a separate setting from the Safety Filter.
+2. Tap the switch to turn it off. If you haven't confirmed your age, the **Age Confirmation** window appears first. Enter your real date of birth under **Birthdate** and select **Confirm**. If you're 18 or older, the Safety Filter turns off. Then check that the switch turned gray.
 
 </details>
 

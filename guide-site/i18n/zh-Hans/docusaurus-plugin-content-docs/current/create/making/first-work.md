@@ -144,7 +144,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/first-prompt-composed.png" device="part" alt="基础版提示词组合后的只读结果" caption="标签页下方组合后的提示词">
+<ScreenStep src="/img/screens/zh-Hans/first-prompt-composed.webp" device="part" alt="基础版提示词组合后的只读结果" caption="标签页下方组合后的提示词">
 
 标签页最下方的**组合后的提示词**，会显示把字段内容合并后传给 AI 的样子。修改字段，这里也会跟着改变。
 

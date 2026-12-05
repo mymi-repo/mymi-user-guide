@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 last_update:
-  date: 2026-10-02
+  date: 2026-12-06
 seo_title: Persona settings - Create a persona
 description: How to create the name and role you use in a work (a persona), set your primary persona, choose one when you start a chat, and change it in an ongoing chat.
 ---
@@ -14,15 +14,14 @@ A persona is **the name and role you use inside a work**. You can chat with the 
 Change it in **Chat Settings → My Info** from the ⋮ menu at the top right of the chat room. The steps are in [Change it in a chat room you're already using](#change-it-in-a-chat-room-youre-already-using).
 :::
 
-## What do Default, Primary, and Recommended mean?
+## What do Primary and Recommended personas mean?
 
 | Type | Meaning |
 | --- | --- |
-| **Default** | Created from the name and gender you set when signing up. It changes when you edit **Edit Profile → My Info**, and it can't be deleted |
-| **Primary** | The persona selected at first when you start a new chat. At first, your default persona is your primary persona |
+| **Primary** | The persona selected at first when you start a new chat. In **Profile → Persona Settings**, its card shows **Primary** |
 | **Recommended personas** | Roles the creator prepared for that work. Choose them on the work's detail page |
 
-The cards in **Profile → Persona Settings** show **Default** and **Primary** labels. One card can have both.
+When you sign up, your first persona is created with the name you entered, and it starts as your primary persona. You edit it on the same screen as your other personas. Changing your name in **Edit Profile** doesn't change your personas.
 
 ## Create a persona
 
@@ -32,8 +31,10 @@ The cards in **Profile → Persona Settings** show **Default** and **Primary** l
 
 | Field | How to fill it in |
 | --- | --- |
+| **My photo** | Add one and you'll appear in snapshots too. Tap the **+** box to choose a photo, and remove it with the **X** in the corner |
 | **Name** | The name characters call you. Required, up to 20 characters |
-| **Date of Birth** | If you enter it, fill in the year, month, and day. Only dates for ages 14 and up can be saved |
+| **Age** | Enter a number. It must be 1 or more |
+| **Birthday** | Fill in both **Month** and **Day**. If you fill in only one, the birthday isn't saved |
 | **Gender** | Choose **Female** or **Male** |
 | **Details** | Your role, personality, way of speaking, and relationship with the characters. Up to 1,000 characters |
 
@@ -68,7 +69,7 @@ Editing a persona in your list affects chats you start from now on. Change a cha
 
 1. Tap the ⋮ button at the top right of the chat room.
 2. In **Chat Settings**, select **My Info**.
-3. In the **Edit Persona** window, edit the name and details directly, or choose one of your personas with **Load**.
+3. In the **Edit Persona** window, edit fields such as the name, age, and details directly, or choose one of your personas with **Load**.
 4. Select **Save**. The next reply uses the changed persona.
 
 The chat history stays as it is. To start over with a new role, choose the persona on the work's detail page and select **Start new chat**.
@@ -77,11 +78,13 @@ The chat history stays as it is. To start over with a new role, choose the perso
 
 In **Profile → Persona Settings**, tap the ⋮ button on the right of a card.
 
-- **Edit**: Change the details and select **Save**. **Edit** on your default persona opens the **Edit Profile** screen.
-- **Delete**: You can delete only personas you added.
+- **Edit**: Change the details and select **Save** at the top.
+- **Delete**: Select **Delete** again in the **Confirm Delete** window to delete it.
 
-:::danger[Delete works right away, without asking]
-**Delete** removes the persona immediately, with no confirmation, and it can't be undone. If you delete your primary persona, your default persona becomes primary. Chat rooms where you used that persona can still be used.
+Your primary persona's ⋮ menu has no **Delete**. To delete it, first tap another persona's card to make that one primary.
+
+:::danger[A deleted persona can't be restored]
+A deleted persona can't be brought back. Chat rooms where you used that persona can still be used.
 :::
 
 ## Where to change what
@@ -91,12 +94,14 @@ In **Profile → Persona Settings**, tap the ⋮ button on the right of a card.
 | The name and role for chats you start from now on | Edit it in **Persona Settings**, or make it primary |
 | The name and role in a chat room you're using now | **Chat Settings → My Info** in the chat room's ⋮ menu |
 | A role just for the chat you're about to start | Choose it with the profile icon before you start |
-| The name and gender you set when signing up (default persona) | **Edit Profile → My Info** |
+| The nickname shown as the creator name on your works and on your public profile | **Edit Profile → My Info** |
 
 ## If you get stuck
 
 <details>
 <summary>I changed my name, but a character still uses my old name</summary>
+
+Characters call you by your persona's name. A name you change in **Edit Profile** isn't used in chats, so change the persona's name in **Persona Settings**.
 
 A chat room you're already using has to be changed inside that room. In **Chat Settings → My Info** from the chat room's ⋮ menu, choose the changed persona with **Load**, then select **Save**.
 
@@ -110,16 +115,21 @@ A new persona isn't your primary persona. Tap its card in the list to make it pr
 </details>
 
 <details>
-<summary>It won't save after I enter a date of birth</summary>
+<summary>It won't save after I enter an age or birthday</summary>
 
-Check that you filled in the year, month, and day, and that the date exists. If you see "Must be 14 or older to save.", use a date for age 14 or older. You can also leave the date of birth empty and save.
+The reason appears in red below the fields.
+
+- Enter the age as a number of 1 or more.
+- For the birthday, enter 1–12 for the month and 1–31 for the day, and the date must exist. For example, February 30 can't be saved.
+
+You can also leave the age and birthday empty and save.
 
 </details>
 
 <details>
-<summary>My default persona has no Delete option</summary>
+<summary>My primary persona has no Delete option</summary>
 
-The default persona can't be deleted. Selecting **Edit** opens **Edit Profile**, where you can change its name and details.
+Your primary persona can't be deleted. Tap another persona's card to make it primary, then select **Delete** from the ⋮ menu of the persona you want to delete. If you have only one persona, create a new one first.
 
 </details>
 
@@ -144,5 +154,5 @@ If that doesn't solve it, reach us in the support channel on Discord from **Prof
 <CardGrid>
 <Card to="/chatting/chat-with-character" icon="chat" title="Chatting">Start your first chat with the persona you chose.</Card>
 <Card to="/chatting/chat-room-settings" icon="sliders" title="Chat room settings">Tell characters more about your relationship and background with a user note.</Card>
-<Card to="/account/login-profile" icon="persona" title="Login and profile settings">Change the name and details of your default persona.</Card>
+<Card to="/account/login-profile" icon="persona" title="Login and profile settings">Change your nickname, ID, and profile photo.</Card>
 </CardGrid>
