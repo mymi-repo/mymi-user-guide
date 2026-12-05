@@ -12,5 +12,5 @@ last_update:
 
 <CardGrid>
 <Card to="/create/prompt" icon="book" title="撰写提示词">撰写 AI 读取的设置。</Card>
-<Card to="/create/limits" icon="list" title="限制与规则一览">字数上限与完成制作时检查的项目。</Card>
+<Card to="/create/limits" icon="list" title="限制与规则一览">字数上限与发布时检查的项目。</Card>
 </CardGrid>

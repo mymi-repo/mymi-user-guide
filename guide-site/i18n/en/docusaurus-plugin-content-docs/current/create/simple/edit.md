@@ -17,7 +17,7 @@ You edit a work made in Simple mode on the same eight-step screen you made it on
 1. In **Profile → Content Management**, select **Edit** on the work.
 2. It opens in Simple mode. The **Creation mode** field at the very top is locked, and you see the **Basic Info** step first.
 3. Go to the step you want to change and change it. You can jump straight there by selecting a tab at the top.
-4. When you're done, use the next button to go to the last step, **Optional**, and select **Done**. It checks every step again and opens the **Check before you publish** screen. Check what you changed and select **Publish** to go to the **Work complete** screen.
+4. When you're done, use the next button to go to the last step, **Optional**, and select **Done**. It checks every step again and opens the **One last check** screen. Check what you changed and select **Publish** to go to the **Work complete** screen.
 
 Moving and saving work like this.
 
@@ -26,7 +26,7 @@ Moving and saving work like this.
 | Next button | The required items in this step | Everything you've changed so far |
 | Select a tab to go **forward** | Every step before it | Everything you've changed so far |
 | Select a tab to go **back** | Nothing | Nothing. It's saved together the next time you go forward |
-| **Done** | Every step | Nothing. The **Check before you publish** screen opens |
+| **Done** | Every step | Nothing. The **One last check** screen opens |
 | **Publish** | Nothing | Everything you've changed so far |
 
 Uploading and deleting images in Assets, **saving** a situation description, and changing the ★ profile image reach the work right away, without the next button.

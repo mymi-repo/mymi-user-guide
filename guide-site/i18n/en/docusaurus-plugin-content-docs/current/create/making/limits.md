@@ -65,7 +65,7 @@ When you select **Publish** (**Apply changes** for a published work), it checks 
 
 Visibility (Public) and Content rating (All ages) are already chosen.
 
-When everything passes, the **Check before you publish** screen opens. Your work is saved only when you select **Publish** on that screen (**Apply changes** for a published work).
+When everything passes, the **One last check** screen opens. Your work is saved only when you select **Publish** on that screen (**Apply changes** for a published work).
 
 ## Code rules
 

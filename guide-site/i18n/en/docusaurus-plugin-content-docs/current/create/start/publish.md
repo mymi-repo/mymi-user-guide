@@ -10,13 +10,13 @@ last_update:
 
 # Publish and edit
 
-Once your work is complete, a work set to public goes through review before other users see it. To make the work, select **Done** on the last step in Simple mode or **Publish** in the top bar in Expert mode, and then select **Publish** on the **Check before you publish** screen. You can edit your works any time from **Profile → Content Management**.
+Once your work is complete, a work set to public goes through review before other users see it. To make the work, select **Done** on the last step in Simple mode or **Publish** in the top bar in Expert mode, and then select **Publish** on the **One last check** screen. You can edit your works any time from **Profile → Content Management**.
 
 ## From Publish to public
 
 | Stage | What happens |
 | --- | --- |
-| Publish | Checks the required items. If something is missing, it shows a message, and in Expert mode it also takes you to that tab. Once the check passes, it shows the **Check before you publish** screen first, and it saves the work when you select **Publish** on that screen. |
+| Publish | Checks the required items. If something is missing, it shows a message, and in Expert mode it also takes you to that tab. Once the check passes, it shows the **One last check** screen first, and it saves the work when you select **Publish** on that screen. |
 | Review | Checks safety rules and quality. We notify you when it's done. |
 | Public | Other users can find the work and chat with it. |
 
@@ -64,7 +64,7 @@ When you select **Edit** in **Content Management**, the work opens in the mode i
 
 1. Select **Edit** in **Content Management**.
 2. Make your changes.
-3. Select **Apply changes** in the top bar. When the **Check before you publish** screen opens, check your edits and select **Apply changes** again at the bottom of the screen.
+3. Select **Apply changes** in the top bar. When the **One last check** screen opens, check your edits and select **Apply changes** again at the bottom of the screen.
 
 A published work has no **Save draft**. So that a half-edited state is never made public, text and settings take effect only when you select **Apply changes**.
 

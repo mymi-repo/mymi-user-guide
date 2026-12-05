@@ -12,6 +12,6 @@ last_update:
 
 <CardGrid>
 <Card to="/create/simple/first-work" icon="pen" title="用简易模式创建第一个作品">跟着填写字段，一路做到完成。</Card>
-<Card to="/create/first-work" icon="sliders" title="用专家模式创建第一个作品">跟着自己撰写提示词，一路做到完成制作。</Card>
+<Card to="/create/first-work" icon="sliders" title="用专家模式创建第一个作品">跟着自己撰写提示词，一路做到发布。</Card>
 <Card to="/create/before-you-start" icon="compass" title="开始之前">了解简易模式与专家模式的差异，以及如何选择。</Card>
 </CardGrid>

@@ -8,8 +8,8 @@ last_update:
 
 # 设定集指南［高级］
 
-设定集说明已在**创作指南**中重新撰写，也包含实际搜索关键字的范围与一次提供的内容量。
+设定集说明已在**创作指南**中重新撰写，也包含实际搜索关键词的范围与一次提供的内容量。
 
 <CardGrid>
-<Card to="/create/lorebook" icon="book" title="撰写设定集">了解选择关键字的诀窍与提供的内容量。</Card>
+<Card to="/create/lorebook" icon="book" title="撰写设定集">了解选择关键词的诀窍与提供的内容量。</Card>
 </CardGrid>

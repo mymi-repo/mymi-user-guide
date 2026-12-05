@@ -35,7 +35,7 @@ MYMI 是**和作品中的角色聊天、参与故事，也能创作自己作品�
 <CardGrid>
 <Card to="/account/persona" icon="persona" title="人设设置">设置你在作品中使用的名字与身份。</Card>
 <Card to="/chatting/chat-room-settings" icon="sliders" title="聊天室设置">调整 AI 的回复方式与画面显示。</Card>
-<Card to="/chatting/memory-book" icon="layers" title="长期记忆与记忆片段">角色忘记先前的事时，把它修正回来。</Card>
+<Card to="/chatting/memory-book" icon="layers" title="长期记忆与记忆碎片">角色忘记先前的事时，把它修正回来。</Card>
 <Card to="/chatting/ai-models" icon="model" title="AI 模型指南">了解聊天可以使用的 AI 模型与价格。</Card>
 </CardGrid>
 
@@ -46,8 +46,8 @@ MYMI 是**和作品中的角色聊天、参与故事，也能创作自己作品�
 <CardGrid>
 <Card to="/create/before-you-start" icon="compass" title="开始之前">了解简易模式与专家模式的差异，以及如何选择。</Card>
 <Card to="/create/simple/first-work" icon="pen" title="用简易模式创建第一个作品">跟着填写字段，一路做到完成。</Card>
-<Card to="/create/first-work" icon="sliders" title="用专家模式创建第一个作品">跟着自己撰写提示词，一路做到完成制作。</Card>
-<Card to="/create/publish" icon="send" title="公开与修改">了解审查、内容管理与申请重新审查。</Card>
+<Card to="/create/first-work" icon="sliders" title="用专家模式创建第一个作品">跟着自己撰写提示词，一路做到发布。</Card>
+<Card to="/create/publish" icon="send" title="公开与修改">了解审核、作品管理与申请重新审核。</Card>
 </CardGrid>
 
 ## 遇到问题或有疑问吗？

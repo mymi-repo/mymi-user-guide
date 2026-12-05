@@ -24,7 +24,7 @@ Select **Create** in the bottom menu, then select **Expert mode** in **Creation 
 2. **Eye button (Preview)**: Shows ahead of time how the work page and the chat will look. Selecting it doesn't save anything.
 3. **↺ (Reset creation content)**: Clears what you're entering and starts over. Drafts you already saved stay in **Content Management**.
 4. **Save draft**: Saves what you've written so far as a draft.
-5. **Publish**: Checks that nothing is missing and opens the **Check before you publish** screen. Your work is created only when you select **Publish** on that screen. If something is missing, it takes you to that tab and tells you.
+5. **Publish**: Checks that nothing is missing and opens the **One last check** screen. Your work is created only when you select **Publish** on that screen. If something is missing, it takes you to that tab and tells you.
 
 </ScreenStep>
 
@@ -69,9 +69,9 @@ For the cover, upload an image you already have, or bring in an image you made i
 
 ## Check before publishing
 
-When you select **Publish**, it checks for missing items and then opens the **Check before you publish** screen. Your work is created only when you select **Publish** on this screen.
+When you select **Publish**, it checks for missing items and then opens the **One last check** screen. Your work is created only when you select **Publish** on this screen.
 
-<ScreenStep src="/img/screens/en/launch-check-ai.webp" alt="The What goes to the AI tab of the Check before you publish screen. The prompt assembled from Basic is shown under Read on every reply" caption="What goes to the AI">
+<ScreenStep src="/img/screens/en/launch-check-ai.webp" alt="The What goes to the AI tab of the One last check screen. The prompt assembled from Basic is shown under Read on every reply" caption="What goes to the AI">
 
 - **What users see**: Shows the cover, title, one-line description, genres and hashtags, description, and first opening the way the work page does. Each field has a label showing the tab and field it came from.
 - **What goes to the AI**: Groups the text into **Read on every reply** (the prompt), **Added as the first message in the chat** (the opening), **Read only when a condition is met** (lorebook, shortcuts, recommended personas), and **Never read by the AI** (one-line description, cover, description, and so on).

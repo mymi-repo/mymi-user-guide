@@ -23,7 +23,7 @@ You can complete a work without components, a lorebook, or shortcuts. For images
 | 3 | **Prompt** | Choose Basic and write the work info and what the image means |
 | 4 | **Openings** | The opening title, the first message, and the first-scene image |
 | 5 | **Settings** | Choose the five required items |
-| 6 | Top bar | **Publish**, then **Publish** on the **Check before you publish** screen |
+| 6 | Top bar | **Publish**, then **Publish** on the **One last check** screen |
 
 ## 1. Fill in Basic info
 
@@ -221,9 +221,9 @@ The order it checks is Basic info → Assets → Components → Prompt → Openi
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/en/first-launch-check.webp" alt="The Check before you publish screen. It has two tabs, What users see and What goes to the AI. Each field has a label with its tab and field name, and the Keep editing and Publish buttons are at the bottom" caption="Check before you publish">
+<ScreenStep src="/img/screens/en/first-launch-check.webp" alt="The One last check screen. It has two tabs, What users see and What goes to the AI. Each field has a label with its tab and field name, and the Keep editing and Publish buttons are at the bottom" caption="One last check">
 
-If everything is filled in, the **Check before you publish** screen opens. Your work hasn't been created yet.
+If everything is filled in, the **One last check** screen opens. Your work hasn't been created yet.
 
 - **What users see**: What will appear on the work page and in chats. Each field has a label showing the tab and field it came from.
 - **What goes to the AI**: Shows the text the AI reads on every reply, the text added as the first message in the chat, the text it reads only when a condition is met, and what it never reads, each in its own group.
@@ -233,7 +233,7 @@ If everything is filled in, the **Check before you publish** screen opens. Your 
 
 <ScreenStep src="/img/screens/en/first-complete.webp" alt="The Work complete screen. Under the work card are the Under Review label and the View work and Manage works buttons" caption="Work complete screen">
 
-When you select **Publish** on the **Check before you publish** screen, your work is created and the **Work complete** screen opens.
+When you select **Publish** on the **One last check** screen, your work is created and the **Work complete** screen opens.
 
 - A work set to public is **Under Review**. You can chat with it right away, and other users will see it once the review is done.
 - Select **View work** to chat with it right now, and if you spot something to fix, select **Edit** in **Content Management**.

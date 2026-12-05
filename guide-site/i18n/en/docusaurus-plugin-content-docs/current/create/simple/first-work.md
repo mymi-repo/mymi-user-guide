@@ -176,9 +176,9 @@ On the last step, **Optional**, the button turns into **Done**. Select it and it
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/en/simple-launch-check.webp" alt="The Check before you publish screen. It has two tabs, What users see and What goes to the AI. Each dashed group has a tag with a tab name and a field name, and the Keep editing and Publish buttons are at the bottom" caption="Check before you publish">
+<ScreenStep src="/img/screens/en/simple-launch-check.webp" alt="The One last check screen. It has two tabs, What users see and What goes to the AI. Each dashed group has a tag with a tab name and a field name, and the Keep editing and Publish buttons are at the bottom" caption="One last check">
 
-When everything is filled in, the **Check before you publish** screen opens. The work hasn't been made yet.
+When everything is filled in, the **One last check** screen opens. The work hasn't been made yet.
 
 - **What users see**: What will show on the work page. The tag on each dashed group tells you which step and field that content came from.
 - **What goes to the AI**: Shows what the AI reads on every reply, what it reads only when a condition is met, and what it never reads, in separate groups.

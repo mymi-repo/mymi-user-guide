@@ -63,11 +63,11 @@ In Simple mode, it matters which fields the AI reads and which ones users see.
 If you don't write a **Description**, the **Description** area of the work page shows the story setting and the characters' names and descriptions as they are. Put any setting users shouldn't know in the **Secrets** field, not in the story setting or a character description. Only the AI reads the secrets. Users can't see them.
 :::
 
-## Check before you publish
+## One last check
 
-When you select **Done** on the last step, the **Check before you publish** screen opens before the work is made. It's where you check the table above against what you actually wrote.
+When you select **Done** on the last step, the **One last check** screen opens before the work is made. It's where you check the table above against what you actually wrote.
 
-<ScreenStep src="/img/screens/en/simple-launch-check.webp" alt="The Check before you publish screen. It has two tabs, What users see and What goes to the AI. Each dashed group has a tag with a tab name and a field name, and the Keep editing and Publish buttons are at the bottom" caption="Check before you publish">
+<ScreenStep src="/img/screens/en/simple-launch-check.webp" alt="The One last check screen. It has two tabs, What users see and What goes to the AI. Each dashed group has a tag with a tab name and a field name, and the Keep editing and Publish buttons are at the bottom" caption="One last check">
 
 1. **What users see**: What will show on the work page. Each dashed group has a tag showing the tab and field that content came from. **Not shown on this screen** at the bottom gathers the fields only the AI reads.
 2. **What goes to the AI**: Split into **Read on every reply**, **Added as the first message in the chat**, **Read only when a condition is met**, and **Never read by the AI**.
@@ -82,7 +82,7 @@ While you're still writing, you can open **What users see** any time with **Prev
 - When you select the next button, it checks the step's required items. If they're all filled in, it saves what you've written so far to the work and goes to the next step. The first time you select the next button in **Basic Info**, the work is created and shows in **Profile → Content Management** as **In progress**.
 - It's the same when you go **forward** by selecting a tab at the top. It checks and saves every step before that one. When you go **back**, it neither checks nor saves, and what you changed is saved the next time you go forward.
 - Assets are different. Uploading and deleting images, **saving** a situation description, and changing the ★ profile image reach the work right away, without the next button.
-- When you select **Done** on the last step, it checks every step again and opens the **Check before you publish** screen. Nothing is saved yet at this point. When you select **Publish** there, it saves what you've written so far and makes the work. Then the **Work complete** screen opens.
+- When you select **Done** on the last step, it checks every step again and opens the **One last check** screen. Nothing is saved yet at this point. When you select **Publish** there, it saves what you've written so far and makes the work. Then the **Work complete** screen opens.
 
 :::warning[A published work changes each time you move on]
 In Simple mode, each time you select the next button or go forward by selecting a tab, your edits are saved to the work. If the work is already public, other users see the change from that moment. It doesn't wait the way **Apply changes** does in Expert mode. For a big rewrite, write the new text in a notepad first, then paste it in and move on.

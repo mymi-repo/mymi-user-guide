@@ -49,7 +49,7 @@ This page collects the limits and rules of the Simple mode screen. The details o
 
 ## What's checked at Next and Done
 
-When you select the next button or **Done**, it checks in the order below and shows the message for the first item it catches. **Done** checks all eight steps again. When everything passes, the **Check before you publish** screen opens, and the work is made only when you select **Publish** there.
+When you select the next button or **Done**, it checks in the order below and shows the message for the first item it catches. **Done** checks all eight steps again. When everything passes, the **One last check** screen opens, and the work is made only when you select **Publish** there.
 
 | Order | Step | What's checked |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ In the intro's preview they aren't replaced and show as they are. `{{char}}` put
 
 | Situation | When it's saved |
 | --- | --- |
-| Every work | When you select the next button, when you go forward by selecting a tab, and when you select **Publish** on the **Check before you publish** screen. Everything you changed before then is saved together. Selecting **Done** alone doesn't save |
+| Every work | When you select the next button, when you go forward by selecting a tab, and when you select **Publish** on the **One last check** screen. Everything you changed before then is saved together. Selecting **Done** alone doesn't save |
 | Assets | Uploading and deleting images, **saving** a situation description, and changing the ★ profile image reach the work right away |
 | A published work | The moment it's saved, other users see the change too |
 

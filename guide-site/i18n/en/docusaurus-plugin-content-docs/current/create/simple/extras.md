@@ -186,7 +186,7 @@ You can make an intro page by chatting with Gemini, even without knowing HTML. S
 2. Select **Open Google AI Studio**. If it's your first time, make your own workspace with **Remix**.
 3. Paste the work info into the input, add a line or two about what you want below it, and send.
 4. When it's done, check at the top that **Profile HTML** is selected, then select **Copy code for MYMI**.
-5. Under Description in MYMI, choose **Use** and paste it into the HTML field. Check it in the preview, select **Done**, and then select **Publish** on the **Check before you publish** screen.
+5. Under Description in MYMI, choose **Use** and paste it into the HTML field. Check it in the preview, select **Done**, and then select **Publish** on the **One last check** screen.
 
 Select **How to use** to open step-by-step instructions. To see the actual AI Studio screens, go to [Follow along in Google AI Studio](/create/ai-studio).
 
