@@ -4,7 +4,7 @@ description: 컴포넌트와 상세 설명 HTML을 Google AI Studio로 만드는
 slug: /create/ai-studio
 sidebar_position: 4
 last_update:
-  date: 2026-12-01
+  date: 2026-12-06
 ---
 
 # Google AI Studio 화면으로 따라 하기
@@ -58,7 +58,7 @@ Google 계정의 무료 요청 한도 안에서 쓸 수 있어요. 결제나 API
 
 ## 5. 만드는 동안 기다려요
 
-'Running for …'처럼 영어 진행 문구가 보이면 만드는 중이에요. 컴포넌트는 보통 2~5분, 상세 설명은 1~3분 걸려요. 창을 닫지 말고 기다려요. Gemini 답변의 표와 영어 용어는 몰라도 괜찮아요.
+'Running for …'처럼 영어 진행 문구가 보이면 만드는 중이에요. 컴포넌트는 보통 2\~5분, 상세 설명은 1\~3분 걸려요. 창을 닫지 말고 기다려요. Gemini 답변의 표와 영어 용어는 몰라도 괜찮아요.
 
 <Screenshot src="/img/screens/ko/ai-studio-running.webp" device="part" alt="Gemini가 Running for 10s 문구를 보이며 만드는 중인 화면. 진행 문구에 노란 테두리가 있다" caption="만드는 중" />
 

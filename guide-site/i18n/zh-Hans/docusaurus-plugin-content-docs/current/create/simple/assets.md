@@ -18,7 +18,7 @@ last_update:
 
 ## 素材步骤的画面
 
-<ScreenStep src="/img/screens/zh-Hans/simple-assets-overview.png" alt="简易模式的素材说明与图片卡片清单" caption="素材步骤">
+<ScreenStep src="/img/screens/zh-Hans/simple-assets-overview.webp" alt="素材步骤。最上方是收起的素材是这样运作的卡片，接着是说明文字与 AI 图片按钮，下方是添加素材栏与分两栏排列的图片卡片。每张卡片都有星标、删除按钮、图片名称、角色名称与情境说明" caption="素材步骤">
 
 1. **AI 图片**：打开在 MYMI 制作图片的窗口。
 2. **添加素材**：上传图片，或带入用 AI 做好的图片。
@@ -43,7 +43,7 @@ last_update:
 
 情境说明是 **AI 挑选图片的依据**。用户看不到。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-asset-sheet.png" alt="素材图片的角色、解锁开关与情境描述编辑" caption="输入情境说明">
+<ScreenStep src="/img/screens/zh-Hans/simple-asset-sheet.webp" alt="填写情境说明窗口。图片预览旁有选择角色的列表，下方有需解锁开关、情境说明栏与保存按钮" caption="填写情境说明">
 
 1. 点击图片，打开**填写情境说明**窗口。
 2. 在**选择角色**中，选出图片里的角色。你在基本信息步骤写的角色会出现在清单中。没有角色的背景，或是要给所有人用的图片，是**通用**。
@@ -106,7 +106,7 @@ last_update:
 
 iPhone App 不显示 **AI 图片** 按钮，这部分请在网页版或 Android App 操作。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-ai-panel.png" alt="简易模式的 AI 图片面板与创建基础图片入口" caption="AI 图片生成窗口">
+<ScreenStep src="/img/screens/zh-Hans/simple-ai-panel.webp" alt="AI 图片生成窗口。显示生成新的基础图片栏与背景、各角色的基础图片卡片，角色卡片上都有生成情境图片按钮" caption="AI 图片生成窗口">
 
 点击素材步骤右上角的 **AI 图片**，会打开 **AI 图片生成**窗口。可以用 AI 制作**基础图片**，再接着在上面制作**情境图片**。
 
@@ -141,7 +141,7 @@ iPhone App 不显示 **AI 图片** 按钮，这部分请在网页版或 Android 
 
 用 AI 做好的图片不会马上成为素材。需要带入。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-ai-picker.png" alt="从 AI 图片中选择素材的窗口" caption="从 AI 图片中选择">
+<ScreenStep src="/img/screens/zh-Hans/simple-ai-picker.webp" alt="从 AI 图片中选择的窗口。基础图片与情境图片以网格显示，下方有「已选择 3 张」按钮" caption="从 AI 图片中选择">
 
 1. 在素材步骤点击**添加素材**，再点击**从 AI 图片中选择**。
 2. 点击基础图片，就会显示它的情境图片清单。
@@ -168,7 +168,7 @@ iPhone App 不显示 **AI 图片** 按钮，这部分请在网页版或 Android 
 
 没有图片的开场白会显示**请添加第一幕的图片**卡片。点击卡片的**添加图片**并选择图片，图片就会放在第一则消息的最前面。想放在其他位置的话，请照下面的步骤操作。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-intro-insert.png" alt="简易模式从素材选择图片插入开场白" caption="插入素材图片">
+<ScreenStep src="/img/screens/zh-Hans/simple-intro-insert.webp" alt="开场白步骤的插入素材图片窗口。素材图片以网格显示" caption="插入素材图片">
 
 1. 在开场白的第一则消息字段中，点击要放图片的位置，把光标放在那里。
 2. 点击上方的**图片**按钮。如果一个素材都没有，就不会显示这个按钮。

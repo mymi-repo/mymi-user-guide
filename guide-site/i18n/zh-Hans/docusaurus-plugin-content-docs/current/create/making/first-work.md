@@ -5,7 +5,7 @@ description: 跟着范例作品「地下城市首尔」，用专家模式搭配�
 slug: /create/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 用专家模式创建第一个作品
@@ -30,7 +30,7 @@ last_update:
 
 点击下方菜单的**创作**，会先打开**基本信息**标签页。在最上方的**创作模式**点击**专家模式**。第一次选择时会跳出窗口，请点击**切换到专家模式**。（[开始之前](/create/before-you-start#选择创作模式)）
 
-<ScreenStep src="/img/screens/zh-Hans/first-basic-top.png" alt="专家模式填写作品标题、一句话简介与封面" caption="基本信息标签页上方">
+<ScreenStep src="/img/screens/zh-Hans/first-basic-top.webp" alt="在基本信息标签页填入作品标题与一句话简介，并放上一张封面的画面" caption="基本信息标签页上方">
 
 1. 写下**作品标题**。最多 30 字。
 2. 写下**一句话简介**。这是和标题一起显示在作品卡片上的句子。最多 40 字。
@@ -40,9 +40,9 @@ last_update:
 
 > 范例 — 作品标题：`地下城市首尔` · 一句话简介：`失去记忆后醒来的地方，是被封锁的地下城市的检疫所。`
 
-<ScreenStep src="/img/screens/zh-Hans/first-basic-description.png" device="part" alt="专家模式用 Markdown 填写作品详细介绍" caption="详细介绍">
+<ScreenStep src="/img/screens/zh-Hans/first-basic-description.webp" device="part" alt="详细介绍栏中以 Markdown 写成的作品介绍" caption="详细介绍">
 
-**详细介绍**要写会显示在作品介绍画面上的内容。写剧情、登场人物和玩法就可以了。可以使用一般文字、Markdown、HTML，最多 50,000 字。
+**详细介绍**要写会显示在作品介绍画面上的内容。写剧情、登场人物和玩法就可以了。可以使用一般文字、Markdown、HTML，最多 100,000 字。
 
 点击右上角的**预览**，可以确认用户看到的样子。
 
@@ -65,7 +65,9 @@ last_update:
 - 想找回记忆的话，就向书妍询问线索。
 ```
 
-<ScreenStep src="/img/screens/zh-Hans/first-basic-genres.png" device="part" alt="专家模式的作品类型、话题标签与推荐模型区域" caption="类型与话题标签">
+<ScreenStep src="/img/screens/zh-Hans/first-basic-genres.webp" device="part" alt="类型栏中作品形式保持「角色」，类型选了「科幻」与「悬疑·惊悚」，并加入三个话题标签的画面" caption="类型与话题标签">
+
+**类型**标题下方的**角色**／**开放世界**切换按钮可以选择作品形式，一开始选的是**角色**。**角色**是专注于与角色之间关系的作品，**开放世界**是以世界观与多位角色为核心展开的作品。范例保持**角色**。
 
 **类型**选 1～2 个。范例选的是**科幻**和**悬疑·惊悚**。
 
@@ -79,7 +81,7 @@ last_update:
 
 每个开场白都要有第一幕的图片，所以先在**素材**标签页上传一张图片。范例是没有人物的检疫所走廊图片，所以放在文件夹外面。
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/first-assets.webp" alt="在素材标签页的文件夹外上传一张图片，并在代码栏写上 BG1 的画面。标签页最上方有收起的「素材是这样运作的」卡片" caption="素材标签页">
 
 1. 点击标签页下方的**上传图片**，选择图片。
 2. 在上传后那一行的**代码**栏写上 `BG1`。代码只能用英文与数字。
@@ -94,7 +96,7 @@ last_update:
 
 写在**提示词**标签页的文字，是 AI 每次产生回复时都会读取的设置。一开始用只要填字段的**基础版**最轻松。
 
-<ScreenStep src="/img/screens/zh-Hans/first-prompt.png" alt="专家模式填写作品信息与输出规则" caption="提示词标签页 · 基础版">
+<ScreenStep src="/img/screens/zh-Hans/first-prompt.webp" alt="在提示词预设选择基础版，并在作品信息栏写下世界观与登场人物的画面" caption="提示词标签页 · 基础版">
 
 1. 点击**提示词预设**，选择**基础版**。一开始选的是**自定义**。
 2. 在**作品信息**栏写下世界观、登场人物、隐藏设置与进行规则。字段空白时会显示灰色范例，照着相同的样式写就可以。
@@ -134,7 +136,7 @@ last_update:
 - 当{{user}}试图找回记忆时，书妍会一次给一条线索。
 ```
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/first-prompt-codes.webp" device="part" alt="在图片输出规则的其他代码 BG1 栏写上检疫所走廊的画面" caption="图片输出规则">
 
 因为在素材标签页上传了图片，**图片输出规则**中出现了代码栏。
 
@@ -144,7 +146,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/first-prompt-composed.webp" device="part" alt="基础版提示词组合后的只读结果" caption="标签页下方组合后的提示词">
+<ScreenStep src="/img/screens/zh-Hans/first-prompt-composed.webp" device="part" alt="组合后的提示词栏，作品信息已整合在一起的画面" caption="标签页下方组合后的提示词">
 
 标签页最下方的**组合后的提示词**，会显示把字段内容合并后传给 AI 的样子。修改字段，这里也会跟着改变。
 
@@ -160,7 +162,7 @@ last_update:
 
 开场白是对话开始时 AI 先传出的第一则消息。每个开场白都要有第一幕的图片。
 
-<ScreenStep src="/img/screens/zh-Hans/first-greeting.png" alt="专家模式的开场白编辑与即时预览" caption="开场白标签页">
+<ScreenStep src="/img/screens/zh-Hans/first-greeting.webp" alt="在开场白标签页写下标题与第一条消息的画面。上方有「请添加第一幕的图片」卡片与「添加图片」按钮" caption="开场白标签页">
 
 1. 写下**开场白标题**。这是用户选择开始场景时看到的名称。
 2. 在下方字段写下第一则消息。最多 2,000 字。动作与叙述放在 `*星号*` 之间，对话放在 `"双引号"` 内，就会以与聊天相同的样式显示。
@@ -179,7 +181,7 @@ last_update:
 "这里是首尔。更正确地说，是首尔的地底～所以，{{user}}。除了名字，你还记得什么吗？"
 ```
 
-<ScreenStep src="/img/screens/zh-Hans/first-greeting-preview.png" device="part" alt="开场白文字编辑区下方的即时预览" caption="开场白预览">
+<ScreenStep src="/img/screens/zh-Hans/first-greeting-preview.webp" device="part" alt="开场白预览。最上方有检疫所走廊的图片，叙述以斜体、对白以强调色显示" caption="开场白预览">
 
 在字段下方的**预览**确认聊天中的样子。开始聊天时，第一幕的图片会显示在第一个画面。
 
@@ -191,7 +193,7 @@ last_update:
 
 在**其他设置**标签页，把标有红色 `*` 的项目全部选好。**公开设置**（公开）和**内容分级**（全年龄）一开始就已选好。
 
-<ScreenStep src="/img/screens/zh-Hans/first-settings-1.png" alt="专家模式的公开与创作设置" caption="其他设置标签页上方">
+<ScreenStep src="/img/screens/zh-Hans/first-settings-1.webp" alt="其他设置标签页上方。公开设置、作品发布范围、收益化限制" caption="其他设置标签页上方">
 
 - **公开设置**：**公开**是所有用户都能看到，**私密**是只有自己能看到。
 - **作品发布范围**：**独家**是只在 MYMI 公开的作品。如果也要上传到其他平台，就选**普通**。选择独家时会显示「设为独家后，3 个月内无法解除。」的提示。
@@ -199,7 +201,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/first-settings-2.png" alt="专家模式的图片来源与内容分级设置" caption="其他设置标签页下方">
+<ScreenStep src="/img/screens/zh-Hans/first-settings-2.webp" alt="其他设置标签页下方。图片来源、读者群、内容分级、同意用于营销" caption="其他设置标签页下方">
 
 - **图片来源**：图片是在 MYMI 做的就选 **MYMI 生成**，用其他 AI 制作或亲自绘制的就选**外部制作**。
 - **读者群**：从**男性向**、**女性向**中选出作品主要面向的读者。
@@ -216,7 +218,7 @@ last_update:
 
 点击画面上方的**发布**。如果有缺漏的项目，会切换到该标签页，并在上方显示提示。
 
-<ScreenStep src="/img/screens/zh-Hans/create-publish-check.png" alt="发布前检查作品必填信息的提示" caption="有字段缺漏时">
+<ScreenStep src="/img/screens/zh-Hans/create-publish-check.webp" alt="因为作品标题是空的，画面上方出现「请输入作品标题。」提示" caption="有字段缺漏时">
 
 提示一次只会显示一个。照着提示补齐后，再次点击**发布**。
 
@@ -224,7 +226,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/first-launch-check.webp" alt="「最后确认一下」画面。有「用户看到的样子」与「传给 AI 的文字」两个标签页，每个字段都标有标签页名称与字段名称，下方有「返回修改」与「发布」按钮" caption="最后确认一下">
 
 全部填好之后，会打开**最后确认一下**画面。这时作品还没有创建。
 
@@ -234,7 +236,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/first-complete.png" alt="公开作品发布后显示审核流程与继续操作" caption="作品创作完成画面">
+<ScreenStep src="/img/screens/zh-Hans/first-complete.webp" alt="作品创作完成画面。作品卡片下方有审核中标示，以及查看作品与作品管理按钮" caption="作品创作完成画面">
 
 点击**发布**后就会创建作品，并打开**作品创作完成**画面。
 

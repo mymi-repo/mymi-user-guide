@@ -5,7 +5,7 @@ description: "Use Simple mode's optional steps: lore sent on a keyword, shortcut
 slug: /create/simple/extras
 sidebar_position: 5
 last_update:
-  date: 2026-12-01
+  date: 2026-12-06
 ---
 
 # Lorebook, shortcuts, components, and optional items
@@ -202,11 +202,13 @@ The Description is text shown on the work page. Write the settings the AI needs 
 
 This lets you prepare personas that users can pick when they start a chat. Use it to suggest a protagonist that suits the world of your work. You don't have to make any.
 
-Select **Add persona** to make one. If you make one, you need to fill in all four fields before the next button or **Done** lets you move on.
+Select **Add persona** to make one. If you make one, you need to fill in the name, gender, age, and details before the next button or **Done** lets you move on. You can leave the photo and birthday empty.
 
+- **Photo**: Select the **+** box to choose a photo, and select the photo to change it. Remove it with the **X** in the corner. When a user chats as this persona, this person appears in snapshots too.
 - **Name**: Up to 20 characters
+- **Age**: Enter a number of 1 or more.
+- **Birthday**: Enter the **Month** and **Day**. If you fill in only one, the birthday isn't saved.
 - **Gender**: Female or Male
-- **Birth date**: Write the year, month, and day. The person must be at least 14 years old.
 - **Details**: Write the personality, background, and way of speaking so the AI knows how to treat a user playing this persona. Up to 1,000 characters
 
 ### Creator's Note
@@ -253,7 +255,7 @@ Unfold the component card and write the **Usage Description**. Check whether any
 <details>
 <summary>It says "Please complete the recommended persona information."</summary>
 
-Some persona you made has an empty name, gender, birth date, or details field. The birth date can't be a date that doesn't exist, in the future, or under 14 years old. Delete any persona you won't use.
+Some persona you made has an empty name, gender, age, or details field. The age must be a number of 1 or more. If the card shows red text such as "The month must be between 1 and 12." or "That date doesn't exist.", fix the birthday. Delete any persona you won't use.
 
 </details>
 

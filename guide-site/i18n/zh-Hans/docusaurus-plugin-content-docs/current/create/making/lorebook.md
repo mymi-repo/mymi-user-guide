@@ -28,7 +28,7 @@ last_update:
 
 ## 创建设置
 
-<ScreenStep src="/img/screens/zh-Hans/lorebook.png" alt="设定集条目清单与添加入口" caption="设定集标签页">
+<ScreenStep src="/img/screens/zh-Hans/lorebook.webp" alt="设定集标签页。管理局与 7号出口两条设定条目收起显示" caption="设定集标签页">
 
 1. 点击**添加设定条目**。
 2. 填写**名称**、**关键词**、**内容**。
@@ -36,7 +36,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/lorebook-editor.png" device="part" alt="展开设定集条目，编辑名称、关键词与内容" caption="编辑设置">
+<ScreenStep src="/img/screens/zh-Hans/lorebook-editor.webp" device="part" alt="展开管理局设定条目的画面。名称为管理局，关键词为管理局、局长，以及内容栏和删除设定条目、收起按钮" caption="编辑设定条目">
 
 - **名称**：设置的名称。最多 50 字。会连同内容一起传给 AI。
 - **关键词**：对话中出现这些词时，内容就会传出。最多 5 个，每个最多 10 字。写超过 10 字的话，只会放入前 10 字。输入后按 Enter 或逗号，或点击**添加**加入。不区分大小写。

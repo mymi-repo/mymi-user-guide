@@ -24,7 +24,7 @@ last_update:
 
 组件名称和变量会从代码自动读取。
 
-<ScreenStep src="/img/screens/zh-Hans/components-editor.png" device="part" alt="StatusWindow 的预览、JSX 代码、变量默认值与调用标签" caption="编辑组件">
+<ScreenStep src="/img/screens/zh-Hans/components-editor.webp" device="part" alt="展开 StatusWindow 组件的画面。预览、JSX 代码、变量默认值 hp・mp、调用标签与复制按钮" caption="编辑组件">
 
 - **JSX 代码**：`function 名称({ 变量 = 默认值 })` 形式的代码。代码围栏和 import 语句会自动整理。最多可写 20,000 字。
 - **变量默认值**：显示从代码读到的变量与默认值。默认值会成为 AI 填入值的范例，预览也会用到。

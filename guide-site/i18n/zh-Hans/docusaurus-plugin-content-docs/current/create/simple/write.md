@@ -35,7 +35,7 @@ last_update:
 
 ## 登场角色
 
-<ScreenStep src="/img/screens/zh-Hans/simple-basic-characters.png" device="part" alt="简易模式中的多位角色信息编辑" caption="角色">
+<ScreenStep src="/img/screens/zh-Hans/simple-basic-characters.webp" device="part" alt="登场角色栏中有姜民宇与李书妍两张角色卡片，每张都写着名字和介绍" caption="登场角色">
 
 点击**添加登场角色**来增加角色。为每个角色写下**名字**（最多 50 字）和**介绍**。角色卡片上的**收起**与**编辑**可以收起、展开卡片，**删除**可以移除。
 
@@ -73,7 +73,7 @@ last_update:
 
 介绍是聊天开始时 AI 先传出的第一则消息。它是用户最先遇到的场景，决定了作品给人的第一印象。至少要有 1 个开场白，而且每个开场白都要放入至少一张第一幕的图片。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-intro.png" alt="简易模式的开场白文字与即时预览" caption="开场白步骤">
+<ScreenStep src="/img/screens/zh-Hans/simple-intro.webp" alt="开场白步骤。可以看到「在检疫所醒来」标签与添加按钮、标题输入栏、图片按钮、「请添加第一幕的图片」卡片、第一条消息栏与预览" caption="开场白步骤">
 
 1. 写下**开场白标题**。这是用户挑选开始场景时看到的名称。
 2. 在下方字段写下第一则消息。最多 2,000 字。字段下方的数字是已经写的字数。

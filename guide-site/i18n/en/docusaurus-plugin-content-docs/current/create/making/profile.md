@@ -5,7 +5,7 @@ description: Add several covers, style the description with Markdown and HTML, b
 slug: /create/profile
 sidebar_position: 3
 last_update:
-  date: 2026-11-20
+  date: 2026-12-06
 ---
 
 # Decorate your work page
@@ -44,7 +44,7 @@ The cover is the first image people see in the work list. Put a vertical image t
 
 ## Description
 
-The **Description** is the body of the work page. It can be up to 50,000 characters, and you can mix plain text, Markdown, and HTML.
+The **Description** is the body of the work page. It can be up to 100,000 characters, and you can mix plain text, Markdown, and HTML.
 
 - **Preview**: Check how users will see it.
 - **Create with Google AI Studio**: It's below the input field. Chat with Gemini to make an HTML intro page. See the steps [below](#create-an-intro-page-with-ai-studio).

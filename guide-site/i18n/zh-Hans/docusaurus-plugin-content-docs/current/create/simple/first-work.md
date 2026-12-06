@@ -30,7 +30,7 @@ last_update:
 
 点击下方菜单的**创作**，会先打开**基本信息**步骤。请确认最上方的**创作模式**是**简易模式**。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-basic-top.png" alt="简易模式的标题、一句话简介与基本信息" caption="基本信息步骤的上方">
+<ScreenStep src="/img/screens/zh-Hans/simple-basic-top.webp" alt="基本信息步骤的上方。创作模式栏下方有作品标题与一句话简介栏" caption="基本信息步骤的上方">
 
 1. 写下**作品标题**。最多 30 字。
 2. 写下**一句话简介**。这是和标题一起显示在作品卡片上的句子。最多 40 字。
@@ -39,7 +39,7 @@ last_update:
 
 > 范例 — 作品标题：`地下城市首尔` · 一句话简介：`失去记忆后醒来的地方，是被封锁的地下城市的检疫所。`
 
-<ScreenStep src="/img/screens/zh-Hans/simple-basic-worldview.png" device="part" alt="简易模式的世界观文字编辑" caption="世界观">
+<ScreenStep src="/img/screens/zh-Hans/simple-basic-worldview.webp" device="part" alt="世界观栏中写着示例文字的画面。下方接着登场角色栏" caption="世界观">
 
 在**世界观**写下作品的背景，以及故事开始时的样子。这是 AI 读取的设置，没有写详细介绍的话，作品介绍画面也会原封不动显示。所以只写用户可以知道的内容。
 
@@ -52,7 +52,7 @@ last_update:
 用户失去所有记忆，在检疫所的病床上醒来。故事从民宇带用户走出检疫所开始，当用户试图找回记忆时，书妍会一次给一条线索。
 ```
 
-<ScreenStep src="/img/screens/zh-Hans/simple-basic-characters.png" device="part" alt="简易模式中的多位角色信息编辑" caption="角色与秘密">
+<ScreenStep src="/img/screens/zh-Hans/simple-basic-characters.webp" device="part" alt="登场角色栏中写着姜民宇与李书妍两个角色的画面，以及秘密栏" caption="登场角色与秘密">
 
 **登场角色**至少要有 1 个。点击**添加登场角色**，为每个角色写下名字与介绍。名字不能重复，介绍中写下个性、背景、特征。
 
@@ -82,7 +82,7 @@ last_update:
 
 在**素材**步骤准备要显示在对话中的图片。第一个作品有一张就够了。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-assets-add.png" alt="简易模式添加素材时选择上传或 AI 图片" caption="添加素材">
+<ScreenStep src="/img/screens/zh-Hans/simple-assets-add.webp" alt="素材步骤。从添加素材打开的窗口中有上传文件与从 AI 图片中选择按钮" caption="添加素材">
 
 1. 点击**添加素材**。
 2. 点击**上传文件**，选择图片。
@@ -91,7 +91,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/simple-asset-sheet.png" alt="素材图片的角色、解锁开关与情境描述编辑" caption="输入情境说明">
+<ScreenStep src="/img/screens/zh-Hans/simple-asset-sheet.webp" alt="填写情境说明窗口。图片预览旁有选择角色的列表，下方有需解锁开关、情境说明栏与保存按钮" caption="填写情境说明">
 
 3. 点击图片，打开**填写情境说明**窗口。
 4. 在**选择角色**中，选出图片里的角色。没有角色的背景图片是**通用**。
@@ -107,7 +107,7 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 
 开场白是对话开始时 AI 先传出的第一则消息。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-intro.png" alt="简易模式的开场白文字与即时预览" caption="开场白步骤">
+<ScreenStep src="/img/screens/zh-Hans/simple-intro.webp" alt="开场白步骤。可以看到「在检疫所醒来」标签与添加按钮、标题输入栏、图片按钮、「请添加第一幕的图片」卡片、第一条消息栏与预览" caption="开场白步骤">
 
 1. 写下**开场白标题**。这是用户挑选开始场景时看到的名称。
 2. 在下方字段写下第一则消息。最多 2,000 字。动作与叙述放在 `*星号*` 之间，对话放在 `"双引号"` 内，就会以与聊天相同的样式显示。
@@ -134,7 +134,7 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 
 在**其他设置**步骤，选好所有标有红色 `*` 的项目。先从上方的**类型**与**话题标签**开始。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-settings-1.png" alt="简易模式的类型、话题标签与公开设置" caption="类型与话题标签">
+<ScreenStep src="/img/screens/zh-Hans/simple-settings-1.webp" alt="其他设置步骤的上方。类型选了「科幻」与「悬疑·惊悚」，下方是话题标签栏" caption="类型与话题标签">
 
 1. 选 1～2 个**类型**。范例选的是**科幻**和**悬疑·惊悚**。
 2. 点击**话题标签**打开面板。从清单中挑选，或在**自行输入**字段写下后点击**添加**。至少需要 1 个。都选好之后，点击**完成**。
@@ -147,7 +147,7 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 话题标签面板里的 **AI 推荐**，会读取作品标题、世界观、角色、秘密后帮你挑选话题标签。你已经选的话题标签会被建议的结果取代，读者群也可能一起改变。按过之后，请再确认一次话题标签与**读者群**。要先写好作品标题与世界观才能按。
 :::
 
-<ScreenStep src="/img/screens/zh-Hans/simple-settings-2.png" alt="简易模式的图片来源与输出设置" caption="从公开设置到图片来源">
+<ScreenStep src="/img/screens/zh-Hans/simple-settings-2.webp" alt="其他设置步骤的下半部。公开设置、作品发布范围、收益化限制、图片来源卡片" caption="从公开设置到图片来源">
 
 - **公开设置**：一开始就选好了**公开**。只想自己看的话，请选**私密**。
 - **作品发布范围**：**独家**是仅在 MYMI 公开的作品。如果也要发布到其他平台，请选**普通**。
@@ -156,7 +156,7 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/simple-settings-3.png" alt="简易模式的读者群、内容分级与营销同意设置" caption="从图片输出说明到同意用于营销">
+<ScreenStep src="/img/screens/zh-Hans/simple-settings-3.webp" alt="其他设置步骤的最下方。图片输出说明、读者群、内容分级、同意用于营销卡片" caption="从图片输出说明到同意用于营销">
 
 - **图片输出说明**：一开始就选好了**内部图片**。因为使用的是在素材步骤上传的图片，所以维持原样即可。
 - **读者群**：在**男性向**与**女性向**中，选择作品主要面向的读者。
@@ -171,13 +171,13 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 
 **设定集**、**快捷指令**、**组件**、**选填**是选填步骤。现在先留空，按下一步按钮一路走到最后。
 
-<ScreenStep src="/img/screens/zh-Hans/simple-finish.png" device="part" alt="简易模式的最后一步与完成操作" caption="最后一个步骤的完成按钮">
+<ScreenStep src="/img/screens/zh-Hans/simple-finish.webp" device="part" alt="选填步骤下方的完成按钮" caption="最后一个步骤的完成按钮">
 
 在最后的**选填**步骤，按钮会变成**完成**。按下后会再检查所有步骤。如果有缺漏的项目，会跳出提示。请依照提示回到那个步骤填好，再按一次**完成**。
 
 </ScreenStep>
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/simple-launch-check.webp" alt="最后确认一下画面。有用户看到的样子与传给 AI 的文字两个标签页，每个虚线框上都有写着标签页名称与字段名称的标示，下方有返回修改与发布按钮" caption="最后确认一下">
 
 全部填好之后，会打开**最后确认一下**画面。这时作品还没有创建。
 
@@ -187,7 +187,7 @@ AI 会看这段情境说明，决定聊天时要显示哪张图片。每张图�
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/first-complete.png" alt="公开作品发布后显示审核流程与继续操作" caption="作品创作完成画面">
+<ScreenStep src="/img/screens/zh-Hans/first-complete.webp" alt="作品创作完成画面。作品卡片下方有审核中标示，以及查看作品、作品管理按钮" caption="作品创作完成画面">
 
 点击**发布**后，作品就会创建，并打开**作品创作完成**画面。
 

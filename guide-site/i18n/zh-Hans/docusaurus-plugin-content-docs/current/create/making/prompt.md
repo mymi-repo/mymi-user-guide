@@ -20,7 +20,7 @@ last_update:
 
 ## 两种方式：基础版与自定义
 
-<ScreenStep src="/img/screens/zh-Hans/prompt-presets-open.png" alt="提示词预设选项展开的画面" caption="提示词预设">
+<ScreenStep src="/img/screens/zh-Hans/prompt-presets-open.webp" alt="提示词预设列表。有自定义与基础版两种" caption="提示词预设">
 
 点击说明卡片下方的**提示词预设**来选择方式。一开始选的是**自定义**。
 
@@ -44,7 +44,7 @@ last_update:
 
 ### 作品信息
 
-<ScreenStep src="/img/screens/zh-Hans/first-prompt.png" alt="专家模式填写作品信息与输出规则" caption="基础版 · 作品信息">
+<ScreenStep src="/img/screens/zh-Hans/first-prompt.webp" alt="在基础版的作品信息栏写下世界观与登场人物的画面" caption="基础版 · 作品信息">
 
 在**作品信息**中，用 `####` 小标题分成世界观 → 登场人物 → 隐藏设置 → 进行规则来写。项目写成 `- **项目**: 值`，人物的项目写在名字那一行的下方。
 
@@ -56,7 +56,7 @@ last_update:
 
 ### 图片输出规则与例外
 
-<ScreenStep src="/img/screens/zh-Hans/prompt-basic-codes.png" device="part" alt="基础版提示词中的角色、情境、其他代码与例外规则" caption="图片输出规则 · 例外 · 组件输出规则">
+<ScreenStep src="/img/screens/zh-Hans/prompt-basic-codes.webp" device="part" alt="图片输出规则的角色代码・情境代码・其他代码栏，以及例外与组件输出规则" caption="图片输出规则 · 例外 · 组件输出规则">
 
 在素材标签页放入图片并设置代码后，就会出现代码表。为每个代码简短写下**含义**。
 
@@ -81,7 +81,7 @@ last_update:
 
 ## 用自定义的方式撰写
 
-<ScreenStep src="/img/screens/zh-Hans/prompt-custom.png" device="part" alt="自定义提示词的直接编辑区域" caption="自定义 · 提示词">
+<ScreenStep src="/img/screens/zh-Hans/prompt-custom.webp" device="part" alt="自定义方式的提示词栏与说明文字" caption="自定义 · 提示词">
 
 所有内容都写在**提示词**这一个字段里。请不要漏掉这三件事。
 

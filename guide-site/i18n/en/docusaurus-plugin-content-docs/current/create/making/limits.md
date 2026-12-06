@@ -5,7 +5,7 @@ description: The character and count limits of the Expert mode creation screen, 
 slug: /create/limits
 sidebar_position: 11
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # Limits and rules at a glance
@@ -23,7 +23,7 @@ This is the Expert mode guide. For Simple mode, see [Fields and limits](/create/
 | Basic info | Title | Required · 30 characters |
 | | One-line description | Required · 40 characters |
 | | Cover | Required · 1–10 images. Files: JPG, PNG, WEBP, GIF, HEIC · up to 5MB. The interval is 0.5–60 seconds (0.5 s per button press) |
-| | Description | Required · 50,000 characters |
+| | Description | Required · 100,000 characters |
 | | Genres | Required · 1–2 |
 | | Hashtags | Required · at least 1, 30 characters each. Up to 30 together with the audience |
 | | Creator guide | Optional · 5,000 characters per note |
@@ -46,7 +46,7 @@ This is the Expert mode guide. For Simple mode, see [Fields and limits](/create/
 | | Name | 10 characters. Can't contain `/` or a line break |
 | | Description | 30 characters |
 | | Instruction | 400 characters |
-| Settings | Recommended personas | Optional. If you make one, it needs a name (20 characters), gender, birth date (14 or older), and details (1,000 characters) |
+| Settings | Recommended personas | Optional. If you make one, it needs a name (20 characters), gender, age (1 or more), and details (1,000 characters). The photo and birthday are optional |
 
 ## What Publish checks
 

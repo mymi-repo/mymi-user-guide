@@ -5,7 +5,7 @@ description: 说明如何放入多张封面、用 Markdown 与 HTML 美化详细
 slug: /create/profile
 sidebar_position: 3
 last_update:
-  date: 2026-11-20
+  date: 2026-12-06
 ---
 
 # 美化作品介绍
@@ -20,7 +20,7 @@ last_update:
 
 封面可以放 1～10 张。有多张时，会依设置的间隔切换到下一张。
 
-<ScreenStep src="/img/screens/zh-Hans/profile-cover.png" device="part" alt="作品封面预览、上传与从素材中选取入口" caption="两张封面与轮播间隔">
+<ScreenStep src="/img/screens/zh-Hans/profile-cover.webp" device="part" alt="放入两张封面，并把轮播间隔设为 2 秒的画面" caption="两张封面与轮播间隔">
 
 - **上传图片**：上传你已有的图片。可使用 JPG、PNG、WEBP、GIF、HEIC 文件，最大 5MB。
 - **从素材中选取**：把在**素材**标签页做好的图片当作封面。
@@ -30,7 +30,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/profile-cover-picker.png" alt="从已有素材中选择作品封面" caption="从素材中选取">
+<ScreenStep src="/img/screens/zh-Hans/profile-cover-picker.webp" alt="从素材中选取窗口。素材标签页的图片以网格显示" caption="从素材中选取">
 
 点击**从素材中选取**，会显示素材标签页中所有已完成的图片。选好要当封面的图片，点击**将 N 张添加为封面**。
 
@@ -44,12 +44,12 @@ last_update:
 
 ## 详细介绍
 
-**详细介绍**是作品介绍画面的本文。最多 50,000 字，可以混用一般文字、Markdown、HTML。
+**详细介绍**是作品介绍画面的本文。最多 100,000 字，可以混用一般文字、Markdown、HTML。
 
 - **预览**：确认用户看到的样子。
 - **用 Google AI Studio 制作**：在输入栏下方。和 Gemini 对话，制作 HTML 介绍页。步骤请见[下方](#用-ai-studio-制作介绍页)。
 
-<ScreenStep src="/img/screens/zh-Hans/profile-description-preview.png" alt="作品详细介绍的预览窗口" caption="详细介绍预览">
+<ScreenStep src="/img/screens/zh-Hans/profile-description-preview.webp" alt="详细介绍预览窗口，标题、登场人物、建议这样玩按格式显示" caption="详细介绍预览">
 
 在预览中，Markdown 的标题、清单、粗体会依格式显示。
 
@@ -84,7 +84,7 @@ last_update:
 
 ## 创作者指南
 
-<ScreenStep src="/img/screens/zh-Hans/profile-guide.png" device="part" alt="创作者指南编辑与版本记录区域" caption="创作者指南">
+<ScreenStep src="/img/screens/zh-Hans/profile-guide.webp" device="part" alt="在创作者指南栏写下使用提示的画面" caption="创作者指南">
 
 **创作者指南**要写作品的玩法或添加的内容。它会另外显示在作品介绍画面。一则内容最多可写 5,000 字。
 
@@ -96,7 +96,7 @@ last_update:
 
 ## 推荐模型
 
-<ScreenStep src="/img/screens/zh-Hans/profile-models.png" device="part" alt="推荐聊天模型的选择入口" caption="推荐模型">
+<ScreenStep src="/img/screens/zh-Hans/profile-models.webp" device="part" alt="推荐模型 0/5 与选择按钮" caption="推荐模型">
 
 可以先选好最多 5 个适合这部作品的聊天模型。它们在作品介绍画面和聊天的模型清单中会标示为**推荐**，用户仍然可以选择其他模型。
 

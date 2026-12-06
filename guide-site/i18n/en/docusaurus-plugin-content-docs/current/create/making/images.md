@@ -5,7 +5,7 @@ description: Add character folders in the Assets tab, generate base looks, and m
 slug: /create/images
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # Prepare images
@@ -24,7 +24,7 @@ This is the Expert mode guide. For Simple mode, see [Assets and AI images](/crea
 
 <ScreenStep src="/img/screens/en/assets-overview.webp" alt="The Assets tab, with the image BG1 outside any folder and images 1, 2, and 3 inside character folder A" caption="Assets tab">
 
-- **One folder is one character.** The folder name (for example `A`) becomes the **character code**.
+- **Put only one character in each folder.** The folder name (for example `A`) becomes the **character code**. Keep images with several people, like group shots or albums, outside folders so snapshots don't mix people up.
 - The code of an image inside a folder (for example `1`) is the **situation code**. This image's path is `A/1`.
 - An image outside any folder (for example the background `BG1`) is called by its **other code**.
 - Once you set a code, a line like `![]({{URL}}/A/1.webp)` appears under the row. Put that line in the prompt or the opening, and the image shows at that spot.

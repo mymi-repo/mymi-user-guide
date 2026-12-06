@@ -18,7 +18,7 @@ last_update:
 
 ## 创建开场白
 
-<ScreenStep src="/img/screens/zh-Hans/first-greeting.png" alt="专家模式的开场白编辑与即时预览" caption="开场白标签页">
+<ScreenStep src="/img/screens/zh-Hans/greetings-tab.webp" alt="开场白标签页。有开场白列表、插入素材图片按钮、标题栏与第一条消息栏" caption="开场白标签页">
 
 1. 写下**开场白标题**。这是用户选择开始场景时看到的名称。最多可写 100 字。
 2. 在下方字段写下第一则消息。最多 2,000 字。
@@ -44,7 +44,7 @@ last_update:
 
 每个开场白都一定要有第一幕的图片。开始聊天时，这张图片会显示在第一个画面，在 AI 选出下一张图片之前会一直显示。可以放入的是在**素材**标签页上传并设置好代码的图片。
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/greeting-first-image.webp" alt="没有图片的开场白。「请添加第一幕的图片」卡片上有「聊天界面开场示例」与「添加图片」按钮" caption="没有第一幕图片的开场白">
 
 选择没有图片的开场白时，会出现蓝色的**请添加第一幕的图片**卡片。卡片会用素材标签页的第一张图片和你写的文字，显示**聊天界面开场示例**。
 
@@ -57,7 +57,7 @@ last_update:
 
 除了第一幕，也可以把图片放在其他位置。在聊天中，插入的位置会显示图片。
 
-<ScreenStep src="/img/screens/zh-Hans/greeting-insert-image.png" alt="专家模式从素材清单选择要插入开场白的图片" caption="插入素材图片">
+<ScreenStep src="/img/screens/zh-Hans/greeting-insert-image.webp" alt="插入图片窗口。素材图片与代码一起以网格显示" caption="插入素材图片">
 
 1. 在第一则消息栏，点击想插入图片的位置，放置光标。
 2. 点击**插入素材图片**。
@@ -67,7 +67,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/greeting-preview-images.png" device="part" alt="开场白编辑区与下方的即时预览" caption="放入图片的开场白预览">
+<ScreenStep src="/img/screens/zh-Hans/greeting-preview-images.webp" device="part" alt="开场白预览。走廊背景与姜民宇的图片显示在叙述和对白之间" caption="放入图片的开场白预览">
 
 在**预览**确认图片会显示在哪里。如果没有符合代码的图片，该处会出现「素材标签页没有这个代码的图片」的提示。
 

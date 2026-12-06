@@ -5,7 +5,7 @@ description: 說明如何放入多張封面、用 Markdown 與 HTML 美化詳細
 slug: /create/profile
 sidebar_position: 3
 last_update:
-  date: 2026-11-20
+  date: 2026-12-06
 ---
 
 # 美化作品介紹
@@ -44,7 +44,7 @@ last_update:
 
 ## 詳細說明
 
-**詳細說明**是作品介紹畫面的本文。最多 50,000 字，可以混用一般文字、Markdown、HTML。
+**詳細說明**是作品介紹畫面的本文。最多 100,000 字，可以混用一般文字、Markdown、HTML。
 
 - **預覽**：確認使用者看到的樣子。
 - **用 Google AI Studio 製作**：在輸入欄下方。和 Gemini 對話，製作 HTML 介紹頁。步驟請見[下方](#用-ai-studio-製作介紹頁)。

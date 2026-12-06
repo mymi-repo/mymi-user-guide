@@ -5,7 +5,7 @@ description: 예시 작품 ‘지하 도시 서울’을 따라 전문가 모드
 slug: /create/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 전문가 모드로 첫 작품 만들기
@@ -42,7 +42,7 @@ last_update:
 
 <ScreenStep src="/img/screens/ko/first-basic-description.webp" device="part" alt="상세 설명 칸에 마크다운으로 쓴 작품 소개" caption="상세 설명">
 
-**상세 설명**에는 작품 소개 화면에 보일 글을 적어요. 줄거리, 등장인물, 즐기는 방법을 적으면 돼요. 일반 글·마크다운·HTML을 쓸 수 있고 최대 50,000자예요.
+**상세 설명**에는 작품 소개 화면에 보일 글을 적어요. 줄거리, 등장인물, 즐기는 방법을 적으면 돼요. 일반 글·마크다운·HTML을 쓸 수 있고 최대 100,000자예요.
 
 오른쪽 위 **미리보기**를 누르면 유저에게 보일 모양을 확인할 수 있어요.
 
@@ -65,7 +65,9 @@ last_update:
 - 기억을 되찾고 싶다면 서연에게 단서를 물어보세요.
 ```
 
-<ScreenStep src="/img/screens/ko/first-basic-genres.webp" device="part" alt="장르에서 SF와 미스터리·스릴러를 고르고 해시태그 세 개를 넣은 모습" caption="장르와 해시태그">
+<ScreenStep src="/img/screens/ko/first-basic-genres.webp" device="part" alt="장르 칸에서 작품 형식은 캐릭터 그대로 두고, 장르 SF와 미스터리·스릴러를 고르고 해시태그 세 개를 넣은 모습" caption="장르와 해시태그">
+
+**장르** 제목 아래의 **캐릭터**·**시뮬레이션** 스위치로 작품 형식을 골라요. 처음에는 **캐릭터**가 골라져 있어요. **캐릭터**는 캐릭터와의 관계에 집중하는 작품, **시뮬레이션**은 세계관과 여러 인물을 중심으로 전개되는 작품이에요. 예시는 **캐릭터** 그대로 둬요.
 
 **장르**는 1~2개를 골라요. 예시는 **SF**와 **미스터리·스릴러**예요.
 

@@ -4,7 +4,7 @@ description: Follow the example work "Underground Seoul" in Expert mode and go f
 slug: /create/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # Create your first work in Expert mode
@@ -41,7 +41,7 @@ Select **Create** in the bottom menu, and the **Basic info** tab opens first. Se
 
 <ScreenStep src="/img/screens/en/first-basic-description.webp" device="part" alt="The Description field with the work's introduction written in Markdown" caption="Description">
 
-In the **Description**, write what appears on the work page. The story, the characters, and how to enjoy the work are enough. You can use plain text, Markdown, and HTML, up to 50,000 characters.
+In the **Description**, write what appears on the work page. The story, the characters, and how to enjoy the work are enough. You can use plain text, Markdown, and HTML, up to 100,000 characters.
 
 Select **Preview** at the top right to see how users will see it.
 
@@ -64,7 +64,9 @@ You open your eyes on a bed in the quarantine station, your memory completely go
 - If you want your memory back, ask Seo-yeon for clues.
 ```
 
-<ScreenStep src="/img/screens/en/first-basic-genres.webp" device="part" alt="Genres set to Sci-fi and Mystery & thriller, with three hashtags added" caption="Genres and hashtags">
+<ScreenStep src="/img/screens/en/first-basic-genres.webp" device="part" alt="In the Genres section, the format left at Character, Sci-fi and Mystery & thriller chosen, and three hashtags added" caption="Genres and hashtags">
+
+The **Character** / **Simulation** switch under the **Genres** title sets the work's format. **Character** is selected at first. **Character** is a work focused on your relationship with a character, and **Simulation** is a work that unfolds around a world and many characters. The example keeps **Character**.
 
 Choose 1–2 **Genres**. The example uses **Sci-fi** and **Mystery & thriller**.
 

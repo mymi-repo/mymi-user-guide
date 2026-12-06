@@ -5,7 +5,7 @@ description: Learn how review and going public work after you finish a work, how
 slug: /create/publish
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # Publish and edit
@@ -88,7 +88,7 @@ Simple mode has neither **Save draft** nor **Apply changes**. Each time you sele
 
 ## Ask for a re-review of a rejected work
 
-<ScreenStep src="/img/screens/en/manage-menu.webp" device="part" alt="Two work cards with the Rejected label. On the top card the ⋮ button is marked 1; on the bottom card, Request Re-review in the opened ⋮ menu is marked 2" caption="⋮ → Request Re-review">
+<ScreenStep src="/img/screens/en/manage-menu.webp" device="part" alt="The Bureau Records Room work card with its ⋮ menu open. The ⋮ button is marked 1, and Request Re-review in the menu is marked 2" caption="⋮ → Request Re-review">
 
 If a review rejects your work, its card shows **Rejected**.
 
@@ -126,15 +126,17 @@ The **↺** (Reset creation content) in the creation screen only clears the scre
 
 ## Recommended personas
 
-<ScreenStep src="/img/screens/en/settings-persona.webp" device="part" alt="Recommended personas in Settings, with the name Han Ji-woo, the gender, the birth date, and the details filled in" caption="Settings → Recommended personas">
+<ScreenStep src="/img/screens/en/settings-persona.webp" device="part" alt="Recommended personas in Settings. The photo box is empty, and the name Han Ji-woo, the gender Female, the age 23, the birthday April 12, and the details are filled in" caption="Settings → Recommended personas">
 
 **Recommended personas** let you prepare personas that users can pick when they start a chat. Use them to suggest a protagonist that suits the world of your work. You don't have to make any. In Expert mode it's at the bottom of the **Settings** tab, and in Simple mode it's in the **Optional** step.
 
-If you make one, you need to fill in all four fields to finish the work.
+If you make one, you need to fill in the name, gender, age, and details to finish the work. You can leave the photo and birthday empty.
 
+- **Photo**: If you add one, this person appears in snapshots too when a user chats as this persona
 - **Name**: Up to 20 characters
 - **Gender**: Female or Male
-- **Birth date**: Must be at least 14 years old
+- **Age**: A number of 1 or more
+- **Birthday**: The **Month** and **Day**. If you fill in only one, it isn't saved
 - **Details**: Describe the personality, background, and way of speaking so the AI knows how to treat a user playing this persona. Up to 1,000 characters
 
 </ScreenStep>

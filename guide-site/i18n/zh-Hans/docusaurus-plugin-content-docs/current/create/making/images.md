@@ -5,7 +5,7 @@ description: 说明如何在素材标签页上传已有的图片、创建角色�
 slug: /create/images
 sidebar_position: 6
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 准备图片
@@ -22,9 +22,9 @@ last_update:
 
 ## 素材标签页的样子
 
-<ScreenStep src="/img/screens/zh-Hans/assets-overview.png" alt="素材标签页的角色文件夹、图片代码与通用情境入口" caption="素材标签页">
+<ScreenStep src="/img/screens/zh-Hans/assets-overview.webp" alt="素材标签页。文件夹外的图片 BG1，以及角色文件夹 A 内的图片 1・2・3" caption="素材标签页">
 
-- **一个文件夹就是一个角色**。文件夹名称（例：`A`）就是**角色代码**。
+- **一个文件夹只放一个角色**。文件夹名称（例：`A`）就是**角色代码**。合照、相册等多人图片请放在文件夹外，快照才不会认错人。
 - 文件夹里图片的代码（例：`1`）是**情境代码**。这张图片的路径是 `A/1`。
 - 文件夹外的图片（例：背景 `BG1`）用**其他代码**叫出。
 - 指定代码后，列的下方会显示像 `![]({{URL}}/A/1.webp)` 这样的一行。把这一行写进提示词或开场白，该位置就会显示图片。
@@ -35,7 +35,7 @@ last_update:
 
 标签页最上方的**素材是这样运作的**卡片，会用范例说明三件事：文件夹代表人物、编号代表场景；AI 看不到图片，所以要在提示词标签页写下含义；AI 把路径单独写成一行时，那张图片就会出现在聊天中。
 
-<ScreenStep src="/img/screens/zh-Hans/assets-help.png" device="part" alt="素材说明展开后解释代码、路径、角色与通用情境" caption="素材是怎么运作的？">
+<ScreenStep src="/img/screens/zh-Hans/assets-help.webp" device="part" alt="展开「素材是怎么运作的？」说明的画面" caption="素材是怎么运作的？">
 
 点击卡片下方的<strong>素材是怎么运作的？</strong>，可以展开阅读代码与路径、角色文件夹与基础形象、生成与等待、通用情境代码、锁定与解锁的说明。
 
@@ -72,21 +72,21 @@ last_update:
 
 iPhone App 不显示生成按钮，生成图片请在网页版或 Android App 操作。
 
-<ScreenStep src="/img/screens/zh-Hans/assets-folder-empty.png" alt="尚未放入图片的角色文件夹与创建角色按钮" caption="新的角色文件夹">
+<ScreenStep src="/img/screens/zh-Hans/assets-folder-empty.webp" alt="刚创建角色文件夹 A 的画面。文件夹名称旁有创建角色按钮" caption="新的角色文件夹">
 
 1. 点击**添加角色文件夹**，写下角色代码（例：`A`）。
 2. 点击文件夹名称旁的 **✦ 创建角色**。
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-gen-kind.png" alt="创建基础形象时选择图片种类与角色性别" caption="第 1 步 · 种类与性别">
+<ScreenStep src="/img/screens/zh-Hans/assets-gen-kind.webp" alt="生成基础形象的第 1 步。图片种类选了角色，性别选了男性" caption="第 1 步 · 种类与性别">
 
 3. 在<strong>是什么样的图片？</strong>选择**角色**。没有人物的地点是**背景**。
 4. 如果是角色，从**女性**、**男性**选择性别后，点击**下一步**。
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-gen-style.png" alt="推荐画风步骤中选择一张示例画风" caption="第 2 步 · 画风">
+<ScreenStep src="/img/screens/zh-Hans/assets-gen-style.webp" alt="选择画风的步骤。在推荐画风列表中选了第一个" caption="第 2 步 · 画风">
 
 5. 选择**画风**。
    - **推荐画风**：MYMI 准备好的画风。第一次的话，从这里选。
@@ -94,7 +94,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-gen-tags.png" alt="选择生成图片标签的步骤与搜索栏" caption="第 3 步起 · 选择标签">
+<ScreenStep src="/img/screens/zh-Hans/assets-gen-tags.webp" alt="在头发步骤选了短发（黑色）与凌乱头发的画面。上方汇集了所选的标签" caption="第 3 步起 · 选择标签">
 
 6. 依照**背景** → **身体 - 头发** → **身体 - 眼睛** → **身体 - 面部特征** → **身体 - 皮肤** → **身体 - 体型** → **服装** → **道具** → **其他**的顺序选择标签。选好的标签会聚集显示在上方。不需要的步骤用**下一步**跳过。
    - 发型、眼睛、服装的标签中，还没决定颜色的（例：短发），点击后会打开选择颜色的窗口。点击颜色，不想指定颜色的话，就点击**已包含颜色**。
@@ -106,20 +106,20 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 搜索到的标签等，没有简体中文名称的标签可能会以英文显示。选择方式不变，标签会转换成英文提示词。
 :::
 
-<ScreenStep src="/img/screens/zh-Hans/assets-gen-confirm.png" alt="生成前核对角色、画风与已选标签的画面" caption="最后一步 · 确认标签并生成">
+<ScreenStep src="/img/screens/zh-Hans/assets-gen-confirm.webp" alt="确认标签并生成步骤。所属角色、画风、已选标签汇总与收起的专家模式，以及生成基础形象按钮" caption="最后一步 · 确认标签并生成">
 
 7. 在**确认标签并生成**检查选好的标签。标签会转成英文提示词，放进 **char_prompt - 最终编辑**栏。这个字段也可以直接修改。
 8. 点击**生成基础形象**。生成完成后，文件夹名称旁会显示基础形象。
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-gen-expert.png" alt="生成确认画面展开专家模式，可调整 guidance、steps 与尺寸" caption="专家模式">
+<ScreenStep src="/img/screens/zh-Hans/assets-gen-expert.webp" alt="展开专家模式的画面。guidance、steps、sampler、noise_schedule、图片尺寸" caption="专家模式">
 
 展开**专家模式**，可以更改不要出现的元素（`negative_prompt`）、生成设置（guidance、steps、sampler、noise_schedule）和图片尺寸。不确定的话，保持原样就好。
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-base-sheet.png" alt="角色基础形象的图片、标签与重新生成操作" caption="基础形象窗口">
+<ScreenStep src="/img/screens/zh-Hans/assets-base-sheet.webp" alt="A 的基础形象窗口。基础形象图片与标签，以及修改提示词、添加为图片、重新生成按钮" caption="基础形象窗口">
 
 点击文件夹的基础形象，就会打开这个窗口。
 
@@ -135,7 +135,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 ## 在文件夹里制作更多图片
 
-<ScreenStep src="/img/screens/zh-Hans/assets-mode.png" alt="在角色文件夹生成图片时选择使用基础形象或单独创建" caption="文件夹的 ✦ 生成">
+<ScreenStep src="/img/screens/zh-Hans/assets-mode.webp" alt="角色文件夹 A 的生成图片窗口。有沿用基础形象（推荐）与从头开始制作" caption="文件夹的 ✦ 生成">
 
 点击文件夹里的 **✦ 生成**，选择制作方式。
 
@@ -152,7 +152,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 像「笑」、「悲伤」这种所有人物都需要的情境，用**通用情境代码**一次准备好。
 
-<ScreenStep src="/img/screens/zh-Hans/assets-situations.png" alt="通用情境代码清单与应用入口" caption="✦ 情境代码">
+<ScreenStep src="/img/screens/zh-Hans/assets-situations.webp" alt="通用情境代码窗口。列出代码 1、2、3（微笑・上半身、悲伤・上半身、生气・上半身），各有应用按钮" caption="✦ 情境代码">
 
 1. 点击标签页右上角的 **✦ 情境代码**。
 2. 用**添加情境代码**决定代码（例：`1`）和表情、姿势等标签。
@@ -160,7 +160,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/assets-situation-apply.png" alt="选择要应用同一个情境代码的角色文件夹" caption="应用情境代码">
+<ScreenStep src="/img/screens/zh-Hans/assets-situation-apply.webp" alt="应用情境代码 3 的窗口。文件夹 A 已经有 3 所以显示为淡色，选了文件夹 B" caption="应用情境代码">
 
 4. 选择要应用的角色文件夹。已经有相同代码的文件夹无法选择。
 5. 点击**应用到 N 个角色**，每个文件夹就会产生像 `A/3`、`B/3` 这样的**空位**。
@@ -171,7 +171,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 ## 一次生成：待生成列表
 
-<ScreenStep src="/img/screens/zh-Hans/assets-queue.png" alt="生成清单中按角色显示等待生成的图片" caption="待生成列表">
+<ScreenStep src="/img/screens/zh-Hans/assets-queue.webp" alt="生成图片窗口。勾选了等待生成的 A/4，并有「生成所选的 1 张」按钮" caption="待生成列表">
 
 如果有加入待生成列表的图片或空位，标签页上会显示**查看 N 张待生成**（有空位的话，会一起显示**空位 N 个**）。
 
@@ -183,7 +183,7 @@ iPhone App 不显示生成按钮，生成图片请在网页版或 Android App �
 
 ## 管理单张图片
 
-<ScreenStep src="/img/screens/zh-Hans/assets-image-sheet.png" alt="图片设置中的位置选择、素材路径与解锁设置" caption="图片设置窗口">
+<ScreenStep src="/img/screens/zh-Hans/assets-image-sheet.webp" alt="图片设置窗口。预览、修改提示词・重新生成、位置、Markdown、需解锁开关、保存・删除图片" caption="图片设置窗口">
 
 点击图片缩略图，会打开设置窗口。
 

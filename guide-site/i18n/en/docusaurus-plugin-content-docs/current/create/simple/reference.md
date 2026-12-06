@@ -5,7 +5,7 @@ description: Simple mode's character and count limits, required items for each s
 slug: /create/simple/reference
 sidebar_position: 7
 last_update:
-  date: 2026-12-01
+  date: 2026-12-06
 ---
 
 # Fields and limits
@@ -42,7 +42,7 @@ This page collects the limits and rules of the Simple mode screen. The details o
 | Components | Usage Description | Required for each component · 500 characters |
 | | JSX code | Required · 20,000 characters. Needs a function name and at least 1 variable |
 | Optional | Description (HTML) | Optional · 50,000 characters |
-| | Recommended personas | Optional. If you make one, it needs a name (20 characters), gender, birth date (14 or older), and details (1,000 characters) |
+| | Recommended personas | Optional. If you make one, it needs a name (20 characters), gender, age (1 or more), and details (1,000 characters). The photo and birthday are optional |
 | | Creator's Note | Optional · 3,000 characters |
 
 **Visibility** (Public), **Content rating** (All ages), and **Image Output Instructions** (Internal Images) are already chosen when you start.
@@ -60,7 +60,7 @@ When you select the next button or **Done**, it checks in the order below and sh
 | 5 | Lorebook | A name, keywords, and content for each lore entry you added |
 | 6 | Shortcuts | A name, description, and instruction for each shortcut you added |
 | 7 | Components | A usage description, code, a function name, and at least 1 variable for each component you added |
-| 8 | Optional | A name, gender, birth date, and details for each recommended persona you added |
+| 8 | Optional | A name, gender, age, and details for each recommended persona you added |
 
 ## Image syntax
 

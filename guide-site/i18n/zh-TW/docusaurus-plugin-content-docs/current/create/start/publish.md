@@ -5,7 +5,7 @@ description: 說明完成作品後的審查與公開、在內容管理修改簡�
 slug: /create/publish
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 公開與修改
@@ -88,7 +88,7 @@ last_update:
 
 ## 被退回的作品申請重新審查
 
-<ScreenStep src="/img/screens/zh-TW/manage-menu.webp" device="part" alt="有已退回標示的兩張作品卡片。上方卡片的 ⋮ 按鈕標有 1 號，下方卡片按下 ⋮ 開啟的選單中，申請重新審查標有 2 號" caption="⋮ → 申請重新審查">
+<ScreenStep src="/img/screens/zh-TW/manage-menu.webp" device="part" alt="管理局檔案室作品卡片開啟 ⋮ 選單的畫面。⋮ 按鈕標有 1 號，選單中的申請重新審查標有 2 號" caption="⋮ → 申請重新審查">
 
 審查被退回時，作品卡片會顯示**已退回**。
 
@@ -126,15 +126,17 @@ last_update:
 
 ## 推薦人設
 
-<ScreenStep src="/img/screens/zh-TW/settings-persona.webp" device="part" alt="其他設定中的推薦人設。已填入名稱韓智宇、性別、生日與詳細資訊" caption="其他設定 → 推薦人設">
+<ScreenStep src="/img/screens/zh-TW/settings-persona.webp" device="part" alt="其他設定中的推薦人設。照片格子是空的，已填入名稱韓智宇、性別女性、年齡 23、生日 4 月 12 日與詳細資訊" caption="其他設定 → 推薦人設">
 
 **推薦人設**是事先建立使用者開始對話時可以選擇的人設的功能。想提議適合作品世界的主角時使用。不建立也沒關係。在專家模式位於**其他設定**分頁的最下方，在簡易模式則位於**選填**步驟。
 
-如果建立了，四個欄位都要填滿才能完成製作。
+如果建立了，名稱、性別、年齡、詳細資訊四個欄位都要填滿才能完成製作。照片和生日可以不填。
 
+- **照片**：放入照片的話，使用者用這個人設聊天時，快照裡也會出現這個人物
 - **名稱**：最多 20 字
 - **性別**：女性、男性
-- **出生日期**：必須年滿 14 歲
+- **年齡**：1 以上的數字
+- **生日**：**月**和**日**。只填其中一個的話不會儲存
 - **詳細資訊**：寫下性格、背景、說話方式，讓 AI 知道如何對待使用這個人設對話的使用者。最多 1,000 字
 
 </ScreenStep>

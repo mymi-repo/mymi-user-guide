@@ -88,7 +88,7 @@ last_update:
 
 选择要推荐读者用哪一种画面来看这部作品。从聊天室的显示模式**聊天**、**1:1**、**小说**、**故事**中选一个；不选也可以完成作品。
 
-<ScreenStep>
+<ScreenStep src="/img/screens/zh-Hans/settings-reading-style.webp" device="part" alt="其他设置中的推荐阅读方式卡片。聊天、1:1、小说、故事选项下方，以小画面显示各模式的聊天界面样子" caption="推荐阅读方式">
 
 - 位于**其他设置**中，紧接在**同意用于营销**之后。
 - 再点一次已选的选项，就会取消推荐。

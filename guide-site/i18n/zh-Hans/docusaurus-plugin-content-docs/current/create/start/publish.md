@@ -5,7 +5,7 @@ description: 说明完成作品后的审核与公开、在作品管理修改简�
 slug: /create/publish
 sidebar_position: 3
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 公开与修改
@@ -24,14 +24,14 @@ last_update:
 
 完成画面会依作品的状态显示不同的说明。
 
-<ScreenStep src="/img/screens/zh-Hans/complete-private.png" alt="非公开作品的完成画面与公开方法提示" caption="设为私密的作品">
+<ScreenStep src="/img/screens/zh-Hans/complete-private.webp" alt="私密作品的完成画面。有私密标示与公开方法的说明" caption="设为私密的作品">
 
 - 设为**公开**的新作品：会显示为**审核中**，审核完成后向其他用户公开。（创建第一个作品的完成画面：[简易模式](/create/simple/first-work#5-略过其余步骤并完成)・[专家模式](/create/first-work#6-发布)）
 - 设为**私密**的作品：只有你自己看得到。要公开的话，请在作品管理变更公开设置，审核会从那时开始。
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/complete-approved.png" alt="修改已通过作品后的完成画面与继续操作" caption="修改已公开的作品时">
+<ScreenStep src="/img/screens/zh-Hans/complete-approved.webp" alt="修改已公开作品后的完成画面。有已通过标示与修改内容已生效的说明" caption="修改已公开的作品时">
 
 - 如果修改的是**已通过**的作品：修改的内容会立刻显示给其他用户。不会每次修改都重新接受审核。
 - 不过，如果把**内容分级**从成人向改成全年龄，就会重新接受审核。
@@ -40,7 +40,7 @@ last_update:
 
 ## 作品管理
 
-<ScreenStep src="/img/screens/zh-Hans/manage-list.png" alt="作品管理清单显示已通过、审核中与未通过的示例作品" caption="个人资料 → 作品管理">
+<ScreenStep src="/img/screens/zh-Hans/manage-list.webp" alt="作品管理画面。四个作品以卡片显示，编辑按钮、⋮ 菜单、审核中标示上标有编号" caption="我的 → 作品管理">
 
 你做的作品都集中在**我的 → 作品管理**。
 
@@ -60,7 +60,7 @@ last_update:
 
 ### 专家模式的作品
 
-<ScreenStep src="/img/screens/zh-Hans/released-header.png" alt="已发布作品编辑时显示应用修改与素材限制提示" caption="已发布作品的制作画面">
+<ScreenStep src="/img/screens/zh-Hans/released-header.webp" alt="打开已发布作品的制作画面。标头有应用修改而不是存草稿，素材标签页显示无法修改文件夹名称的说明" caption="已发布作品的制作画面">
 
 1. 在**作品管理**点击**编辑**。
 2. 修改想改的地方。
@@ -88,7 +88,7 @@ last_update:
 
 ## 未通过的作品申请重新审核
 
-<ScreenStep src="/img/screens/zh-Hans/manage-menu.png" device="part" alt="未通过的作品的更多菜单中显示申请重新审核" caption="⋮ → 申请重新审核">
+<ScreenStep src="/img/screens/zh-Hans/manage-menu.webp" device="part" alt="管理局档案室作品卡片打开 ⋮ 菜单的画面。⋮ 按钮标有 1 号，菜单中的申请重新审核标有 2 号" caption="⋮ → 申请重新审核">
 
 审核被退回时，作品卡片会显示**未通过**。
 
@@ -98,7 +98,7 @@ last_update:
 
 </ScreenStep>
 
-<ScreenStep src="/img/screens/zh-Hans/manage-appeal.png" alt="未通过原因说明与申请重新审核按钮" caption="未通过原因与重新审核申请（网页）">
+<ScreenStep src="/img/screens/zh-Hans/manage-appeal.webp" alt="未通过原因窗口。未通过原因下方有给审核团队的留言栏与提交按钮" caption="未通过原因与重新审核申请（网页）">
 
 4. 依照原因修改作品，专家模式的作品点击**应用修改**，简易模式的作品则按下一步按钮保存。修改的方法和[修改已公开的作品](#修改已公开的作品)相同。
 5. 再次点击 **⋮ → 申请重新审核**。
@@ -126,15 +126,17 @@ last_update:
 
 ## 推荐人设
 
-<ScreenStep src="/img/screens/zh-Hans/settings-persona.png" device="part" alt="推荐人设的添加入口与说明" caption="其他设置 → 推荐人设">
+<ScreenStep src="/img/screens/zh-Hans/settings-persona.webp" device="part" alt="其他设置中的推荐人设。照片格子是空的，已填入名字韩智宇、性别女性、年龄 23、生日 4 月 12 日和详细信息" caption="其他设置 → 推荐人设">
 
 **推荐人设**是事先创建用户开始对话时可以选择的人设的功能。想提议适合作品世界的主角时使用。不创建也没关系。在专家模式位于**其他设置**标签页的最下方，在简易模式则位于**选填**步骤。
 
-如果创建了，四个字段都要填满才能发布。
+如果创建了，名字、性别、年龄、详细信息四个字段都要填满才能发布。照片和生日可以不填。
 
-- **名称**：最多 20 字
+- **照片**：放入照片的话，用户用这个人设聊天时，快照里也会出现这个人物
+- **名字**：最多 20 字
 - **性别**：女性、男性
-- **出生日期**：必须年满 14 岁
+- **年龄**：1 以上的数字
+- **生日**：**月**和**日**。只填其中一个的话不会保存
 - **详细信息**：写下性格、背景、说话方式，让 AI 知道如何对待使用这个人设对话的用户。最多 1,000 字
 
 </ScreenStep>

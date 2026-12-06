@@ -5,7 +5,7 @@ description: Learn Simple mode's eight steps, where you fill in fields and the A
 slug: /create/simple/overview
 sidebar_position: 1
 last_update:
-  date: 2026-12-01
+  date: 2026-12-06
 ---
 
 # Learn about Simple mode
@@ -105,7 +105,7 @@ If any of the items below are empty when you select the next button, a message a
 | Lorebook | A name, keywords, and content for each lore entry you added |
 | Shortcuts | A name, description, and instruction for each shortcut you added |
 | Components | A usage description, code, a function name, and at least 1 variable for each component you added |
-| Optional | A name, gender, birth date, and details for each recommended persona you added |
+| Optional | A name, gender, age, and details for each recommended persona you added |
 
 **Visibility** (Public), **Content rating** (All ages), and **Image Output Instructions** (Internal Images) are already chosen when you start. The character limits for each field are collected in [Fields and limits](/create/simple/reference).
 

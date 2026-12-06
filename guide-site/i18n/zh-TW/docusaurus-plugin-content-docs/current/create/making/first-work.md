@@ -5,7 +5,7 @@ description: 跟著範例作品「地下城市首爾」，用專家模式搭配�
 slug: /create/first-work
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-06
 ---
 
 # 用專家模式建立第一個作品
@@ -42,7 +42,7 @@ last_update:
 
 <ScreenStep src="/img/screens/zh-TW/first-basic-description.webp" device="part" alt="詳細說明欄以 Markdown 寫成的作品介紹" caption="詳細說明">
 
-**詳細說明**要寫會顯示在作品介紹畫面上的內容。寫劇情、登場人物和玩法就可以了。可以使用一般文字、Markdown、HTML，最多 50,000 字。
+**詳細說明**要寫會顯示在作品介紹畫面上的內容。寫劇情、登場人物和玩法就可以了。可以使用一般文字、Markdown、HTML，最多 100,000 字。
 
 點選右上角的**預覽**，可以確認使用者看到的樣子。
 
@@ -65,7 +65,9 @@ last_update:
 - 想找回記憶的話，就向書妍詢問線索。
 ```
 
-<ScreenStep src="/img/screens/zh-TW/first-basic-genres.webp" device="part" alt="類型選了「科幻」與「懸疑、驚悚」，並加入三個標籤的畫面" caption="類型與標籤">
+<ScreenStep src="/img/screens/zh-TW/first-basic-genres.webp" device="part" alt="類型欄中作品形式維持「角色」，類型選了「科幻」與「懸疑、驚悚」，並加入三個標籤的畫面" caption="類型與標籤">
+
+**類型**標題下方的**角色**／**開放世界**切換鈕可以選擇作品形式，一開始選的是**角色**。**角色**是專注於與角色之間關係的作品，**開放世界**是以世界觀與多位角色為核心展開的作品。範例維持**角色**。
 
 **類型**選 1～2 個。範例選的是**科幻**和**懸疑、驚悚**。
 

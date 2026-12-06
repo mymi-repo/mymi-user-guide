@@ -28,7 +28,7 @@ last_update:
 
 ## 基础版：为每个代码写下含义
 
-<ScreenStep src="/img/screens/zh-Hans/prompt-basic-codes.png" device="part" alt="基础版提示词中的角色、情境、其他代码与例外规则" caption="基础版 · 图片输出规则">
+<ScreenStep src="/img/screens/zh-Hans/prompt-basic-codes.webp" device="part" alt="基础版的图片输出规则。角色代码 A=姜民宇、B=李书妍，情境代码 1=笑、2=悲伤、3=愤怒，其他代码 BG1=检疫所走廊，例外为无 B/3" caption="基础版 · 图片输出规则">
 
 如果是基础版，素材标签页的代码会以表格显示在**图片输出规则**里。只要简短写下含义就可以。
 
@@ -88,7 +88,7 @@ BG1=检疫所走廊
 
 ## 先锁定，在对话中解锁：需解锁
 
-<ScreenStep src="/img/screens/zh-Hans/assets-image-sheet.png" alt="图片设置中的位置选择、素材路径与解锁设置" caption="图片设置窗口 · 需解锁">
+<ScreenStep src="/img/screens/zh-Hans/assets-image-sheet.webp" alt="图片设置窗口中的需解锁开关" caption="图片设置窗口 · 需解锁">
 
 1. 在素材标签页点击要锁定的图片缩略图。
 2. 在设置窗口打开**需解锁**。
