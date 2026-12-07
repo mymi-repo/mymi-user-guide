@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="658" viewBox="0 0 840 658" role="img" aria-labelledby="title desc">
+<title id="title">主角怎麼到另一個世界</title><desc id="desc">依維基百科中文版「異世界 (日本作品類型)」條目：地球上的普通人到另一個世界，異世界轉移是因各種原因（比如誤入、被召喚）轉移過去；異世界轉生是在原本世界死了之後轉生到另一個世界，或附身在另一個世界的人身上，典型的主角是被選召的英雄，也可能附身在小角色或壞人角色身上。逆異世界則反過來，是異世界人轉移到現今地球</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:28px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:21px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.chip{font-size:24px;font-weight:700;fill:#19151f}.k{font-size:20px;font-weight:700;fill:#b9b4c6}</style>
+<rect width="840" height="658" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">主角怎麼到另一個世界</text>
+<text x="36" y="94" class="s" text-anchor="start">依維基百科中文版「異世界 (日本作品類型)」條目</text>
+<defs><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#d7d4e0"/></marker></defs>
+<rect x="26" y="200" width="200" height="120" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="126" y="252" class="n" text-anchor="middle">地球上的</text>
+<text x="126" y="288" class="n" text-anchor="middle">普通人</text>
+<path d="M226,260 C290,260 300,176 360,176" fill="none" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="372" y="126" width="442" height="100" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="396" y="168" class="mid" text-anchor="start">異世界轉移</text>
+<text x="396" y="204" class="b" text-anchor="start">因各種原因（比如誤入、被召喚）</text>
+<path d="M226,260 C290,260 300,300 360,300" fill="none" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="372" y="250" width="442" height="100" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="396" y="292" class="mid" text-anchor="start">異世界轉生</text>
+<text x="396" y="328" class="b" text-anchor="start">死了之後轉生到另一個世界</text>
+<path d="M226,260 C290,260 300,424 360,424" fill="none" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="372" y="374" width="442" height="136" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="396" y="416" class="mid" text-anchor="start">附身（也寫在異世界轉生裡）</text>
+<text x="396" y="452" class="b" text-anchor="start">附身在另一個世界的人身上，</text>
+<text x="396" y="484" class="b" text-anchor="start">可能是小角色或壞人角色</text>
+<rect x="26" y="536" width="788" height="96" rx="16" fill="#2b213a" stroke="#59406f" stroke-dasharray="8 6"/>
+<text x="50" y="578" class="mid" text-anchor="start">逆異世界</text>
+<text x="50" y="614" class="b" text-anchor="start">反過來：異世界人轉移到現今地球</text>
+<path d="M760,584 L640,584" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+</svg>
