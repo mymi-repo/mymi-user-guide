@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="576" viewBox="0 0 840 576" role="img" aria-labelledby="title desc">
+<title id="title">One way to stage the turn</title><desc id="desc">Stage 1, can&#x27;t stand each other: every exchange is a fight. This is where the definition starts. Stage 2, stuck with each other: a shared problem keeps them in the same scene. Stage 3, truce: the difference behind the hostility is worked out. Stage 4, falling in love: one of them says so. Stages 2 and 3 are bracketed as overcoming their differences and stage 4 as falling in love, our reading of Wikipedia&#x27;s definition.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.b{font-size:21px;fill:#d7d4e0}.lab{font-size:23px;font-weight:700;fill:#f4edff}.v{font-size:18px;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.q{font-size:20px;font-style:italic;fill:#e9e4f2}.k{font-size:19px;font-weight:700;fill:#cdb8ff}.r{font-size:19px;fill:#d7d4e0}.n{font-size:17px;fill:#b9b4c6}.m{font-size:17px;font-weight:600;fill:#cdb8ff}</style>
+<rect width="840" height="576" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">One way to stage the turn</text>
+<text x="36" y="92" class="s" text-anchor="start">Four stages for a chat; the split is ours, not Wikipedia’s</text>
+<rect x="36" y="120" width="600" height="84" rx="14" fill="#241e2d"/>
+<circle cx="76" cy="162" r="20" fill="#59406f"/>
+<text x="76" y="169" class="lab" text-anchor="middle">1</text>
+<text x="116" y="156" class="lab" text-anchor="start">Can’t stand each other</text>
+<text x="116" y="186" class="v" text-anchor="start">Every exchange is a fight.</text>
+<rect x="36" y="216" width="600" height="84" rx="14" fill="#241e2d"/>
+<circle cx="76" cy="258" r="20" fill="#59406f"/>
+<text x="76" y="265" class="lab" text-anchor="middle">2</text>
+<text x="116" y="252" class="lab" text-anchor="start">Stuck with each other</text>
+<text x="116" y="282" class="v" text-anchor="start">A shared problem keeps them in the same scene.</text>
+<rect x="36" y="312" width="600" height="84" rx="14" fill="#241e2d"/>
+<circle cx="76" cy="354" r="20" fill="#59406f"/>
+<text x="76" y="361" class="lab" text-anchor="middle">3</text>
+<text x="116" y="348" class="lab" text-anchor="start">Truce</text>
+<text x="116" y="378" class="v" text-anchor="start">The difference behind the hostility is worked out.</text>
+<rect x="36" y="408" width="600" height="84" rx="14" fill="#241e2d"/>
+<circle cx="76" cy="450" r="20" fill="#59406f"/>
+<text x="76" y="457" class="lab" text-anchor="middle">4</text>
+<text x="116" y="444" class="lab" text-anchor="start">Falling in love</text>
+<text x="116" y="474" class="v" text-anchor="start">One of them says so.</text>
+<text x="660" y="156" class="f" text-anchor="start">Where the</text>
+<text x="660" y="180" class="f" text-anchor="start">definition starts</text>
+<path d="M654,222 H668 V390 H654" fill="none" stroke="#8f6ae0" stroke-width="2"/>
+<text x="682" y="302.0" class="m" text-anchor="start">overcome their</text>
+<text x="682" y="324.0" class="m" text-anchor="start">differences</text>
+<path d="M654,414 H668 V486 H654" fill="none" stroke="#8f6ae0" stroke-width="2"/>
+<text x="682" y="456.0" class="m" text-anchor="start">fall in love</text>
+<text x="36" y="526" class="f" text-anchor="start">Brackets: our reading of the two changes in Wikipedia’s definition (from the Romance</text>
+<text x="36" y="550" class="f" text-anchor="start">novel article, in the version saved on December 4, 2026).</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="546" viewBox="0 0 900 546" role="img" aria-labelledby="title desc">
+<title id="title">Trying a truce in a branch</title><desc id="desc">The original chat room runs from the intro through a bookmarked reply (“First we find who rigged it. Then we settle this.”) and keeps its messages, with its User Note still at stage 2, stuck with each other. From the bookmarked reply a branch opens a new room that tries the truce. Its copied note first gets a line that opens the door and is rewritten for stage 3 only after the truce happens. The note and persona are copied once, when you branch; after that each room keeps its own. Messages up to the bookmark stay locked in both rooms. The quoted line was written for this post.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.b{font-size:21px;fill:#d7d4e0}.lab{font-size:23px;font-weight:700;fill:#f4edff}.v{font-size:18px;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.q{font-size:20px;font-style:italic;fill:#e9e4f2}.k{font-size:19px;font-weight:700;fill:#cdb8ff}.r{font-size:19px;fill:#d7d4e0}.n{font-size:17px;fill:#b9b4c6}.m{font-size:17px;font-weight:600;fill:#cdb8ff}</style>
+<rect width="900" height="546" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">Trying a truce in a branch</text>
+<text x="36" y="92" class="s" text-anchor="start">The first room keeps its messages and note; the branch starts with its own copy</text>
+<line x1="70" y1="206" x2="790" y2="206" stroke="#59406f" stroke-width="4"/>
+<circle cx="70" cy="206" r="9" fill="#8f6ae0"/>
+<circle cx="200" cy="206" r="9" fill="#8f6ae0"/>
+<circle cx="380" cy="206" r="9" fill="#f4edff"/>
+<circle cx="560" cy="206" r="9" fill="#8f6ae0"/>
+<circle cx="700" cy="206" r="9" fill="#8f6ae0"/>
+<text x="70" y="184" class="n" text-anchor="middle">Intro</text>
+<path d="M380,216 C380,296 440,366 520,366" fill="none" stroke="#8f6ae0" stroke-width="4"/>
+<line x1="520" y1="366" x2="790" y2="366" stroke="#8f6ae0" stroke-width="4"/>
+<circle cx="520" cy="366" r="9" fill="#8f6ae0"/>
+<circle cx="700" cy="366" r="9" fill="#8f6ae0"/>
+<rect x="170" y="128" width="420" height="46" rx="10" fill="#241e2d"/>
+<text x="380" y="159" class="q" text-anchor="middle">“First we find who rigged it. Then we settle this.”</text>
+<text x="396" y="240" class="k" text-anchor="start">Bookmarked reply</text>
+<text x="600" y="240" class="r" text-anchor="start">Original room: messages kept</text>
+<text x="600" y="266" class="n" text-anchor="start">User Note still at stage 2</text>
+<text x="540" y="402" class="r" text-anchor="start">Branch: a new room tries the truce</text>
+<text x="540" y="428" class="n" text-anchor="start">Copied note + a door-opening line;</text>
+<text x="540" y="452" class="n" text-anchor="start">stage 3 only after the truce happens</text>
+<text x="36" y="496" class="f" text-anchor="start">The note and persona are copied once, when you branch; after that each room keeps its own.</text>
+<text x="36" y="520" class="f" text-anchor="start">Messages up to the bookmark stay locked in both rooms. The quoted line was written for this post.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="484" viewBox="0 0 800 484" role="img" aria-labelledby="title desc">
+<title id="title">The same User Note at two stages</title><desc id="desc">Invented User Note at two stages. Stage 1: He and I are rival knights in the royal guard. He&#x27;s sure I cheated my way in at the tournament. We still can&#x27;t stand each other: no kindness from him yet, and he won&#x27;t admit he respects me. Stage 3, after the truce: The tournament is cleared up. I didn&#x27;t cheat, and he knows it now. We&#x27;re allies, not friends, and neither of us has said a word about feelings. The second note goes in only after the truce has happened in the chat. Neither note comes from a MYMI work.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.b{font-size:21px;fill:#d7d4e0}.lab{font-size:23px;font-weight:700;fill:#f4edff}.v{font-size:18px;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.q{font-size:20px;font-style:italic;fill:#e9e4f2}.k{font-size:19px;font-weight:700;fill:#cdb8ff}.r{font-size:19px;fill:#d7d4e0}.n{font-size:17px;fill:#b9b4c6}.m{font-size:17px;font-weight:600;fill:#cdb8ff}</style>
+<rect width="800" height="484" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">The same User Note at two stages</text>
+<text x="36" y="92" class="s" text-anchor="start">Both notes were written for this post as examples</text>
+<rect x="36" y="120" width="728" height="146" rx="14" fill="#241e2d"/>
+<rect x="36" y="120" width="8" height="146" rx="4" fill="#59406f"/>
+<text x="64" y="156" class="k" text-anchor="start">Stage 1</text>
+<text x="64" y="190" class="q" text-anchor="start">He and I are rival knights in the royal guard. He’s sure I cheated</text>
+<text x="64" y="220" class="q" text-anchor="start">my way in at the tournament. We still can’t stand each other:</text>
+<text x="64" y="250" class="q" text-anchor="start">no kindness from him yet, and he won’t admit he respects me.</text>
+<rect x="36" y="282" width="728" height="146" rx="14" fill="#241e2d"/>
+<rect x="36" y="282" width="8" height="146" rx="4" fill="#59406f"/>
+<text x="64" y="318" class="k" text-anchor="start">Stage 3, after the truce</text>
+<text x="64" y="352" class="q" text-anchor="start">The tournament is cleared up. I didn’t cheat, and he knows it now.</text>
+<text x="64" y="382" class="q" text-anchor="start">We’re allies, not friends, and neither of us has said a word</text>
+<text x="64" y="412" class="q" text-anchor="start">about feelings.</text>
+<text x="36" y="458" class="f" text-anchor="start">The second note goes in only after the truce has happened in the chat.</text>
+</svg>
