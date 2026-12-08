@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 last_update:
-  date: 2026-11-09
+  date: 2026-12-08
 seo_title: Chat room settings - User note, bookmarks
 description: Change how the AI replies and how the chat looks, set a user note and persona for a chat room, and reread, find, bookmark, or capture past conversations.
 ---
@@ -106,7 +106,7 @@ Select the palette icon at the top right of a chat room to open **UI Settings**.
 | Group | What you can change |
 | --- | --- |
 | View | **UI Mode**: **Novel**, **Chat**, **1:1**, **Story** |
-| Reading | **Font Size**, **Line Height**, **Font Family**, **Streaming Speed** (how fast text appears) |
+| Reading | **Font Size**, **Line Height**, **Font Family**, **Italic Narration**, **Streaming Speed** (how fast text appears). Set the speed to the highest step, **All at Once**, and the whole reply appears after it's finished |
 | Colors | **Text Colors**: Character Dialogue, User Dialogue, Character Narration, User Narration |
 | Screen | **Chat Height**, **Chat Opacity** (in Story, how dark the background is), **Image Height** (Novel), **Show Character Names** (Chat) |
 | Video | **Loop Video**, and **Image Mode**, which shows pictures instead of video |
