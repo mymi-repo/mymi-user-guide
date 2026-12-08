@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="546" viewBox="0 0 840 546" role="img" aria-labelledby="title desc">
+<title id="title">使用者備註，可以這樣寫</title><desc id="desc">這張是使用者備註的寫法範例：規則寫擲一顆六面骰、4以上算成功，每打完一場戰鬥就回來更新數值；目前狀態標明是第3場戰鬥後，寫體力、金幣和身上的道具。備註內容只是舉例，不是哪部作品的設定</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:27px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:20px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.k{font-size:20px;font-weight:700;fill:#19151f}.mono{font-size:22px;fill:#e6f7f2;font-family:Consolas,"Microsoft JhengHei",monospace}</style>
+<rect width="840" height="546" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">使用者備註，可以這樣寫</text>
+<text x="36" y="94" class="s" text-anchor="start">備註內容只是舉例，不是哪部作品的設定</text>
+<rect x="26" y="120" width="788" height="400" rx="16" fill="#14231f" stroke="#2f6f66"/>
+<text x="56" y="170" class="n" text-anchor="start">【規則】</text>
+<text x="76" y="214" class="mono" text-anchor="start">擲一顆六面骰，4以上算成功</text>
+<text x="76" y="254" class="mono" text-anchor="start">每打完一場戰鬥，我會來這裡更新數值</text>
+<text x="56" y="320" class="n" text-anchor="start">【目前狀態（第3場戰鬥後）】</text>
+<text x="76" y="364" class="mono" text-anchor="start">體力 60/100</text>
+<text x="76" y="404" class="mono" text-anchor="start">金幣 13</text>
+<text x="76" y="444" class="mono" text-anchor="start">道具：短劍、藥水×1</text>
+</svg>

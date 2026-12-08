@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="480" viewBox="0 0 840 480" role="img" aria-labelledby="title desc">
+<title id="title">跑團時，誰做什麼</title><desc id="desc">左欄照錄維基百科中文版「桌上角色扮演遊戲」條目列的主持人工作：解說劇情；扮演非玩家角色，如村民、怪物等；記錄時間；對玩家的行為作出裁決等。在MYMI，這些交給AI，狀態欄上的數值也由AI來填。右欄是玩家，也就是你：用人設演自己的角色，自己的台詞和動作自己寫，想靠運氣就自己擲骰、把點數寫進訊息</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:27px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:20px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.k{font-size:20px;font-weight:700;fill:#19151f}.mono{font-size:22px;fill:#e6f7f2;font-family:Consolas,"Microsoft JhengHei",monospace}</style>
+<rect width="840" height="480" rx="24" fill="#19151f"/>
+<text x="36" y="58" class="h" text-anchor="start">跑團時，誰做什麼</text>
+<text x="36" y="94" class="s" text-anchor="start">左欄照錄維基百科中文版「桌上角色扮演遊戲」條目列的主持人工作</text>
+<rect x="26" y="120" width="452" height="298" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="48" y="142" width="150" height="42" rx="21" fill="#cdeee7"/>
+<text x="123.0" y="171" class="k" text-anchor="middle">主持人：AI</text>
+<circle cx="60" cy="218" r="6" fill="#4fb8a5"/>
+<text x="78" y="226" class="b" text-anchor="start">解說劇情</text>
+<circle cx="60" cy="270" r="6" fill="#4fb8a5"/>
+<text x="78" y="278" class="b" text-anchor="start">扮演非玩家角色，如村民、怪物等</text>
+<circle cx="60" cy="322" r="6" fill="#4fb8a5"/>
+<text x="78" y="330" class="b" text-anchor="start">記錄時間</text>
+<circle cx="60" cy="374" r="6" fill="#4fb8a5"/>
+<text x="78" y="382" class="b" text-anchor="start">對玩家的行為作出裁決等</text>
+<rect x="490" y="120" width="324" height="298" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="512" y="142" width="120" height="42" rx="21" fill="#cdeee7"/>
+<text x="572.0" y="171" class="k" text-anchor="middle">玩家：你</text>
+<circle cx="524" cy="218" r="6" fill="#4fb8a5"/>
+<text x="542" y="226" class="b" text-anchor="start">用人設演自己的角色</text>
+<circle cx="524" cy="270" r="6" fill="#4fb8a5"/>
+<text x="542" y="278" class="b" text-anchor="start">自己的台詞和動作自己寫</text>
+<circle cx="524" cy="322" r="6" fill="#4fb8a5"/>
+<text x="542" y="330" class="b" text-anchor="start">想靠運氣就自己擲骰，</text>
+<text x="542" y="382" class="b" text-anchor="start">把點數寫進訊息</text>
+<text x="36" y="458" class="s" text-anchor="start">在MYMI，左欄的工作交給AI；狀態欄上的數值也由AI來填</text>
+</svg>
