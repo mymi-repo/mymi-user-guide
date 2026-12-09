@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="652" viewBox="0 0 840 652" role="img" aria-labelledby="title desc">
+<title id="title">郎騎竹馬來，遶床弄青梅。</title><desc id="desc">李白〈長干行〉二首之一，教育部《重編國語辭典修訂本》在青梅竹馬條引用。竹馬：青梅竹馬條的解釋是前端裝上木製馬頭的竹竿，小孩夾在胯下當成馬騎。青梅：辭典在「黃梅不落青梅落」條解釋為初結而尚未成熟的梅子。圖是示意畫，不是文物照片</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:27px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:20px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.k{font-size:20px;font-weight:700;fill:#19151f}.q{font-size:24px;fill:#f4edff}</style>
+<rect width="840" height="652" rx="24" fill="#19151f"/>
+<text x="36" y="60" class="h" text-anchor="start">郎騎竹馬來，遶床弄青梅。</text>
+<text x="36" y="96" class="s" text-anchor="start">李白〈長干行〉二首之一，教育部《重編國語辭典修訂本》在青梅竹馬條引用</text>
+<rect x="26" y="122" width="382" height="470" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="432" y="122" width="382" height="470" rx="16" fill="#2b213a" stroke="#59406f"/>
+<g transform="translate(70,150)">
+<line x1="40" y1="290" x2="210" y2="70" stroke="#c9b26b" stroke-width="14" stroke-linecap="round"/>
+<line x1="74" y1="228" x2="92" y2="242" stroke="#8f7a3d" stroke-width="4"/>
+<line x1="116" y1="173" x2="134" y2="187" stroke="#8f7a3d" stroke-width="4"/>
+<line x1="158" y1="118" x2="176" y2="132" stroke="#8f7a3d" stroke-width="4"/>
+<path d="M196,92 C188,58 200,26 232,14 L246,4 L250,18 C276,24 296,40 304,62 C308,74 300,82 288,78 L262,70 C252,82 238,96 222,104 Z" fill="#b07a4a" stroke="#7a4f2c" stroke-width="4"/>
+<circle cx="258" cy="40" r="5" fill="#2b1a0e"/>
+<path d="M214,30 C202,46 198,66 202,86" stroke="#7a4f2c" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+<rect x="56" y="452" width="96" height="40" rx="20" fill="#cdeee7"/>
+<text x="104.0" y="479" class="k" text-anchor="middle">竹馬</text>
+<text x="56" y="522" class="b" text-anchor="start">前端裝上木製馬頭的竹竿，</text>
+<text x="56" y="556" class="b" text-anchor="start">小孩夾在胯下當成馬騎。</text>
+<text x="170" y="479" class="s" text-anchor="start">青梅竹馬條的解釋</text>
+<g transform="translate(462,150)">
+<path d="M40,60 C110,40 200,50 300,30" stroke="#6b5a3a" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M200,46 C230,0 290,0 300,10 C280,40 240,60 200,46 Z" fill="#5fa85a" stroke="#3f7a3c" stroke-width="3"/>
+<line x1="110" y1="92" x2="116" y2="51" stroke="#6b5a3a" stroke-width="4"/>
+<circle cx="110" cy="150" r="58" fill="#7cc36b" stroke="#4e8f43" stroke-width="4"/>
+<ellipse cx="90" cy="130" rx="13" ry="8" fill="#d8f2c8" opacity="0.8"/>
+<line x1="210" y1="120" x2="216" y2="40" stroke="#6b5a3a" stroke-width="4"/>
+<circle cx="210" cy="170" r="50" fill="#7cc36b" stroke="#4e8f43" stroke-width="4"/>
+<ellipse cx="192" cy="152" rx="11" ry="7" fill="#d8f2c8" opacity="0.8"/>
+<line x1="160" y1="204" x2="166" y2="45" stroke="#6b5a3a" stroke-width="4"/>
+<circle cx="160" cy="250" r="46" fill="#7cc36b" stroke="#4e8f43" stroke-width="4"/>
+<ellipse cx="144" cy="234" rx="10" ry="6" fill="#d8f2c8" opacity="0.8"/>
+</g>
+<rect x="462" y="452" width="96" height="40" rx="20" fill="#cdeee7"/>
+<text x="510.0" y="479" class="k" text-anchor="middle">青梅</text>
+<text x="462" y="522" class="b" text-anchor="start">初結而尚未成熟的梅子。</text>
+<text x="576" y="479" class="s" text-anchor="start">「黃梅不落青梅落」條</text>
+<text x="36" y="628" class="s" text-anchor="start">圖是示意畫，不是文物照片</text>
+</svg>

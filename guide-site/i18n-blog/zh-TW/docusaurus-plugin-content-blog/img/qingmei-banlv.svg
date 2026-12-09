@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="656" viewBox="0 0 840 656" role="img" aria-labelledby="title desc">
+<title id="title">「伴侶」這個詞，辭典給了兩個解釋</title><desc id="desc">教育部《重編國語辭典修訂本》的青梅竹馬條寫「也指從小相識的伴侶。」在同一部辭典查「伴侶」這個詞，有兩個解釋：一是夫妻或共同生活在一起的情人，二是朋友、同伴。青梅竹馬條沒有寫明是哪一個</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:27px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:20px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.k{font-size:20px;font-weight:700;fill:#19151f}.q{font-size:24px;fill:#f4edff}</style>
+<rect width="840" height="656" rx="24" fill="#19151f"/>
+<text x="36" y="60" class="h" text-anchor="start">「伴侶」這個詞，辭典給了兩個解釋</text>
+<text x="36" y="96" class="s" text-anchor="start">兩條都出自教育部《重編國語辭典修訂本》，伴侶條的例句和書證沒有列出</text>
+<defs><marker id="ar" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#d7d4e0"/></marker></defs>
+<rect x="170" y="124" width="500" height="120" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="196" y="144" width="180" height="40" rx="20" fill="#cdeee7"/>
+<text x="286.0" y="171" class="k" text-anchor="middle">青梅竹馬條</text>
+<text x="196" y="220" class="q" text-anchor="start">「也指從小相識的伴侶。」</text>
+<text x="420" y="290" class="s" text-anchor="middle">同一部辭典查「伴侶」</text>
+<rect x="345" y="304" width="150" height="40" rx="20" fill="#e8c35a"/>
+<text x="420.0" y="331" class="k" text-anchor="middle">伴侶條</text>
+<path d="M372,346 L220,398" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M468,346 L620,398" stroke="#d7d4e0" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="26" y="406" width="372" height="130" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="50" y="426" width="120" height="40" rx="20" fill="#cdeee7"/>
+<text x="110.0" y="453" class="k" text-anchor="middle">解釋一</text>
+<text x="50" y="508" class="b" text-anchor="start">夫妻或共同生活在一起的情人。</text>
+<rect x="442" y="406" width="372" height="130" rx="16" fill="#2b213a" stroke="#59406f"/>
+<rect x="466" y="426" width="120" height="40" rx="20" fill="#f6dce7"/>
+<text x="526.0" y="453" class="k" text-anchor="middle">解釋二</text>
+<text x="466" y="508" class="b" text-anchor="start">朋友、同伴。</text>
+<rect x="170" y="564" width="500" height="64" rx="14" fill="none" stroke="#e8c35a" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="420" y="605" class="b" text-anchor="middle">青梅竹馬條沒有寫明是哪一個</text>
+</svg>

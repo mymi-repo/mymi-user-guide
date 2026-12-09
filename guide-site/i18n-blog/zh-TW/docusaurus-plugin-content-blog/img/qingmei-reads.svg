@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="708" viewBox="0 0 840 708" role="img" aria-labelledby="title desc">
+<title id="title">聊天時，AI會讀哪些字</title><desc id="desc">對照MYMI使用指南裡各欄位的說明畫成：作品卡片上的一句話簡介、創作者另外寫給讀者的詳細說明，聊天時AI不看，沒寫這段時，作品頁的詳細說明區改顯示世界觀和角色；你挑的開場白放在對話最前面；創作者寫給AI的世界觀、角色等設定，AI每回都讀進去，有的顯示在詳細說明區，有的你看不到；你自己寫的使用者備註只用在這間聊天室、要先登入，AI每回都拿來參考。想讓角色記得的童年往事，寫在最後一列</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:27px;font-weight:700;fill:#f4edff}.b{font-size:23px;fill:#d7d4e0}.s{font-size:20px;fill:#b9b4c6}.n{font-size:26px;font-weight:700;fill:#f4edff}.k{font-size:20px;font-weight:700;fill:#19151f}.q{font-size:24px;fill:#f4edff}</style>
+<rect width="840" height="708" rx="24" fill="#19151f"/>
+<text x="36" y="60" class="h" text-anchor="start">聊天時，AI會讀哪些字</text>
+<text x="36" y="96" class="s" text-anchor="start">對照MYMI使用指南裡各欄位的說明畫成</text>
+<rect x="26" y="122" width="788" height="92" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="56" y="164" class="n" text-anchor="start">卡片上的短句：一句話簡介</text>
+<text x="56" y="196" class="s" text-anchor="start">作品卡片標題下面那一行</text>
+<rect x="560" y="146" width="230" height="44" rx="22" fill="#5b5368"/>
+<text x="675" y="175" class="k" text-anchor="middle" style="fill:#f4edff">聊天時AI不看</text>
+<rect x="26" y="230" width="788" height="92" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="56" y="272" class="n" text-anchor="start">創作者另外寫的詳細說明</text>
+<text x="56" y="304" class="s" text-anchor="start">沒寫這段時，詳細說明區改顯示世界觀和角色</text>
+<rect x="560" y="254" width="230" height="44" rx="22" fill="#5b5368"/>
+<text x="675" y="283" class="k" text-anchor="middle" style="fill:#f4edff">聊天時AI不看</text>
+<rect x="26" y="338" width="788" height="92" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="56" y="380" class="n" text-anchor="start">你挑的開場白</text>
+<text x="56" y="412" class="s" text-anchor="start">作品頁上可以切換的開場</text>
+<rect x="560" y="362" width="230" height="44" rx="22" fill="#e8c35a"/>
+<text x="675" y="391" class="k" text-anchor="middle" style="fill:#19151f">放在對話最前面</text>
+<rect x="26" y="446" width="788" height="92" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="56" y="488" class="n" text-anchor="start">創作者寫給AI的設定</text>
+<text x="56" y="520" class="s" text-anchor="start">世界觀、角色等，有的在詳細說明區，有的看不到</text>
+<rect x="560" y="470" width="230" height="44" rx="22" fill="#4fb8a5"/>
+<text x="675" y="499" class="k" text-anchor="middle" style="fill:#19151f">AI每回都讀進去</text>
+<rect x="26" y="554" width="788" height="92" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="56" y="596" class="n" text-anchor="start">你自己寫的使用者備註</text>
+<text x="56" y="628" class="s" text-anchor="start">這間聊天室專用，要先登入</text>
+<rect x="560" y="578" width="230" height="44" rx="22" fill="#4fb8a5"/>
+<text x="675" y="607" class="k" text-anchor="middle" style="fill:#19151f">AI每回都拿來參考</text>
+<text x="36" y="682" class="s" text-anchor="start">想讓角色記得的童年往事，寫在最後一列</text>
+</svg>
