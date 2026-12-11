@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="478" viewBox="0 0 840 478" role="img" aria-labelledby="title desc">
+<title id="title">標了#群像劇的201部，詳細說明用哪種版面</title><desc id="desc">2026年12月11日，MYMI繁體中文版公開、全年齡、開放搜尋引擎收錄、標了群像劇的201部作品，詳細說明的版面：創作者自己排版的189部，是寫給人看的介紹，AI聊天時不讀；照固定格式顯示的11部，在世界觀之後列出建立的角色；另一種製作方式的1部，角色寫在提示詞的文字裡，詳細說明一樣只給人看</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:25px;font-weight:700;fill:#f4edff}.b{font-size:22px;fill:#d7d4e0}.s{font-size:19px;fill:#b9b4c6}.n{font-size:24px;font-weight:700;fill:#f4edff}.k{font-size:19px;font-weight:700;fill:#19151f}.q{font-size:21px;fill:#f4edff}.qa{font-size:21px;fill:#e8c35a}</style>
+<rect width="840" height="478" rx="24" fill="#19151f"/>
+<text x="36" y="60" class="h" text-anchor="start">標了#群像劇的201部，詳細說明用哪種版面</text>
+<text x="36" y="96" class="s" text-anchor="start">2026年12月11日數的；只算公開、全年齡、開放給搜尋引擎收錄的作品</text>
+<rect x="36" y="128" width="720" height="56" rx="6" fill="#4fb8a5"/>
+<rect x="758" y="128" width="40" height="56" rx="6" fill="#8f7bb8"/>
+<rect x="800" y="128" width="4" height="56" rx="6" fill="#e8c35a"/>
+<rect x="36" y="214" width="22" height="22" rx="5" fill="#4fb8a5"/>
+<text x="72" y="236" class="mid" text-anchor="start">創作者自己排版　189部</text>
+<text x="72" y="270" class="s" text-anchor="start">寫給人看的介紹，AI聊天時不讀</text>
+<rect x="36" y="298" width="22" height="22" rx="5" fill="#8f7bb8"/>
+<text x="72" y="320" class="mid" text-anchor="start">照固定格式顯示　11部</text>
+<text x="72" y="354" class="s" text-anchor="start">「世界觀」之後列出建立的角色</text>
+<rect x="36" y="382" width="22" height="22" rx="5" fill="#e8c35a"/>
+<text x="72" y="404" class="mid" text-anchor="start">另一種製作方式　1部</text>
+<text x="72" y="438" class="s" text-anchor="start">角色寫在提示詞的文字裡，詳細說明一樣只給人看</text>
+</svg>

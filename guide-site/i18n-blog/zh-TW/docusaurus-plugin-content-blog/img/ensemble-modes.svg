@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="614" viewBox="0 0 840 614" role="img" aria-labelledby="title desc">
+<title id="title">同一個場面，在兩種模式送出後收到的回覆</title><desc id="desc">各是在那個模式下送出訊息才收到的，對話是我們編的例子，不是哪部作品的內容。聊天模式：每段一個人，小滿、季川、溫晏各一段，段落上的名字是畫面照這段用的圖片屬於誰標上去的。小說模式：平常用敘述帶出是誰，例如小滿拿著流程表跑進來；你在訊息或使用者備註裡明確要求之後，AI才可以在台詞前面標名字，例如「小滿：」「溫晏：」</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.mid{font-size:25px;font-weight:700;fill:#f4edff}.b{font-size:22px;fill:#d7d4e0}.s{font-size:19px;fill:#b9b4c6}.n{font-size:24px;font-weight:700;fill:#f4edff}.k{font-size:19px;font-weight:700;fill:#19151f}.q{font-size:21px;fill:#f4edff}.qa{font-size:21px;fill:#e8c35a}</style>
+<rect width="840" height="614" rx="24" fill="#19151f"/>
+<text x="36" y="60" class="h" text-anchor="start">同一個場面，在兩種模式送出後收到的回覆</text>
+<text x="36" y="96" class="s" text-anchor="start">各是在那個模式下送出訊息才收到的；對話是我們編的例子</text>
+<rect x="26" y="120" width="380" height="470" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="48" y="160" class="mid" text-anchor="start">聊天模式</text>
+<rect x="48" y="190" width="96" height="36" rx="18" fill="#e58fb0"/>
+<text x="96.0" y="215" class="k" text-anchor="middle" style="fill:#19151f">小滿</text>
+<rect x="48" y="234" width="336" height="52" rx="12" fill="#3a2f4d"/>
+<text x="64" y="268" class="q" text-anchor="start">「五分鐘後開演，側台準備」</text>
+<rect x="48" y="302" width="96" height="36" rx="18" fill="#cdeee7"/>
+<text x="96.0" y="327" class="k" text-anchor="middle" style="fill:#19151f">季川</text>
+<rect x="48" y="346" width="336" height="52" rx="12" fill="#3a2f4d"/>
+<text x="64" y="380" class="q" text-anchor="start">「找導演？他就在你後面」</text>
+<rect x="48" y="414" width="96" height="36" rx="18" fill="#e8c35a"/>
+<text x="96.0" y="439" class="k" text-anchor="middle" style="fill:#19151f">溫晏</text>
+<rect x="48" y="458" width="336" height="52" rx="12" fill="#3a2f4d"/>
+<text x="64" y="492" class="q" text-anchor="start">「那段不刪，照原本的演」</text>
+<text x="48" y="538" class="s" text-anchor="start">每段一個人；名字是畫面照這段</text>
+<text x="48" y="564" class="s" text-anchor="start">用的圖片屬於誰標上去的</text>
+<rect x="434" y="120" width="380" height="470" rx="16" fill="#2b213a" stroke="#59406f"/>
+<text x="456" y="160" class="mid" text-anchor="start">小說模式</text>
+<text x="456" y="206" class="b" text-anchor="start">平常：用敘述帶出是誰</text>
+<text x="456" y="246" class="q" text-anchor="start">小滿拿著流程表跑進來：</text>
+<text x="456" y="278" class="q" text-anchor="start">「五分鐘後開演」</text>
+<text x="456" y="318" class="q" text-anchor="start">溫晏合上台詞本：</text>
+<text x="456" y="350" class="q" text-anchor="start">「那段不刪」</text>
+<line x1="456" y1="378" x2="792" y2="378" stroke="#59406f" stroke-width="2"/>
+<text x="456" y="418" class="b" text-anchor="start">你明確要求之後</text>
+<text x="456" y="458" class="qa" text-anchor="start">小滿：「五分鐘後開演」</text>
+<text x="456" y="492" class="qa" text-anchor="start">溫晏：「那段不刪」</text>
+<text x="456" y="538" class="s" text-anchor="start">在訊息或使用者備註裡要求，</text>
+<text x="456" y="564" class="s" text-anchor="start">AI才可以在台詞前面標名字</text>
+</svg>
