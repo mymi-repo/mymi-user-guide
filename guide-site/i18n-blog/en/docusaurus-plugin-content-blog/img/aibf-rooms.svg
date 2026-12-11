@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="662" viewBox="0 0 880 662" role="img" aria-labelledby="title desc">
+<title id="title">Starting over or branching</title><desc id="desc">What a new chat room begins with, compared with a branch. Messages: with Start new chat, only the Intro you pick; with Create branch from here, everything up to the reply you bookmarked. Persona: with Start new chat, a copy of the persona you pick before starting; with Create branch from here, whatever the first room has when you branch. User Note: with Start new chat, empty; with Create branch from here, whatever the first room has when you branch. Memories: with Start new chat, none yet; with Create branch from here, those made up to the reply you bookmarked. In this card, memories are your Long-term Memory together with your Memory Fragments. All four belong to the room they were made in; after a branch, each room keeps its own changes, and later edits to a persona in your list stay out of rooms you&#x27;ve already opened.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.lab{font-size:22px;font-weight:700;fill:#f4edff}.v{font-size:19px;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.k{font-size:18px;font-weight:700;fill:#cdb8ff}.q{font-size:19px;fill:#e9e4f2}</style>
+<rect width="880" height="662" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">Starting over or branching</text>
+<text x="36" y="90" class="s" text-anchor="start">What a new chat room begins with, next to a branch</text>
+<rect x="288" y="112" width="270" height="44" rx="10" fill="#2fb3a0" fill-opacity="0.22"/>
+<rect x="578" y="112" width="270" height="44" rx="10" fill="#8f6ae0" fill-opacity="0.22"/>
+<text x="300" y="141" class="k" text-anchor="start">Start new chat</text>
+<text x="590" y="141" class="k" text-anchor="start">Create branch from here</text>
+<rect x="24" y="172" width="832" height="78" rx="12" fill="#241e2d"/>
+<text x="36" y="202" class="lab" text-anchor="start">Messages</text>
+<text x="300" y="202" class="v" text-anchor="start">Only the Intro you pick</text>
+<text x="590" y="202" class="v" text-anchor="start">Everything up to the</text>
+<text x="590" y="230" class="v" text-anchor="start">reply you bookmarked</text>
+<rect x="24" y="260" width="832" height="78" rx="12" fill="#241e2d"/>
+<text x="36" y="290" class="lab" text-anchor="start">Persona</text>
+<text x="300" y="290" class="v" text-anchor="start">A copy of the persona you</text>
+<text x="300" y="318" class="v" text-anchor="start">pick before starting</text>
+<text x="590" y="290" class="v" text-anchor="start">Whatever the first room</text>
+<text x="590" y="318" class="v" text-anchor="start">has when you branch</text>
+<rect x="24" y="348" width="832" height="78" rx="12" fill="#241e2d"/>
+<text x="36" y="378" class="lab" text-anchor="start">User Note</text>
+<text x="300" y="378" class="v" text-anchor="start">Empty</text>
+<text x="590" y="378" class="v" text-anchor="start">Whatever the first room</text>
+<text x="590" y="406" class="v" text-anchor="start">has when you branch</text>
+<rect x="24" y="436" width="832" height="78" rx="12" fill="#241e2d"/>
+<text x="36" y="466" class="lab" text-anchor="start">Memories</text>
+<text x="300" y="466" class="v" text-anchor="start">None yet</text>
+<text x="590" y="466" class="v" text-anchor="start">Those made up to the</text>
+<text x="590" y="494" class="v" text-anchor="start">reply you bookmarked</text>
+<text x="36" y="546" class="f" text-anchor="start">In this card, memories are your Long-term Memory together with your Memory Fragments.</text>
+<text x="36" y="572" class="f" text-anchor="start">All four belong to the room they were made in; after a branch, each room keeps its own</text>
+<text x="36" y="598" class="f" text-anchor="start">changes, and later edits to a persona in your list stay out of rooms you&#x27;ve already</text>
+<text x="36" y="624" class="f" text-anchor="start">opened.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="978" viewBox="0 0 880 978" role="img" aria-labelledby="title desc">
+<title id="title">What reaches the AI each time he replies</title><desc id="desc">About you and your story in a MYMI chat room, in three groups. From the work: Instructions from his creator, which can include more than the work page shows; Lorebook entries: notes the creator tied to keywords, added when those come up in the chat. About you: this room&#x27;s persona: Name; Gender; Age; Birthday, as a month and day with no year; Details: up to 1,000 characters about you. From this chat room: The latest messages (in a new room, the Intro you picked); Long-term Memory, a summary extended every 10 exchanges; User Note, which you write (3,000 characters at most); Memory Fragments recalled for this reply, when available and switched on. MYMI&#x27;s own reply rules and your chat settings go along too. Not on the list: your other chat rooms, apart from what a branch copies from the room it came from. As a guest, the persona is Guest unless you choose a work&#x27;s Recommended persona; Guest has no Details, gender set to Other and a placeholder age and birthday, and there&#x27;s no User Note or Memory Fragments.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#f4edff}.s{font-size:20px;fill:#b9b4c6}.lab{font-size:22px;font-weight:700;fill:#f4edff}.v{font-size:19px;fill:#d7d4e0}.f{font-size:17px;fill:#9f99ad}.k{font-size:18px;font-weight:700;fill:#cdb8ff}.q{font-size:19px;fill:#e9e4f2}</style>
+<rect width="880" height="978" rx="24" fill="#19151f"/>
+<text x="36" y="56" class="h" text-anchor="start">What reaches the AI each time he replies</text>
+<text x="36" y="90" class="s" text-anchor="start">About you and your story, in a MYMI chat room</text>
+<rect x="28" y="120" width="824" height="190" rx="14" fill="#241e2d"/>
+<rect x="28" y="120" width="6" height="190" rx="3" fill="#8f6ae0"/>
+<text x="50" y="150" class="lab" text-anchor="start">From the work</text>
+<circle cx="54" cy="178" r="4" fill="#8f6ae0"/>
+<text x="66" y="184" class="v" text-anchor="start">Instructions from his creator, which can include more than the work</text>
+<text x="66" y="212" class="v" text-anchor="start">page shows</text>
+<circle cx="54" cy="240" r="4" fill="#8f6ae0"/>
+<text x="66" y="246" class="v" text-anchor="start">Lorebook entries: notes the creator tied to keywords, added when</text>
+<text x="66" y="274" class="v" text-anchor="start">those come up in the chat</text>
+<rect x="28" y="324" width="824" height="236" rx="14" fill="#241e2d"/>
+<rect x="28" y="324" width="6" height="236" rx="3" fill="#2fb3a0"/>
+<text x="50" y="354" class="lab" text-anchor="start">About you: this room&#x27;s persona</text>
+<circle cx="54" cy="382" r="4" fill="#2fb3a0"/>
+<text x="66" y="388" class="v" text-anchor="start">Name</text>
+<circle cx="54" cy="416" r="4" fill="#2fb3a0"/>
+<text x="66" y="422" class="v" text-anchor="start">Gender</text>
+<circle cx="54" cy="450" r="4" fill="#2fb3a0"/>
+<text x="66" y="456" class="v" text-anchor="start">Age</text>
+<circle cx="54" cy="484" r="4" fill="#2fb3a0"/>
+<text x="66" y="490" class="v" text-anchor="start">Birthday, as a month and day with no year</text>
+<circle cx="54" cy="518" r="4" fill="#2fb3a0"/>
+<text x="66" y="524" class="v" text-anchor="start">Details: up to 1,000 characters about you</text>
+<rect x="28" y="574" width="824" height="230" rx="14" fill="#241e2d"/>
+<rect x="28" y="574" width="6" height="230" rx="3" fill="#c7902f"/>
+<text x="50" y="604" class="lab" text-anchor="start">From this chat room</text>
+<circle cx="54" cy="632" r="4" fill="#c7902f"/>
+<text x="66" y="638" class="v" text-anchor="start">The latest messages (in a new room, the Intro you picked)</text>
+<circle cx="54" cy="666" r="4" fill="#c7902f"/>
+<text x="66" y="672" class="v" text-anchor="start">Long-term Memory, a summary extended every 10 exchanges</text>
+<circle cx="54" cy="700" r="4" fill="#c7902f"/>
+<text x="66" y="706" class="v" text-anchor="start">User Note, which you write (3,000 characters at most)</text>
+<circle cx="54" cy="734" r="4" fill="#c7902f"/>
+<text x="66" y="740" class="v" text-anchor="start">Memory Fragments recalled for this reply, when available and</text>
+<text x="66" y="768" class="v" text-anchor="start">switched on</text>
+<text x="36" y="836" class="f" text-anchor="start">MYMI&#x27;s own reply rules and your chat settings go along too. Not on the list: your other</text>
+<text x="36" y="862" class="f" text-anchor="start">chat rooms, apart from what a branch copies from the room it came from. As a guest, the</text>
+<text x="36" y="888" class="f" text-anchor="start">persona is Guest unless you choose a work&#x27;s Recommended persona; Guest has no Details,</text>
+<text x="36" y="914" class="f" text-anchor="start">gender set to Other and a placeholder age and birthday, and there&#x27;s no User Note or</text>
+<text x="36" y="940" class="f" text-anchor="start">Memory Fragments.</text>
+</svg>
