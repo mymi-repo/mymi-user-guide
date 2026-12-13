@@ -106,7 +106,7 @@ Select **Choose** to open the same model list as the chat screen.
 
 ## Genres and hashtags
 
-- **Genres**: Choose 1–2 from Romance, BL, GL, Fantasy, Wuxia, Sci-fi, Action & adventure, Slice of life, Drama, Comedy, Mystery & thriller, Horror, and Historical.
+- **Genres**: Choose 1–2 from Romance, BL, GL, AnyPOV, Fantasy, Wuxia, Sci-fi, Action & adventure, Slice of life, Drama, Comedy, Mystery & thriller, Horror, and Historical.
 - **Hashtags**: Add at least 1. Briefly describe the work's subject or mood. Examples: `underground`, `amnesia`, `dystopia`
 - **Audience** (For men, For women) is chosen separately in the **Settings** tab.
 
