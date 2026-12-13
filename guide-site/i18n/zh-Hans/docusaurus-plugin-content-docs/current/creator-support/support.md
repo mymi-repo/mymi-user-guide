@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-11-29
+  date: 2026-12-13
 seo_title: 成为创作者与 Leaf - 申请条件与兑换为 Spark
 description: 说明申请成为创作者的条件与方法、如何获得 Leaf 并兑换为 Spark、查看作品表现、成为官方创作者，以及如何关注喜欢的创作者并用评论支持。也说明 Leaf 没有累积时怎么办。
 ---
@@ -85,7 +85,7 @@ description: 说明申请成为创作者的条件与方法、如何获得 Leaf �
 - 100 Leaf 可以兑换成 100 Spark。
 
 :::info[海外账号的 Leaf 提领限制]
-未居住在韩国的创作者，目前无法将 Leaf 提现，Leaf 只能兑换成 Spark。创作者页面可能会显示附有韩元额度的**现金提现**，但海外账号不能因此直接提现。详细内容请看 [MYMI 创作者条款](https://www.mymi.live/zh-Hans/legal/creator-terms)的附则第 2 条。
+未居住在韩国的创作者，目前无法将 Leaf 提现，Leaf 只能兑换成 Spark。详细内容请看 [MYMI 创作者条款](https://www.mymi.live/zh-Hans/legal/creator-terms)的附则第 2 条。
 :::
 
 :::info[关于官方创作者的资格]
@@ -136,13 +136,6 @@ description: 说明申请成为创作者的条件与方法、如何获得 Leaf �
 <summary>点不了兑换为 Spark</summary>
 
 如果显示「需要 100 个以上 Leaf」，代表你的 Leaf 不到 100 个。累积到 100 Leaf 就能兑换。
-
-</details>
-
-<details>
-<summary>点击现金提现后无法提现</summary>
-
-如弹出的说明所写，现金提现仅限居住在韩国的创作者使用。海外账号请把 Leaf 兑换成 Spark 使用。
 
 </details>
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-11-29
+  date: 2026-12-13
 seo_title: Apply as a creator and earn Leaves
 description: How to apply as a creator, earn Leaves and convert them into Sparks, see how your works are doing, become an Official Creator, and support creators you like.
 ---
@@ -85,7 +85,7 @@ As an Official Creator:
 - 100 Leaves convert into 100 Sparks.
 
 :::info[Leaves can't be turned into cash on English accounts]
-Cash withdrawal isn't available for creators who don't live in Korea. Leaves can only be converted into Sparks. The Creator screen may show **Cash Withdrawal** with a limit in Korean won, but that doesn't apply to English accounts. The addendum of the [MYMI Creator Agreement](https://www.mymi.live/en/legal/creator-terms) explains this.
+Cash withdrawal isn't available for creators who don't live in Korea. Leaves can only be converted into Sparks. The addendum of the [MYMI Creator Agreement](https://www.mymi.live/en/legal/creator-terms) explains this.
 :::
 
 :::info[What Official Creators need to keep up]
@@ -136,13 +136,6 @@ Leaves aren't added for these chats:
 <summary>I can't select Convert to Spark</summary>
 
 If you see "Need 100+ Leaves", you have fewer than 100 Leaves. You can convert once you have 100.
-
-</details>
-
-<details>
-<summary>I selected Cash Withdrawal, but I can't withdraw</summary>
-
-As the pop-up explains, cash withdrawal is only available to creators who live in Korea. If you live outside Korea, convert your Leaves into Sparks instead.
 
 </details>
 
