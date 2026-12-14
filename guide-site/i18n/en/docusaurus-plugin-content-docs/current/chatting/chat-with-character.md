@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-11-19
+  date: 2026-12-14
 seo_title: Chatting - Choose a work and start a chat
 description: Choose a work and start your first chat, get a different reply or edit one when you don't like it, pick up a chat later, and fix "Not enough Spark" messages.
 ---
@@ -11,7 +11,7 @@ description: Choose a work and start your first chat, get a different reply or e
 This page walks you through choosing a work, starting your first chat, getting a different reply, and coming back to a chat later.
 
 :::info[Chatting uses Sparks]
-Each AI reply costs Sparks, based on the price of the model you chose. **Gemini 3.1 Pro** is selected at first, and you can switch models with the ⚡ button to the left of the message box. Prices for each model are in the [AI model guide](/chatting/ai-models.md).
+Each AI reply costs Sparks, based on the price of the model you chose. **MYMI Flash v1** is selected at first, and you can switch models with the ⚡ button to the left of the message box. Prices for each model are in the [AI model guide](/chatting/ai-models.md).
 
 If you aren't logged in, you can't choose a model. You can chat up to 5 times with a fixed trial model.
 :::

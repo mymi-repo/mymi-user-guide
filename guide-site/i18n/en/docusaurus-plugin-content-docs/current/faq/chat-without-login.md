@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 last_update:
-  date: 2026-11-19
+  date: 2026-12-14
 seo_title: Can I chat with AI without logging in?
 description: How many times you can chat with AI characters on MYMI without logging in, which replies count, what changes when you log in, and how to keep your trial chats.
 ---
@@ -26,7 +26,7 @@ If the trial was used on the same internet connection (the same Wi-Fi, for examp
 | | Without logging in | After you sign up and log in |
 | --- | --- | --- |
 | Chatting with characters | Up to 5 times | You chat with Sparks. Each model uses a different number of Sparks per reply |
-| Choosing a model | Not available. The trial model (currently **Gemini 3.8 Flash**) replies | Choose one with the ⚡ button to the left of the message box |
+| Choosing a model | Not available. The trial model (currently **MYMI Flash v1**) replies | Choose one with the ⚡ button to the left of the message box |
 | User note and persona | No user note. For persona, you can only pick one from **Recommended personas** on the work page | Set them for each chat room |
 | Adult works | Not available | Available after age confirmation (18 or older) |
 | Creating works | You only see a login prompt | Create them from **Create** at the bottom |
