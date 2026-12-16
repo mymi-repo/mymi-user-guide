@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="616" viewBox="0 0 760 616" role="img" aria-labelledby="title desc">
+<title id="title">阿爾森的詳細說明，魔法在最後一條</title><desc id="desc">世界觀在最上，其下是角色介紹的5條，內容是我們濃縮的：世界觀寫惡女傳聞、禁足，三個月後宮廷晚宴再相見；阿爾森28歲，平民出身，打了勝仗受封侯爵；你是公爵千金，帝國裡只此一位；莉莉絲說自己是公爵在外所生的女兒；你的父親公爵沒起疑就收留莉莉絲，要你當個完美的千金；最後一條梅迪納帝國：統一大陸，有火車和電報，魔法學先進</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f1efe6}.mid{font-size:25px;font-weight:700;fill:#f1efe6}.b{font-size:22px;fill:#d6d9d2}.s{font-size:19px;fill:#aeb5ac}.n{font-size:24px;font-weight:700;fill:#f1efe6}.k{font-size:19px;font-weight:700;fill:#13191a}</style>
+<rect width="760" height="616" rx="24" fill="#13191a"/>
+<text x="36" y="60" class="h" text-anchor="start">阿爾森的詳細說明，魔法在最後一條</text>
+<text x="36" y="96" class="s" text-anchor="start">世界觀在最上，其下是角色介紹的5條；內容是我們濃縮的</text>
+<rect x="26" y="124" width="708" height="66" rx="14" fill="#1f2a28" stroke="#3d5a52" stroke-width="2"/>
+<text x="50" y="166" class="mid" text-anchor="start">世界觀</text>
+<text x="250" y="166" class="b" text-anchor="start">惡女傳聞、禁足，三個月後宮廷晚宴再相見</text>
+<rect x="26" y="204" width="708" height="66" rx="14" fill="#1f2a28" stroke="#3d5a52" stroke-width="2"/>
+<text x="50" y="246" class="mid" text-anchor="start">阿爾森</text>
+<text x="250" y="246" class="b" text-anchor="start">28歲，平民出身，打了勝仗受封侯爵</text>
+<rect x="26" y="284" width="708" height="66" rx="14" fill="#1f2a28" stroke="#3d5a52" stroke-width="2"/>
+<text x="50" y="326" class="mid" text-anchor="start">你</text>
+<text x="250" y="326" class="b" text-anchor="start">公爵千金，帝國裡只此一位</text>
+<rect x="26" y="364" width="708" height="66" rx="14" fill="#1f2a28" stroke="#3d5a52" stroke-width="2"/>
+<text x="50" y="406" class="mid" text-anchor="start">莉莉絲</text>
+<text x="250" y="406" class="b" text-anchor="start">說自己是公爵在外所生的女兒</text>
+<rect x="26" y="444" width="708" height="66" rx="14" fill="#1f2a28" stroke="#3d5a52" stroke-width="2"/>
+<text x="50" y="486" class="mid" text-anchor="start">你的父親公爵</text>
+<text x="250" y="486" class="b" text-anchor="start">沒起疑就收留莉莉絲，要你當個完美的千金</text>
+<rect x="26" y="524" width="708" height="66" rx="14" fill="#2c2a1c" stroke="#e2b85c" stroke-width="2"/>
+<text x="50" y="566" class="mid" text-anchor="start" style="fill:#e2b85c">梅迪納帝國</text>
+<text x="250" y="566" class="b" text-anchor="start">統一大陸；有火車和電報，魔法學先進</text>
+</svg>

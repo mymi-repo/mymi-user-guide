@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="756" viewBox="0 0 760 756" role="img" aria-labelledby="title desc">
+<title id="title">開場以前，作品頁寫了這些事</title><desc id="desc">兩部的作品頁都沒有提到魔法，箭頭照故事的先後。姜炫祐：立國兩百年的帝國正當全盛；三位皇子暗中爭位；二皇子找上你家結盟；你成了他的婚約對象；開場在皇宮接見室。拉菲爾：兩個王國打了一場大戰；阿斯托利亞完勝；賽利亞斯急著求和；把二王子送來和親；開場在王宮謁見廳</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f1efe6}.mid{font-size:25px;font-weight:700;fill:#f1efe6}.b{font-size:22px;fill:#d6d9d2}.s{font-size:19px;fill:#aeb5ac}.n{font-size:24px;font-weight:700;fill:#f1efe6}.k{font-size:19px;font-weight:700;fill:#13191a}</style>
+<rect width="760" height="756" rx="24" fill="#13191a"/>
+<text x="36" y="60" class="h" text-anchor="start">開場以前，作品頁寫了這些事</text>
+<text x="36" y="96" class="s" text-anchor="start">兩部的作品頁都沒有提到魔法；箭頭照故事的先後</text>
+<text x="36" y="158" class="mid" text-anchor="start">姜炫祐</text>
+<rect x="36" y="178" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="209" class="b" text-anchor="start">立國兩百年的帝國正當全盛</text>
+<path d="M201,226 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="238" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="269" class="b" text-anchor="start">三位皇子暗中爭位</text>
+<path d="M201,286 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="298" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="329" class="b" text-anchor="start">二皇子找上你家結盟</text>
+<path d="M201,346 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="358" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="389" class="b" text-anchor="start">你成了他的婚約對象</text>
+<path d="M378,291.0 l40,0 m-10,-10 l10,10 l-10,10" stroke="#e2b85c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="430" y="261.0" width="300" height="60" rx="14" fill="#2c2a1c" stroke="#e2b85c" stroke-width="2"/>
+<text x="580" y="300.0" class="mid" text-anchor="middle" style="fill:#e2b85c">開場：皇宮接見室</text>
+<text x="36" y="470" class="mid" text-anchor="start">拉菲爾</text>
+<rect x="36" y="490" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="521" class="b" text-anchor="start">兩個王國打了一場大戰</text>
+<path d="M201,538 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="550" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="581" class="b" text-anchor="start">阿斯托利亞完勝</text>
+<path d="M201,598 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="610" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="641" class="b" text-anchor="start">賽利亞斯急著求和</text>
+<path d="M201,658 l0,10 m-7,-7 l7,7 l7,-7" stroke="#e2b85c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="36" y="670" width="330" height="46" rx="10" fill="#1f2a28" stroke="#3d5a52"/>
+<text x="52" y="701" class="b" text-anchor="start">把二王子送來和親</text>
+<path d="M378,603.0 l40,0 m-10,-10 l10,10 l-10,10" stroke="#e2b85c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="430" y="573.0" width="300" height="60" rx="14" fill="#2c2a1c" stroke="#e2b85c" stroke-width="2"/>
+<text x="580" y="612.0" class="mid" text-anchor="middle" style="fill:#e2b85c">開場：王宮謁見廳</text>
+</svg>

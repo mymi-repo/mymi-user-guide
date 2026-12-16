@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
+<title id="title">艾克莉西亞大陸：魔法跟著區域走</title><desc id="desc">依作品《光與闇的艾克莉西亞》詳細說明整理：西邊是光之區域，有平原、聖域、神聖之森，光魔法在這裡變強；中間的境界區域是迷霧幽谷和險峻山脈，兩種魔法在此交錯，境界者兩邊都能用，但有限度；東邊是闇之區域，有沼澤、廢墟、暗影之森，闇魔法在這裡變強。開場白在暗影之森</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f1efe6}.mid{font-size:25px;font-weight:700;fill:#f1efe6}.b{font-size:22px;fill:#d6d9d2}.s{font-size:19px;fill:#aeb5ac}.n{font-size:24px;font-weight:700;fill:#f1efe6}.k{font-size:19px;font-weight:700;fill:#13191a}</style>
+<rect width="760" height="590" rx="24" fill="#13191a"/>
+<text x="36" y="60" class="h" text-anchor="start">艾克莉西亞大陸：魔法跟著區域走</text>
+<text x="36" y="96" class="s" text-anchor="start">依《光與闇的艾克莉西亞》詳細說明整理 · jukong</text>
+<rect x="26" y="122" width="228" height="392" rx="16" fill="#e9dca8"/>
+<text x="140" y="166" class="mid" text-anchor="middle" style="fill:#2a2414">光之區域</text>
+<text x="140" y="198" class="s" text-anchor="middle" style="fill:#2a2414">西邊</text>
+<text x="140" y="250" class="b" text-anchor="middle" style="fill:#2a2414">平原</text>
+<text x="140" y="284" class="b" text-anchor="middle" style="fill:#2a2414">聖域</text>
+<text x="140" y="318" class="b" text-anchor="middle" style="fill:#2a2414">神聖之森</text>
+<line x1="50" y1="358" x2="230" y2="358" stroke="#2a2414" stroke-opacity="0.35" stroke-width="2"/>
+<text x="140" y="398" class="n" text-anchor="middle" style="fill:#2a2414">光魔法</text>
+<text x="140" y="430" class="s" text-anchor="middle" style="fill:#2a2414">在這裡變強</text>
+<rect x="272" y="122" width="228" height="392" rx="16" fill="#7c8a84"/>
+<text x="386" y="166" class="mid" text-anchor="middle" style="fill:#13191a">境界區域</text>
+<text x="386" y="198" class="s" text-anchor="middle" style="fill:#13191a">正中</text>
+<text x="386" y="250" class="b" text-anchor="middle" style="fill:#13191a">迷霧幽谷</text>
+<text x="386" y="284" class="b" text-anchor="middle" style="fill:#13191a">險峻山脈</text>
+<line x1="296" y1="358" x2="476" y2="358" stroke="#13191a" stroke-opacity="0.35" stroke-width="2"/>
+<text x="386" y="398" class="n" text-anchor="middle" style="fill:#13191a">兩種魔法在此交錯</text>
+<text x="386" y="430" class="s" text-anchor="middle" style="fill:#13191a">境界者兩邊都能用，</text>
+<text x="386" y="462" class="s" text-anchor="middle" style="fill:#13191a">但有限度</text>
+<rect x="518" y="122" width="228" height="392" rx="16" fill="#3b2f5a"/>
+<text x="632" y="166" class="mid" text-anchor="middle" style="fill:#f1efe6">闇之區域</text>
+<text x="632" y="198" class="s" text-anchor="middle" style="fill:#f1efe6">東邊</text>
+<text x="632" y="250" class="b" text-anchor="middle" style="fill:#f1efe6">沼澤</text>
+<text x="632" y="284" class="b" text-anchor="middle" style="fill:#f1efe6">廢墟</text>
+<text x="632" y="318" class="b" text-anchor="middle" style="fill:#f1efe6">暗影之森</text>
+<line x1="542" y1="358" x2="722" y2="358" stroke="#f1efe6" stroke-opacity="0.35" stroke-width="2"/>
+<text x="632" y="398" class="n" text-anchor="middle" style="fill:#f1efe6">闇魔法</text>
+<text x="632" y="430" class="s" text-anchor="middle" style="fill:#f1efe6">在這裡變強</text>
+<rect x="518" y="530" width="216" height="40" rx="20" fill="#e2b85c"/>
+<text x="626" y="557" class="k" text-anchor="middle">開場白在暗影之森</text>
+</svg>
