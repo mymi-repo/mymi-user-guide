@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+<title id="title">凱和你，同樣是仿生人</title><desc id="desc">依凱的作品頁詳細說明濃縮，不是原文。型號：凱是以XR-700為基礎的特殊款，你是私人實驗室做的家用舊型號。能源：凱是核融合動力核心，幾乎用不完；你得靠電池充電。身體：凱188公分，為戰鬥量身打造；你的皮膚摸起來有溫度。看事情：凱凡事都往戰鬥上想；你情感迴路細膩，帶著人味。在凱的世界，仿生人有55%做家務和日常，30%在工業現場，另外15%用在特殊目的</desc>
+<style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#eef2f4}.mid{font-size:25px;font-weight:700;fill:#eef2f4}.b{font-size:22px;fill:#d3dbe0}.s{font-size:19px;fill:#a9b6be}.n{font-size:24px;font-weight:700;fill:#eef2f4}.k{font-size:18px;font-weight:700;fill:#0f1720}</style>
+<rect width="760" height="620" rx="24" fill="#0f1720"/>
+<text x="36" y="60" class="h" text-anchor="start">凱和你，同樣是仿生人</text>
+<text x="36" y="96" class="s" text-anchor="start">依凱的作品頁詳細說明濃縮，不是原文</text>
+<rect x="196" y="122" width="262" height="46" rx="12" fill="#6cc5d9"/>
+<text x="327" y="153" class="k" text-anchor="middle" style="font-size:22px">凱 · 戰鬥型</text>
+<rect x="472" y="122" width="262" height="46" rx="12" fill="#e6b45a"/>
+<text x="603" y="153" class="k" text-anchor="middle" style="font-size:22px">你 · 家用型</text>
+<rect x="26" y="184" width="708" height="74" rx="14" fill="#1b2733" stroke="#3a5266" stroke-width="2"/>
+<text x="46" y="230" class="mid" text-anchor="start">型號</text>
+<text x="210" y="230" class="s" text-anchor="start" style="fill:#d3dbe0">以XR-700為基礎的特殊款</text>
+<text x="486" y="230" class="s" text-anchor="start" style="fill:#d3dbe0">私人實驗室做的家用舊型號</text>
+<rect x="26" y="272" width="708" height="74" rx="14" fill="#1b2733" stroke="#3a5266" stroke-width="2"/>
+<text x="46" y="318" class="mid" text-anchor="start">能源</text>
+<text x="210" y="318" class="s" text-anchor="start" style="fill:#d3dbe0">核融合動力核心，幾乎用不完</text>
+<text x="486" y="318" class="s" text-anchor="start" style="fill:#d3dbe0">得靠電池充電</text>
+<rect x="26" y="360" width="708" height="74" rx="14" fill="#1b2733" stroke="#3a5266" stroke-width="2"/>
+<text x="46" y="406" class="mid" text-anchor="start">身體</text>
+<text x="210" y="406" class="s" text-anchor="start" style="fill:#d3dbe0">188公分，為戰鬥量身打造</text>
+<text x="486" y="406" class="s" text-anchor="start" style="fill:#d3dbe0">皮膚摸起來有溫度</text>
+<rect x="26" y="448" width="708" height="74" rx="14" fill="#1b2733" stroke="#3a5266" stroke-width="2"/>
+<text x="46" y="494" class="mid" text-anchor="start">看事情</text>
+<text x="210" y="494" class="s" text-anchor="start" style="fill:#d3dbe0">凡事都往戰鬥上想</text>
+<text x="486" y="494" class="s" text-anchor="start" style="fill:#d3dbe0">情感迴路細膩，帶著人味</text>
+<text x="36" y="566" class="s" text-anchor="start">在凱的世界，仿生人有55%做家務和日常，</text>
+<text x="36" y="594" class="s" text-anchor="start">30%在工業現場，另外15%用在特殊目的</text>
+</svg>
