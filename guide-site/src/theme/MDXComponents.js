@@ -6,6 +6,7 @@ import {CardGrid, Card} from '@site/src/components/GuideCards';
 import Screenshot from '@site/src/components/Screenshot';
 import ScreenStep from '@site/src/components/ScreenStep';
 import Gallery from '@site/src/components/Gallery';
+import StoryComparison from '@site/src/components/StoryComparison';
 
 const SITE = 'https://www.mymi.live';
 const OriginalA = MDXComponents.a;
@@ -32,4 +33,5 @@ export default {
   Screenshot,
   ScreenStep,
   Gallery,
+  StoryComparison,
 };

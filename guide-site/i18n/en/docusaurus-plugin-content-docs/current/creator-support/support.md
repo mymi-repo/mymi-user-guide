@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-12-13
+  date: 2026-12-22
 seo_title: Apply as a creator and earn Leaves
 description: How to apply as a creator, earn Leaves and convert them into Sparks, see how your works are doing, become an Official Creator, and support creators you like.
 ---
@@ -42,6 +42,8 @@ The rate depends on the **Publishing scope** and **Image source** you chose unde
 For example, if another user spends 100 paid Sparks in your Original work, you earn 5 Leaves. Official Creators earn 7% in Original works.
 
 Original works are published only on MYMI. Once you set a work to Original, you can't undo it for 3 months.
+
+If your new work ties into a story you've published elsewhere, see [What qualifies as Original?](/creator-support/original.md)
 
 Works set to **Limited** under **Monetization limits** don't earn Leaves. This setting is for works whose rights aren't yours, such as derivative works that use another work's characters or setting. It applies even to Original works and to Official Creators. It takes effect from chats after you choose it, and Leaves you've already earned stay as they are.
 

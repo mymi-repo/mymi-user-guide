@@ -287,6 +287,7 @@ GitBook의 `{% hint %}` 블록은 Docusaurus admonition으로 자동 변환됨:
 | `Screenshot` | 화면 캡처. `device="phone"`(휴대폰 화면 한 장), `device="part"`(화면 일부를 자른 것), 기본값 desktop. 누르면 원본 크기로 열린다 | `<Screenshot src="/img/screens/ko/create-overview.webp" alt="작품 제작 화면 위쪽" caption="작품 제작 화면" device="phone" />` |
 | `ScreenStep` | 설명과 화면을 나란히(좁은 화면에서는 위아래로) 두는 틀. 본문은 마크다운으로 쓰고 여는·닫는 태그 앞뒤에 빈 줄을 둔다. 제목(`##`, `###`)은 틀 밖에 둔다(틀 안 제목은 오른쪽 목차에 나오지 않는다). `src`를 생략하면 캡처 없이 본문만 그린다(캡처가 아직 없는 언어판) | `docs/create/making/first-work.md` |
 | `Gallery` | 캡처가 아닌 그림(예시 작품 이미지) 여러 장을 작게 나란히. 누르면 원본 크기로 열린다 | `<Gallery items={[{src: '/img/example/A-base.webp', label: '강민우', alt: '…'}]} />` |
+| `StoryComparison` | 좌우 두 장면을 담은 5대 2 삽화. 왼쪽과 오른쪽의 설명을 언어별로 적는다. 누르면 원본 크기로 열린다 | `<StoryComparison src="/img/example/original-captain.webp" alt="길을 안내하던 선장이 옛 동료에게 나침반을 돌려주는 주인공이 됐다." beforeLabel="기존 작품" afterLabel="MYMI 신작" before="항구를 안내하는 선장" after="선장과의 재회" />` |
 
 - 카드 아이콘 이름: `compass` `device` `userPlus` `chat` `persona` `sliders` `layers` `model` `pen` `book` `card` `help` `shield` `mail` `spark` `history` `image` `code` `send` `list`. 새 아이콘은 `src/components/GuideCards/icons.js`에 같은 선 두께로 추가한다.
 - 카드 제목은 연결한 문서의 제목과 같게 쓴다. 문서 제목을 바꾸면 첫 화면 카드도 같이 고친다.

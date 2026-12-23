@@ -5,7 +5,7 @@ description: How Visibility, Publishing scope, Monetization limits, Image source
 slug: /create/settings
 sidebar_position: 2
 last_update:
-  date: 2026-12-05
+  date: 2026-12-22
 ---
 
 # Choose your work settings
@@ -43,6 +43,8 @@ You can change it later in **Settings** when you open the work from **Profile â†
 
 - **Original**: A work published only on MYMI. It earns a higher Leaf rate.
 - **General**: A work that may also be published on other platforms.
+
+Reusing your own characters or setting? See the examples in [What qualifies as Original?](/creator-support/original.md)
 
 :::warning[Original can't be undone for 3 months]
 When you choose Original, a note appears: "Once set to Original, it can't be undone for 3 months." The rule is that you don't switch back to **General** for 3 months from the day you set it. If you plan to post the work on other platforms too, choose **General**.
