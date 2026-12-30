@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
 seo_title: 成为创作者与 Leaf - 申请条件与兑换为 Spark
 description: 说明申请成为创作者的条件与方法、如何获得 Leaf 并兑换为 Spark、查看作品表现、成为官方创作者，以及如何关注喜欢的创作者并用评论支持。也说明 Leaf 没有累积时怎么办。
 ---
@@ -91,7 +91,9 @@ description: 说明申请成为创作者的条件与方法、如何获得 Leaf �
 :::
 
 :::info[关于官方创作者的资格]
-官方创作者的核准，会综合作品品质、使用状况、政策遵守情形等来判断。核准之后，也可能依营运判断变更或取消。详细内容请看 [MYMI 创作者条款](https://www.mymi.live/zh-Hans/legal/creator-terms)的第 3 条。
+成为官方创作者后，每月至少要制作 1 个独家作品（单个角色也算 1 个），新作品只能以独家形式发布。
+
+官方创作者的核准，会综合作品品质、使用状况、政策遵守情形等来判断。核准之后，也可能依营运判断变更或取消。详细内容请看 [MYMI 创作者条款](https://www.mymi.live/zh-Hans/legal/creator-terms)的第 5 条。
 :::
 
 ## 支持创作者

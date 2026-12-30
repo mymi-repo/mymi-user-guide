@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
 seo_title: Apply as a creator and earn Leaves
 description: How to apply as a creator, earn Leaves and convert them into Sparks, see how your works are doing, become an Official Creator, and support creators you like.
 ---
@@ -91,7 +91,7 @@ Cash withdrawal isn't available for creators who don't live in Korea. Leaves can
 :::
 
 :::info[What Official Creators need to keep up]
-Create at least 2 Original works a month, and register new works only as Original. Your status can be changed or revoked at MYMI's discretion. For details, see Article 5 of the [MYMI Creator Agreement](https://www.mymi.live/en/legal/creator-terms).
+Create at least 1 Original work a month (a single character counts), and register new works only as Original. Your status can be changed or revoked at MYMI's discretion. For details, see Article 5 of the [MYMI Creator Agreement](https://www.mymi.live/en/legal/creator-terms).
 :::
 
 ## Support a creator

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
 seo_title: 成為創作者與 Leaf - 申請條件與轉換為 Spark
 description: 說明申請成為創作者的條件與方法、如何獲得 Leaf 並轉換為 Spark、查看作品表現、成為官方創作者，以及如何追蹤喜歡的創作者並用留言支持。也說明 Leaf 沒有累積時怎麼辦。
 ---
@@ -92,6 +92,8 @@ description: 說明申請成為創作者的條件與方法、如何獲得 Leaf �
 :::
 
 :::info[關於官方創作者的資格]
+成為官方創作者後，每月至少要建立 1 個原創作品（單一角色也算 1 個）。
+
 官方創作者的核准，會綜合作品品質、使用狀況、政策遵守情形等來判斷。核准之後，也可能依營運判斷變更或取消。詳細內容請看 [MYMI 創作者條款](https://www.mymi.live/zh-TW/legal/creator-terms)的第 3 條。
 :::
 
