@@ -257,6 +257,8 @@ i18n/zh-TW/docusaurus-plugin-content-docs/current/account/sign-up.md
 
 2026-12-31 다섯 언어 「채팅방 설정하기」에서 **스토리 부스터** 설명을 뺐다. 기능은 2026-12-16에 웹·앱·서버에서 없앴다(FE `bde3e8580`, BE `4a6fdcf4`). 설정 표의 줄을 지우고, 표 아래 안내의 설정 개수(다섯 가지 → 네 가지)와 '설정을 바꿨더니 다른 채팅방도 바뀌었어요'의 목록을 맞췄다. 용어집의 줄도 지웠다. 같은 날 블로그에서도 글 일곱 편(한국어 셋·영어 둘·일본어·번체)의 언급과, 이 기능이 보이던 채팅 설정 화면 이미지 두 장(한국어 `ai-story-mood`, 번체 `chat-settings.png`)을 뺐다. 번체 이미지는 `ai-chat-start` 글도 함께 쓴다.
 
+같은 날 **사칭 허용**이 있는 곳도 바로잡았다. 2026-12-15에 **채팅 설정**에서 바로 아래 **실험실**로 옮겨졌는데(FE `101872eac`) 문서와 글이 옛 자리로 안내하고 있었다. 다섯 언어 「채팅방 설정하기」, 블로그 글 일곱 편(한국어 `ai-interactive-novel`·`ai-writes-my-lines`·`one-sided-love-ai-chat`, 영어·일본어 `ai-interactive-novel`, 번체 `ai-text-rpg`·`yandere-meaning`), 이미지 두 장(`one-sided-love-ai-chat/settings.webp`, 번체 `yandere-note.svg`)을 고쳤다. 간체 문서의 '写作风格'은 화면 이름인 '文风'으로 맞췄다.
+
 GitBook의 `{% hint %}` 블록은 Docusaurus admonition으로 자동 변환됨:
 - `:::info` / `:::tip` / `:::warning` / `:::danger`
 

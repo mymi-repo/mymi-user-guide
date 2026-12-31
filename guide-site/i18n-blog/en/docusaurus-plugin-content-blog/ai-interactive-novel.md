@@ -112,7 +112,7 @@ Creating your own persona and writing a User Note need a login. During the trial
 <details>
 <summary>Does the AI write the whole story for me?</summary>
 
-By default you write your own lines and actions, and the AI handles the characters and the scene. If you turn on "Let AI write my actions" in Chat Settings, the AI may also write what you do and say. How much to hand over is your call. The settings are explained in [Chat room settings](https://www.mymi.live/guide/en/chatting/chat-room-settings).
+By default you write your own lines and actions, and the AI handles the characters and the scene. If you turn on "Let AI write my actions" under Experimental in the chat room's ⋮ menu, the AI may also write what you do and say. How much to hand over is your call. The settings are explained in [Chat room settings](https://www.mymi.live/guide/en/chatting/chat-room-settings).
 
 </details>
 

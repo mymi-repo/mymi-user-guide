@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="522" viewBox="0 0 760 522" role="img" aria-labelledby="title desc">
-<title id="title">進入聊天室後，先寫好界線</title><desc id="desc">虛構示例：使用者備註寫下對方可以吃醋、鬧彆扭、說話帶點刺，但不會傷害我、限制我去哪裡；聊天設定先確認允許AI描寫我的行動是關閉的；回覆越線時重新生成並選依照使用者備註</desc>
+<title id="title">進入聊天室後，先寫好界線</title><desc id="desc">虛構示例：使用者備註寫下對方可以吃醋、鬧彆扭、說話帶點刺，但不會傷害我、限制我去哪裡；在實驗室先確認允許AI描寫我的行動是關閉的；回覆越線時重新生成並選依照使用者備註</desc>
 <style>text{font-family:"Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif}.h{font-size:32px;font-weight:700;fill:#f4edff}.big{font-size:64px;font-weight:700;fill:#f4edff}.mid{font-size:40px;font-weight:700;fill:#f4edff}.b{font-size:26px;fill:#d7d4e0}.s{font-size:23px;fill:#b9b4c6}.n{font-size:27px;font-weight:700;fill:#f4edff}.c{font-size:23px;fill:#d7d4e0}.q{font-size:25px;fill:#f6d6e6}.chip{font-size:24px;font-weight:700;fill:#19151f}.x{font-size:26px;font-weight:700;fill:#e8a6c8}</style>
 <rect width="760" height="522" rx="24" fill="#19151f"/>
 <text x="36" y="58" class="h" text-anchor="start">進入聊天室後，先寫好界線</text>
@@ -11,7 +11,7 @@
 <text x="50" y="268" class="q" text-anchor="start">不會：傷害我、限制我去哪裡</text>
 <rect x="26" y="318" width="708" height="80" rx="16" fill="#2b213a" stroke="#59406f"/>
 <rect x="46" y="338" width="130" height="40" rx="20" fill="#e8a6c8"/>
-<text x="111" y="366" class="chip" text-anchor="middle">聊天設定</text>
+<text x="111" y="366" class="chip" text-anchor="middle">實驗室</text>
 <text x="190" y="367" class="c" text-anchor="start">開始前先確認「允許 AI 描寫我的行動」是關閉的</text>
 <rect x="26" y="414" width="708" height="80" rx="16" fill="#2b213a" stroke="#59406f"/>
 <rect x="46" y="434" width="130" height="40" rx="20" fill="#e8a6c8"/>

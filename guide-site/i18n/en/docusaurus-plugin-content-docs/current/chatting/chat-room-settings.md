@@ -24,7 +24,7 @@ The top of **Room Management** shows your remaining Sparks. If you aren't logged
 
 ## Change how the AI replies
 
-Change these in **Chat Settings** in the ⋮ menu. Changes apply from the next reply.
+Change these in **Chat Settings** in the ⋮ menu. **Let AI write my actions** is just below it, under **Experimental**. Changes apply from the next reply.
 
 | Setting | What it does |
 | --- | --- |
@@ -125,7 +125,7 @@ Select the eye icon at the top right of the chat room again to bring the text ba
 <details>
 <summary>I changed a setting and other chat rooms changed too</summary>
 
-Writing Style, Let AI write my actions, One scene at a time, and Response Length in **Chat Settings**, as well as everything in **UI Settings**, apply to every chat room in the browser or app you're using. Write anything you want to differ by chat room in the **User Note**.
+Writing Style, One scene at a time, and Response Length in **Chat Settings**, Let AI write my actions under **Experimental**, and everything in **UI Settings** apply to every chat room in the browser or app you're using. Write anything you want to differ by chat room in the **User Note**.
 
 </details>
 
