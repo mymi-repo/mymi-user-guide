@@ -5,7 +5,7 @@ description: "AIインタラクティブ小説は、AIが登場人物を演じ�
 image: ./img/novel-cover.png
 authors: [mymi]
 date: 2026-11-13
-last_update: {date: 2026-11-13}
+last_update: {date: 2026-12-31}
 question: "AIインタラクティブ小説とは何ですか？"
 answer: "AIインタラクティブ小説は、AIが登場人物を演じ、あなたが主人公として会話で物語を進めていく小説です。"
 type: glossary
@@ -112,7 +112,7 @@ MYMIの作品には、クリエイターが選んだジャンルが付いてい�
 <details>
 <summary>AIが物語を全部書いてくれるのですか？</summary>
 
-基本的には、あなたのセリフと行動はあなた自身が書き、AIは登場人物のセリフと場面の描写を受け持ちます。チャット設定で「AIによるユーザーの行動描写を許可」をオンにすると、AIがあなたの行動やセリフも書けるようになり、「ストーリーブースター」をオンにすると、AIがより積極的に出来事を起こします。どこまで任せるかはあなたが決められます。設定の場所は[チャットルームの設定](https://www.mymi.live/guide/ja/chatting/chat-room-settings)にあります。
+基本的には、あなたのセリフと行動はあなた自身が書き、AIは登場人物のセリフと場面の描写を受け持ちます。チャット設定で「AIによるユーザーの行動描写を許可」をオンにすると、AIがあなたの行動やセリフも書けるようになります。どこまで任せるかはあなたが決められます。設定の場所は[チャットルームの設定](https://www.mymi.live/guide/ja/chatting/chat-room-settings)にあります。
 
 </details>
 

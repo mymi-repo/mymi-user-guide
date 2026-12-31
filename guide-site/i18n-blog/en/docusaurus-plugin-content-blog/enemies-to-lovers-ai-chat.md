@@ -5,7 +5,7 @@ description: "Pace an enemies-to-lovers AI chat by stage: what the User Note sho
 image: ./img/etl-cover.png
 authors: [mymi]
 date: 2026-12-07
-last_update: {date: 2026-12-07}
+last_update: {date: 2026-12-31}
 question: "How do you pace an enemies-to-lovers story in an AI chat?"
 answer: "Wikipedia's Romance novel article describes enemies to lovers as “Characters who can't stand each other overcome their differences and fall in love.” In an AI chat that turn can come in any reply, so set the pace yourself: keep a few short lines in the chat room's User Note about where the two of you stand, move the stage in it only after the story gets there, and try a truce or a confession in a branch so the room you started in stays as it was."
 type: question
@@ -13,7 +13,7 @@ data_asof: 2026-12-07
 sources:
   - "Romance novel article on English Wikipedia, its Tropes section as saved on December 4, 2026 (revision 1389653471), where the enemies-to-lovers definition quoted here appears: https://en.wikipedia.org/w/index.php?title=Romance_novel&oldid=1389653471"
   - "MYMI work data: Relationship tags, #Romance, Romance genre chips and creator-typed tags (English display names) on the English version's all-ages public works that search engines can index, counted December 7, 2026"
-  - "How the User Note, Story Booster and bookmarks with branches work, checked against the chat room settings page of the English guide: https://www.mymi.live/guide/en/chatting/chat-room-settings"
+  - "How the User Note and bookmarks with branches work, checked against the chat room settings page of the English guide: https://www.mymi.live/guide/en/chatting/chat-room-settings"
   - "Regenerate and the Continue the story window, from the English guide page on chatting: https://www.mymi.live/guide/en/chatting/chat-with-character"
 status: published
 ---
@@ -49,7 +49,7 @@ The note should move after the story does. If it already calls you allies while 
 
 A reply can still run ahead of the stage, say with an apology you weren't ready for. Regenerating it with "Follow User Note" only helps if the note already names what you're guarding, so add that line and save before you regenerate. Where the circular arrow sits and what a regenerated reply costs are on the guide's [chatting page](https://www.mymi.live/guide/en/chatting/chat-with-character), together with the other options that window offers.
 
-Two other controls change the pace itself. Story Booster, in Chat Settings, has the AI start events on its own and move the plot faster: useful in stage 2, risky in stages 1 and 3, and because it's saved for the browser or app rather than the room, switching it off here switches it off in your other chats as well. To let days pass with no new events or scenes, select ≫ (with nothing typed, the ↑ send button shows ≫ instead) and choose Time skip in the Continue the story window. It asks the next reply to "Skip ahead some time and briefly sum up what happened in between," and only that reply follows it.
+One other control changes the pace itself. To let days pass with no new events or scenes, select ≫ (with nothing typed, the ↑ send button shows ≫ instead) and choose Time skip in the Continue the story window. It asks the next reply to "Skip ahead some time and briefly sum up what happened in between," and only that reply follows it.
 
 If your rival is written as a tsundere, a type that starts out harsh and warms up over time, the same stages can set the pace for that warming; [our dere types post](./dere-types.md) has Wikipedia's descriptions of that type and three others. Every English post we've published so far is listed, newest first, on [MYMI Blog in English](https://www.mymi.live/blog/en), so that page is the place to find whatever we post next.
 

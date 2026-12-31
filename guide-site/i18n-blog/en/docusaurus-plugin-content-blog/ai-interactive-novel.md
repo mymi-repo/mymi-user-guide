@@ -5,7 +5,7 @@ description: "AI interactive fiction is a story where AI plays the characters an
 image: ./img/novel-cover.png
 authors: [mymi]
 date: 2026-11-13
-last_update: {date: 2026-11-13}
+last_update: {date: 2026-12-31}
 question: "What is AI interactive fiction?"
 answer: "AI interactive fiction is a story where AI plays the characters and you play the lead, moving the plot forward through conversation."
 type: glossary
@@ -112,7 +112,7 @@ Creating your own persona and writing a User Note need a login. During the trial
 <details>
 <summary>Does the AI write the whole story for me?</summary>
 
-By default you write your own lines and actions, and the AI handles the characters and the scene. If you turn on "Let AI write my actions" in Chat Settings, the AI may also write what you do and say. If you turn on "Story Booster", it creates events more actively. How much to hand over is your call. The settings are explained in [Chat room settings](https://www.mymi.live/guide/en/chatting/chat-room-settings).
+By default you write your own lines and actions, and the AI handles the characters and the scene. If you turn on "Let AI write my actions" in Chat Settings, the AI may also write what you do and say. How much to hand over is your call. The settings are explained in [Chat room settings](https://www.mymi.live/guide/en/chatting/chat-room-settings).
 
 </details>
 

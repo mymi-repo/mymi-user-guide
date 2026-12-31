@@ -5,7 +5,7 @@ description: "想和AI角色聊天，卻不知道除了你好還能說什麼？�
 image: ./img/start-cover.png
 authors: [mymi]
 date: 2026-11-07
-last_update: {date: 2026-11-08}
+last_update: {date: 2026-12-31}
 question: "第一次和AI角色聊天，不知道說什麼時要怎麼開始？"
 answer: "先選一個你想參與的開場場景，接住角色最後的話或動作，再送出自己的一個動作與一句台詞，就能開始第一輪互動。"
 type: question

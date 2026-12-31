@@ -5,7 +5,7 @@ description: "在MYMI用AI聊天跑團，AI當主持人、你用人設當玩家�
 image: ./img/rpg-cover.png
 authors: [mymi]
 date: 2026-12-08
-last_update: {date: 2026-12-08}
+last_update: {date: 2026-12-31}
 question: "用AI聊天玩文字RPG、跑團時，狀態欄上的數字是誰在記？"
 answer: "在MYMI用AI聊天跑團，AI當主持人、你用人設當玩家；狀態欄是創作者做好的畫面，上面的數值是AI每次叫出它時填進去的，沒填的項目多半顯示創作者設的預設值。數字錯了要馬上更正，一直要記住的規則和狀態就寫進使用者備註。"
 type: question
@@ -15,7 +15,7 @@ sources:
   - "元件只把AI放入的值畫出來、簡易模式的使用描述：MYMI使用指南「設定集、捷徑、元件與選填」 https://www.mymi.live/guide/zh-TW/create/simple/extras"
   - "專家模式的元件與提示詞：MYMI使用指南「加入元件」 https://www.mymi.live/guide/zh-TW/create/components"
   - "編輯訊息、重新生成與≫按鈕的繼續推進：MYMI使用指南「聊天」 https://www.mymi.live/guide/zh-TW/chatting/chat-with-character"
-  - "使用者備註、允許 AI 描寫我的行動、劇情推進、書籤：MYMI使用指南「聊天室設定」 https://www.mymi.live/guide/zh-TW/chatting/chat-room-settings"
+  - "使用者備註、允許 AI 描寫我的行動、書籤：MYMI使用指南「聊天室設定」 https://www.mymi.live/guide/zh-TW/chatting/chat-room-settings"
   - "長期記憶或記憶片段還留著舊數字時，從記憶管理改掉的方法：MYMI使用指南的記憶說明頁 https://www.mymi.live/guide/zh-TW/chatting/memory-book"
   - "做了元件的作品數與作品形式：MYMI作品資料，2026年12月8日統計（範圍見內文）"
 status: published
@@ -52,9 +52,9 @@ AI接著寫數字時，參考的是近期對話裡前幾則回覆的狀態欄。
 
 ![左欄照錄維基百科中文版「桌上角色扮演遊戲」條目列的主持人工作：解說劇情；扮演非玩家角色，如村民、怪物等；記錄時間；對玩家的行為作出裁決等。在MYMI，這些交給AI。右欄是玩家，也就是你：用人設演自己的角色，自己的台詞和動作自己寫，想靠運氣就自己擲骰、把點數寫進訊息](./img/rpg-gm.svg)
 
-玩家那一邊，就是你用人設演的角色。跑團時通常希望自己的動作自己決定，開始前到⋮選單的聊天設定，讓「允許 AI 描寫我的行動」維持在關閉；這個開關記在你用的瀏覽器或App裡，同一處的每間聊天室都會套用。AI還是替你行動了，最後一則回覆可以用重新生成，選「不寫我的行動」再取得一次。想讓AI多安排遭遇，同一個選單裡還有「劇情推進」可以打開。
+玩家那一邊，就是你用人設演的角色。跑團時通常希望自己的動作自己決定，開始前到⋮選單的聊天設定，讓「允許 AI 描寫我的行動」維持在關閉；這個開關記在你用的瀏覽器或App裡，同一處的每間聊天室都會套用。AI還是替你行動了，最後一則回覆可以用重新生成，選「不寫我的行動」再取得一次。
 
-<Screenshot src={require('./img/chat-settings.png').default} alt="聊天設定選單：上面是使用者備註、人設、寫作風格，下面是劇情推進、允許 AI 描寫我的行動、一次一幕三個開關，三個都關著" caption="跑團前打開這個選單：規則和目前狀態寫進使用者備註，想自己決定行動，就讓允許 AI 描寫我的行動關著。" device="part" />
+<Screenshot src={require('./img/chat-settings.png').default} alt="聊天設定選單最上面的三項：使用者備註、人設、寫作風格" caption="跑團前打開這個選單，把規則和目前狀態寫進使用者備註。" device="part" />
 
 ## 數字錯了、想擲骰子，要怎麼辦？
 
