@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 last_update:
-  date: 2026-12-08
+  date: 2026-12-31
 seo_title: Chat room settings - User note, bookmarks
 description: Change how the AI replies and how the chat looks, set a user note and persona for a chat room, and reread, find, bookmark, or capture past conversations.
 ---
@@ -29,7 +29,6 @@ Change these in **Chat Settings** in the ⋮ menu. Changes apply from the next r
 | Setting | What it does |
 | --- | --- |
 | **Writing Style** | **As Written** adds no style instructions and keeps the style the work is written in. **Novel** is rich in description and narration. **Light Novel** is lighter and focuses on dialogue. **Web Novel** uses short paragraphs and moves fast. **Romance** follows inner feelings and the emotional arc |
-| **Story Booster** | When on, the AI actively creates events and the plot moves faster |
 | **Let AI write my actions** | When on, the AI can also write your actions and lines when it helps move the scene along. It doesn't always do so. It's off at first; keep it off if you want to write your own actions |
 | **One scene at a time** | When on, works with pictures show only one picture per reply. The amount of text stays the same |
 | **Response Length** | Lets you get longer replies. It can cost more Sparks, so it has its own section: [Get longer replies](/chatting/ai-models.md#get-longer-replies) |
@@ -37,7 +36,7 @@ Change these in **Chat Settings** in the ⋮ menu. Changes apply from the next r
 Even with **Let AI write my actions** on, a turn you pass by selecting ≫ with an empty message box asks the AI not to write your character's lines, actions, or decisions. To let the AI write your actions too, type at least one line and send it.
 
 :::info[These settings apply to every chat room]
-The five settings above are saved in the browser or app you're using, so they apply to your other chat rooms too. In another browser or app, choose them again (the app and a browser on the same device are separate too). The **User Note** and **My Info** below are saved separately for each chat room.
+The four settings above are saved in the browser or app you're using, so they apply to your other chat rooms too. In another browser or app, choose them again (the app and a browser on the same device are separate too). The **User Note** and **My Info** below are saved separately for each chat room.
 :::
 
 ## User note and persona
@@ -126,7 +125,7 @@ Select the eye icon at the top right of the chat room again to bring the text ba
 <details>
 <summary>I changed a setting and other chat rooms changed too</summary>
 
-Writing Style, Story Booster, Let AI write my actions, One scene at a time, and Response Length in **Chat Settings**, as well as everything in **UI Settings**, apply to every chat room in the browser or app you're using. Write anything you want to differ by chat room in the **User Note**.
+Writing Style, Let AI write my actions, One scene at a time, and Response Length in **Chat Settings**, as well as everything in **UI Settings**, apply to every chat room in the browser or app you're using. Write anything you want to differ by chat room in the **User Note**.
 
 </details>
 
