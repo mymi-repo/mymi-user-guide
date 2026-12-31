@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 last_update:
-  date: 2026-12-06
+  date: 2026-12-30
 seo_title: 로그인·프로필 설정 - 닉네임·아이디 바꾸기
 description: 가입한 계정으로 다시 로그인하고, 이름·닉네임·아이디·프로필 사진·화면 언어를 바꾸고, 로그아웃하는 법과 로그인했는데 회원가입 화면이 나올 때 할 일을 알려 드려요.
 ---
@@ -83,7 +83,7 @@ description: 가입한 계정으로 다시 로그인하고, 이름·닉네임·�
 | 차단한 작품이나 작가를 다시 보고 싶어요 | **차단 관리** |
 | 작품마다 다른 이름과 역할로 대화하고 싶어요 | **페르소나 설정** |
 | 팔로우한 크리에이터나 내가 쓴 댓글을 보고 싶어요 | **내 활동** |
-| 매일 무료 스파크를 받고 싶어요 | **출석 체크** |
+| 오늘의 무료 보상을 받고 싶어요 | **출석 체크** |
 | 소식을 보거나 문의하고 싶어요 | **디스코드** |
 | 앱에서 문의할 때 이용 환경을 보내고 싶어요 | **설정 및 지원 → 버전 정보 → 문의 정보 복사** |
 
@@ -152,5 +152,5 @@ Android 앱에는 Apple 로그인이 없어요. Chrome으로 [www.mymi.live](htt
 <CardGrid>
 <Card to="/account/persona" icon="persona" title="페르소나 설정">작품마다 다른 이름과 역할로 대화해요.</Card>
 <Card to="/account/adult-verification" icon="shield" title="성인·본인인증">출석 체크와 성인 작품에 필요한 본인인증을 해요.</Card>
-<Card to="/payment/payment-methods" icon="card" title="스파크 충전하기">출석 체크로 스파크를 받거나 충전해요.</Card>
+<Card to="/payment/payment-methods" icon="card" title="스파크 충전하기">출석 보상을 확인하거나 스파크를 충전해요.</Card>
 </CardGrid>

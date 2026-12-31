@@ -7,7 +7,7 @@ sidebar_position: 0
 hide_title: true
 hide_table_of_contents: true
 last_update:
-  date: 2026-10-02
+  date: 2026-12-30
 ---
 
 <GuideHero
@@ -26,7 +26,7 @@ MYMI는 **작품 속 인물과 대화하며 이야기에 참여하고, 나만의
 <Card to="/getting-started/what-is-mymi" icon="compass" title="MYMI란?">작품 속에서 무엇을 할 수 있는지 알아봐요.</Card>
 <Card to="/getting-started/how-to-access" icon="device" title="MYMI 접속 방법">웹으로 접속하거나 Android·iPhone 앱을 설치해요.</Card>
 <Card to="/account/sign-up" icon="userPlus" title="회원가입">소셜 계정으로 가입하고 이름·아이디·닉네임을 정해요.</Card>
-<Card to="/account/adult-verification" icon="shield" title="성인·본인인증">출석 체크로 스파크를 받거나 성인 작품을 볼 때 필요한 본인인증을 해요.</Card>
+<Card to="/account/adult-verification" icon="shield" title="성인·본인인증">출석 보상을 받거나 성인 작품을 볼 때 필요한 본인인증을 해요.</Card>
 <Card to="/chatting/chat-with-character" icon="chat" title="대화하기">마음에 드는 작품을 골라 첫 대화를 시작해요.</Card>
 </CardGrid>
 

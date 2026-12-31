@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 last_update:
-  date: 2026-12-06
+  date: 2026-12-30
 seo_title: 登入與個人檔案設定 - 修改名稱、暱稱與 ID
 description: 說明如何用註冊的帳號重新登入、修改名稱・暱稱・ID・個人檔案照片與顯示語言，以及登出的方法。也整理了登入後出現註冊畫面、看不到先前的聊天和 Spark 時的解決方法。
 ---
@@ -83,7 +83,7 @@ ID 規則和[註冊](/account/sign-up.md#id-規則)相同。輸入後會立即�
 | 重新查看封鎖的作品或創作者 | **封鎖管理** |
 | 在每部作品用不同的名字與身分聊天 | **人設設定** |
 | 查看追蹤的創作者或自己寫的留言 | **我的活動** |
-| 每天免費領取 Spark | **簽到** |
+| 每天領取免費獎勵 | **簽到** |
 | 查看消息或詢問問題 | **Discord** |
 | 在 App 中詢問時想提供使用環境 | **設定與支援 → 版本資訊 → 複製客服資訊** |
 
@@ -145,5 +145,5 @@ App 沒有 LINE 和 X 登入，Android App 也沒有 Apple 登入。請用 Chrom
 <CardGrid>
 <Card to="/account/persona" icon="persona" title="人設設定">在每部作品用不同的名字與身分聊天。</Card>
 <Card to="/account/adult-verification" icon="shield" title="年齡確認與手機號碼驗證">每天領取 Spark 需要手機號碼驗證，觀看成人作品需要年齡確認。</Card>
-<Card to="/payment/payment-methods" icon="card" title="儲值 Spark">用簽到領取 Spark，或進行儲值。</Card>
+<Card to="/payment/payment-methods" icon="card" title="儲值 Spark">查看簽到獎勵或儲值 Spark。</Card>
 </CardGrid>

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 last_update:
-  date: 2026-11-04
+  date: 2026-12-30
 seo_title: 회원가입 - 카카오·Google·Apple로 가입하기
 description: 카카오·Google·Apple 계정으로 MYMI에 가입하는 순서와 이름·아이디·닉네임 정하는 법, 아이디 규칙, 회원가입 완료 버튼이 회색일 때 해결 방법을 알려 드려요.
 ---
@@ -81,7 +81,7 @@ description: 카카오·Google·Apple 계정으로 MYMI에 가입하는 순서�
 
 화면 아래 버튼은 조건을 다 채우기 전까지 회색 화살표로 보여요. 네 항목을 채우고, 아이디가 **사용 가능**이고, 필수 동의 세 개를 체크하면 버튼이 **회원가입 완료**로 바뀌어요. 누르면 가입이 끝나고 홈으로 가요. 채팅방에서 연 로그인 창으로 가입했다면 홈 대신 그 채팅방으로 돌아가요.
 
-대화하려면 스파크가 필요해요. 본인인증을 마치면 **마이페이지 → 출석 체크**에서 매일 무료로 받을 수 있어요. 방법은 [성인·본인인증](/account/adult-verification.md)과 [스파크 충전하기](/payment/payment-methods.md#출석-체크)에 있어요.
+본인인증을 마치면 **마이페이지 → 출석 체크**에서 매일 대화에 쓸 수 있는 무료 보상을 받아요. 방법은 [성인·본인인증](/account/adult-verification.md)과 [스파크 충전하기](/payment/payment-methods.md#출석-체크)에 있어요.
 
 ## 자주 막히는 곳
 
@@ -150,7 +150,7 @@ Android 앱에는 Apple 로그인이 없어요. Android 휴대폰에서는 Chrom
 ## 다음에 할 일
 
 <CardGrid>
-<Card to="/account/adult-verification" icon="shield" title="성인·본인인증">출석 체크로 스파크를 받고 성인 작품을 보려면 먼저 인증해요.</Card>
+<Card to="/account/adult-verification" icon="shield" title="성인·본인인증">출석 보상을 받고 성인 작품을 보려면 먼저 인증해요.</Card>
 <Card to="/chatting/chat-with-character" icon="chat" title="대화하기">작품을 골라 첫 대화를 시작해요.</Card>
 <Card to="/account/persona" icon="persona" title="페르소나 설정">작품 속에서 쓸 이름과 역할을 더 만들어요.</Card>
 </CardGrid>
