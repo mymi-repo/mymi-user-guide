@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="492" viewBox="0 0 900 492" role="img" aria-labelledby="title desc">
+<title id="title">Seo Munjae&#x27;s four contamination levels</title><desc id="desc">How his page grades contamination zones, reworded by us from the English page on Jan 1, 2027. White: An accident site where the infected have already been cleared out. Yellow: Infection may linger here, and protective gear is required. Red: Infected are active here, weapons are authorized, and any survivors are quarantined. Black: Rescue has been given up, and anything alive counts as a possible source of infection.</desc>
+<style>text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif}.h{font-size:30px;font-weight:700;fill:#eef2ec}.s{font-size:17px;fill:#a9b0a6}.z{font-size:20px;font-weight:800;letter-spacing:2px}.v{font-size:18px;fill:#dfe4dc}</style>
+<rect width="900" height="492" rx="24" fill="#141714"/>
+<text x="36" y="58" class="h">Seo Munjae&#x27;s four contamination levels</text>
+<text x="36" y="90" class="s">How his page grades contamination zones, reworded by us from the English page on Jan 1, 2027</text>
+<rect x="20" y="118" width="860" height="86" rx="14" fill="#1e231f"/>
+<rect x="20" y="118" width="10" height="86" rx="4" fill="#f2f2ee"/>
+<text x="52" y="161" class="z" fill="#f2f2ee">WHITE</text>
+<text x="210" y="148" class="v">An accident site where the infected have already been</text>
+<text x="210" y="174" class="v">cleared out</text>
+<rect x="20" y="216" width="860" height="60" rx="14" fill="#1e231f"/>
+<rect x="20" y="216" width="10" height="60" rx="4" fill="#f0c94a"/>
+<text x="52" y="246" class="z" fill="#f0c94a">YELLOW</text>
+<text x="210" y="246" class="v">Infection may linger here, and protective gear is required</text>
+<rect x="20" y="288" width="860" height="86" rx="14" fill="#1e231f"/>
+<rect x="20" y="288" width="10" height="86" rx="4" fill="#e0524a"/>
+<text x="52" y="331" class="z" fill="#e0524a">RED</text>
+<text x="210" y="318" class="v">Infected are active here, weapons are authorized, and any</text>
+<text x="210" y="344" class="v">survivors are quarantined</text>
+<rect x="20" y="386" width="860" height="86" rx="14" fill="#1e231f"/>
+<rect x="20" y="386" width="10" height="86" rx="4" fill="#8d948b"/>
+<text x="52" y="429" class="z" fill="#8d948b">BLACK</text>
+<text x="210" y="416" class="v">Rescue has been given up, and anything alive counts as a</text>
+<text x="210" y="442" class="v">possible source of infection</text>
+</svg>
